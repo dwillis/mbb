@@ -1,0 +1,58 @@
+[
+  {
+    "team_id": 352,
+    "team": "Lehigh",
+    "found": 8,
+    "saved": 0,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "found": 7,
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 587,
+    "team": "Rutgers",
+    "found": 7,
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 367,
+    "team": "Louisville",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  }
+]

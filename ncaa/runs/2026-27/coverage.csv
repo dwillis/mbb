@@ -1,0 +1,366 @@
+ncaa_id,team,conference,espn_id,url_verified,url_verification_method,local_access,roster_url,roster_source,roster_players,completed_games,game_files,games_without_play_by_play,upcoming_games,failures
+26172,A&M-Corpus Christi,Southland Conference,357,True,http,available,https://goislanders.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+2,Abilene Christian,United Athletic Conference,2000,True,http,available,https://acusports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+721,Air Force,Mountain West Conference,2005,True,http,available,https://goairforcefalcons.com/sports/mens-basketball/roster/2026-27,athletics,20,7,7,0,26,0
+5,Akron,Mid-American Conference,2006,True,http,available,https://gozips.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,23,0
+8,Alabama,Southeastern Conference,333,True,http,available,https://rolltide.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+6,Alabama A&M,Southwestern Athletic Conference,2010,True,http,available,https://aamusports.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+7,Alabama State,Southwestern Athletic Conference,2011,True,http,available,https://bamastatesports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,26,0
+14,Albany,America East Conference,399,True,http,available,https://ualbanysports.com/sports/mens-basketball/roster/2026-27,athletics,15,9,9,0,23,0
+17,Alcorn State,Southwestern Athletic Conference,2016,True,http,available,https://alcornsports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+23,American,Patriot League,44,True,http,available,https://aueagles.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+27,Appalachian State,Sun Belt Conference,2026,True,http,available,https://appstatesports.com/sports/mens-basketball/roster/2026-27,athletics,18,8,8,0,23,0
+29,Arizona,Big 12 Conference,12,True,http,available,https://arizonawildcats.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+28,Arizona State,Big 12 Conference,9,True,http,available,https://thesundevils.com/sports/mens-basketball/roster/season/2026-27,athletics,14,7,7,0,25,0
+31,Arkansas,Southeastern Conference,8,True,http,available,https://arkansasrazorbacks.com/sport/m-baskbl/roster/,athletics,14,7,7,0,25,0
+30,Arkansas St.,Sun Belt Conference,2032,True,http,available,https://astateredwolves.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+32,Arkansas-Little Rock,United Athletic Conference,2031,True,http,available,https://lrtrojans.com/sports/mens-basketball/roster/season/2026-27,athletics,16,7,7,0,25,0
+2678,Arkansas-Pine Bluff,Southwestern Athletic Conference,2029,True,http,available,https://uapblionsroar.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,23,0
+725,Army,Patriot League,349,True,http,available,https://goarmywestpoint.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+37,Auburn,Southeastern Conference,2,True,http,available,https://auburntigers.com/sports/mens-basketball/roster/season/2026-27,athletics,16,7,7,0,25,0
+43,Austin Peay,United Athletic Conference,2046,True,http,available,https://letsgopeay.com/sports/mens-basketball/roster/2026-27,athletics,12,6,6,1,26,0
+47,Ball State,Mid-American Conference,2050,True,http,available,https://ballstatesports.com/sports/mens-basketball/roster/2026-27,athletics,14,6,6,0,25,0
+51,Baylor,Big 12 Conference,239,True,http,available,https://baylorbears.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+52,Bellarmine,Atlantic Sun Conference,91,True,http,available,https://athletics.bellarmine.edu/sports/mens-basketball/roster/2026-27,athletics,17,10,10,0,22,0
+14927,Belmont,Missouri Valley Conference,2057,True,http,available,https://belmontbruins.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+61,Bethune-Cookman,Southwestern Athletic Conference,2065,True,http,available,https://bcuathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+62,Binghamton,America East Conference,2066,True,http,available,https://binghamtonbearcats.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+66,Boise State,Pac-12 Conference,68,True,http,available,https://broncosports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+68,Boston,Patriot League,104,True,http,available,https://goterriers.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+67,Boston College,Atlantic Coast Conference,103,True,http,available,https://bceagles.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+71,Bowling Green,Mid-American Conference,189,True,http,available,https://bgsufalcons.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+72,Bradley,Missouri Valley Conference,71,True,http,available,https://bradleybraves.com/sports/mens-basketball/roster/2026-27,espn,15,7,7,0,24,0
+77,Brigham Young,Big 12 Conference,252,True,http,available,https://byucougars.com/sports/mens-basketball/roster,athletics,14,8,8,0,24,0
+80,Brown,Ivy League,225,True,http,available,https://brownbears.com/sports/mens-basketball/roster/2026-27,athletics,18,8,8,0,21,0
+81,Bryant,America East Conference,2803,True,http,available,https://bryantbulldogs.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+83,Bucknell,Patriot League,2083,True,http,available,https://bucknellbison.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+86,Buffalo,Mid-American Conference,2084,True,http,available,https://ubbulls.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+87,Butler,Big East Conference,2086,True,http,available,https://butlersports.com/sports/mens-basketball/roster,athletics,15,8,8,0,24,0
+101,CSUN,Big West Conference,2463,True,http,available,https://gomatadors.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,26,0
+90,Cal Poly,Big West Conference,13,True,http,available,https://gopoly.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+94,Cal State Bakersfield,Big West Conference,2934,True,http,available,https://gorunners.com/sports/mens-basketball/roster/2026-27,athletics,13,6,6,0,26,0
+97,Cal State Fullerton,Big West Conference,2239,True,http,available,https://fullertontitans.com/sports/mens-basketball/roster/2026-27,athletics,17,5,5,0,27,0
+107,California,Atlantic Coast Conference,25,True,http,available,https://calbears.com/sports/mens-basketball/roster/2026-27,athletics,18,7,7,0,25,0
+30135,California Baptist,Big West Conference,2856,True,http,available,https://cbulancers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+115,Campbell,Coastal Athletic Association,2097,True,http,available,https://gocamels.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+116,Canisius,Metro Conference,2099,True,http,available,https://gogriffs.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+1004,Central Arkansas,United Athletic Conference,2110,True,http,available,https://ucasports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+127,Central Connecticut,Northeast Conference,2115,True,http,available,https://ccsubluedevils.com/sports/mbkb/2026-27/roster,athletics,16,6,6,0,24,0
+128,Central Florida,Big 12 Conference,2116,True,http,available,https://ucfknights.com/sports/mens-basketball/roster/season/2026-27,athletics,16,8,8,0,24,0
+129,Central Michigan,Mid-American Conference,2117,True,http,available,https://cmuchippewas.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+48,Charleston Southern,Big South Conference,2127,True,http,available,https://csusports.com:443/sports/mens-basketball/roster/2026-27,athletics,13,8,8,0,24,0
+458,Charlotte,American Conference,2429,True,http,available,https://charlotte49ers.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+693,Chattanooga,Southern Conference,236,True,http,available,https://gomocs.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+136,Chicago State,Northeast Conference,2130,True,http,available,https://www.gocsucougars.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+140,Cincinnati,Big 12 Conference,2132,True,http,available,https://gobearcats.com/sports/mens-basketball/roster/season/2026-27,athletics,16,8,8,0,24,0
+147,Clemson,Atlantic Coast Conference,228,True,http,available,https://clemsontigers.com/sports/mens-basketball/roster,athletics,14,8,8,0,24,0
+148,Cleveland State,Horizon League,325,True,http,available,https://csuvikings.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,23,0
+149,Coastal Carolina,Sun Belt Conference,324,True,http,available,https://goccusports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+153,Colgate,Patriot League,2142,True,http,available,https://colgateathletics.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+1014,College of Charleston,Coastal Athletic Association,232,True,http,available,https://cofcsports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+157,Colorado,Big 12 Conference,38,True,http,available,https://cubuffs.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+156,Colorado St.,Pac-12 Conference,36,True,http,available,https://csurams.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+158,Columbia,Ivy League,171,True,http,available,https://gocolumbialions.com/sports/mens-basketball/roster/2026-27,athletics,18,7,7,0,22,0
+165,Coppin State,Mid-Eastern Athletic Conference,2154,True,http,available,https://coppinstatesports.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+167,Cornell,Ivy League,172,True,http,available,https://cornellbigred.com/sports/mens-basketball/roster/2026-27,athletics,19,7,7,0,22,0
+169,Creighton,Big East Conference,156,True,http,available,https://gocreighton.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+172,Dartmouth,Ivy League,159,True,http,available,https://dartmouthsports.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,21,0
+173,Davidson,Atlantic 10 Conference,2166,True,http,available,https://davidsonwildcats.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+175,Dayton,Atlantic 10 Conference,2168,True,http,available,https://daytonflyers.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+176,DePaul,Big East Conference,305,True,http,available,https://depaulbluedemons.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+180,Delaware,Conference USA,48,True,http,available,https://bluehens.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+178,Delaware State,Mid-Eastern Athletic Conference,2169,True,http,available,https://dsuhornets.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,22,0
+183,Denver,West Coast Conference,2172,True,http,available,https://denverpioneers.com/sports/mens-basketball/roster/2026-27,athletics,14,6,6,0,26,0
+184,Detroit Mercy,Horizon League,2174,True,http,available,https://detroittitans.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,22,0
+189,Drake,Missouri Valley Conference,2181,True,http,available,https://godrakebulldogs.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+191,Drexel,Coastal Athletic Association,2182,True,http,available,https://drexeldragons.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+193,Duke,Atlantic Coast Conference,150,True,http,available,https://goduke.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+194,Duquesne,Atlantic 10 Conference,2184,True,http,available,https://goduquesne.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+196,East Carolina,American Conference,151,True,http,available,https://ecupirates.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+198,East Tennessee State,Southern Conference,2193,True,http,available,https://etsubucs.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+201,Eastern Illinois,Ohio Valley Conference,2197,True,http,available,https://eiupanthers.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+202,Eastern Kentucky,United Athletic Conference,2198,True,http,available,https://ekusports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+204,Eastern Michigan,Mid-American Conference,2199,True,http,available,https://emueagles.com/sports/mens-basketball/roster/2026-27,athletics,13,7,7,0,24,0
+207,Eastern Washington,Big Sky Conference,331,True,http,available,https://goeags.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+1068,Elon,Coastal Athletic Association,2210,True,http,available,https://elonphoenix.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+219,Evansville,Missouri Valley Conference,339,True,http,available,https://gopurpleaces.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+231,FIU,Conference USA,2229,True,http,available,https://fiusports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+220,Fairfield,Metro Conference,2217,True,http,available,https://fairfieldstags.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,24,0
+222,Fairleigh Dickinson,Northeast Conference,161,True,http,available,https://fduknights.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+235,Florida,Southeastern Conference,57,True,http,available,https://floridagators.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+228,Florida A&M,Southwestern Athletic Conference,50,True,http,available,https://famuathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+229,Florida Atlantic,American Conference,2226,True,http,available,https://fausports.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+28755,Florida Gulf Coast,Atlantic Sun Conference,526,True,http,available,https://fgcuathletics.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+234,Florida St,Atlantic Coast Conference,52,True,http,available,https://seminoles.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+236,Fordham,Atlantic 10 Conference,2230,True,http,available,https://fordhamsports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+96,Fresno State,Pac-12 Conference,278,True,http,available,https://gobulldogs.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,1,24,0
+244,Furman,Southern Conference,231,True,http,available,https://furmanpaladins.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+1092,Gardner-Webb,Big South Conference,2241,True,http,available,https://gwusports.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+248,George Mason,Atlantic 10 Conference,2244,True,http,available,https://gomason.com/sports/mens-basketball/roster/2026-27,espn,17,7,7,0,25,0
+249,George Washington,Atlantic 10 Conference,45,True,http,available,https://gwsports.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+251,Georgetown,Big East Conference,46,True,http,available,https://guhoyas.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+257,Georgia,Southeastern Conference,61,True,http,available,https://georgiadogs.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+253,Georgia Southern,Sun Belt Conference,290,True,http,available,https://gseagles.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+254,Georgia State,Sun Belt Conference,2247,True,http,available,https://georgiastatesports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+255,Georgia Tech,Atlantic Coast Conference,59,True,http,available,https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27,athletics,15,7,7,0,25,0
+260,Gonzaga,Pac-12 Conference,2250,True,http,available,https://gozags.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+261,Grambling,Southwestern Athletic Conference,2755,True,http,available,https://gsutigers.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+1104,Grand Canyon,Mountain West Conference,2253,True,http,available,https://gculopes.com/sports/mens-basketball/roster/2026-27,athletics,17,6,6,0,26,0
+794,Green Bay,Horizon League,2739,True,http,available,https://greenbayphoenix.com/sports/mens-basketball/roster/2026-27,athletics,18,8,8,0,24,0
+270,Hampton,Coastal Athletic Association,2261,True,http,available,https://hamptonpirates.com/sports/mens-basketball/roster/2026-27,athletics,17,6,6,0,26,0
+275,Harvard,Ivy League,108,True,web retrieval,blocked,https://gocrimson.com/sports/mens-basketball/roster,espn,20,8,8,0,20,0
+277,Hawaii,Mountain West Conference,62,True,http,available,https://hawaiiathletics.com/sports/mens-basketball/roster,athletics,14,6,6,0,24,0
+19651,High Point,Big South Conference,2272,True,http,available,https://highpointpanthers.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+283,Hofstra,Coastal Athletic Association,2275,True,http,available,https://gohofstra.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+285,Holy Cross,Patriot League,107,True,http,available,https://goholycross.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+288,Houston,Big 12 Conference,248,True,http,available,https://uhcougars.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+287,Houston Christian,Southland Conference,2277,True,http,available,https://hcuhuskies.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+290,Howard,Mid-Eastern Athletic Conference,47,True,http,available,https://hubison.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+2699,IUPUI,Horizon League,85,True,http,available,https://iuindyjags.com/sports/mens-basketball/roster,athletics,14,7,7,0,25,0
+295,Idaho,Big Sky Conference,70,True,http,available,https://govandals.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+294,Idaho St.,Big Sky Conference,304,True,http,available,https://isubengals.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,26,0
+301,Illinois,Big Ten Conference,356,True,http,available,https://fightingillini.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+299,Illinois State,Missouri Valley Conference,2287,True,http,available,https://goredbirds.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+302,Illinois-Chicago,Missouri Valley Conference,82,True,http,available,https://uicflames.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+2743,Incarnate Word,Southland Conference,2916,True,http,available,https://uiwcardinals.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,26,0
+306,Indiana,Big Ten Conference,84,True,http,available,https://iuhoosiers.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+305,Indiana State,Missouri Valley Conference,282,True,http,available,https://gosycamores.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+310,Iona,Metro Conference,314,True,http,available,https://ionagaels.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+312,Iowa,Big Ten Conference,2294,True,http,available,https://hawkeyesports.com/sports/mbball/roster/season/2026-27,athletics,14,6,6,1,26,0
+311,Iowa State,Big 12 Conference,66,True,http,available,https://cyclones.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+314,Jackson St.,Southwestern Athletic Conference,2296,True,http,available,https://gojsutigers.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,26,0
+316,Jacksonville,Atlantic Sun Conference,294,True,http,available,https://judolphins.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+315,Jacksonville St.,Conference USA,55,True,http,available,https://jaxstatesports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+317,James Madison,Sun Belt Conference,256,True,http,available,https://jmusports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+328,Kansas,Big 12 Conference,2305,True,http,available,https://kuathletics.com/sports/mbball/roster/2026-27,athletics,17,8,8,0,24,0
+2707,Kansas City,Summit League,140,True,http,available,https://kcroos.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+327,Kansas State,Big 12 Conference,2306,True,http,available,https://www.kstatesports.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+1157,Kennesaw State,Conference USA,338,True,http,available,https://ksuowls.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,23,0
+331,Kent State,Mid-American Conference,2309,True,http,available,https://kentstatesports.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,24,0
+334,Kentucky,Southeastern Conference,96,True,http,available,https://ukathletics.com/sports/mbball/roster/season/2026-27/,athletics,14,6,6,0,26,0
+365,LSU,Southeastern Conference,99,True,http,available,https://lsusports.net/sports/mb/roster/season/2026-27,athletics,14,8,8,0,24,0
+340,LaSalle,Atlantic 10 Conference,2325,True,http,available,https://goexplorers.com/sports/mens-basketball/roster/2026-27,athletics,18,8,8,0,23,0
+342,Lafayette,Patriot League,322,True,http,available,https://goleopards.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+346,Lamar,Southland Conference,2320,True,http,available,https://lamarcardinals.com/sports/mens-basketball/roster/2026-27,athletics,14,6,6,0,26,0
+349,Le Moyne,Northeast Conference,2330,True,http,available,https://lemoynedolphins.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+352,Lehigh,Patriot League,2329,True,http,available,https://lehighsports.com/sports/mens-basketball/roster/2026-2027,athletics,15,8,8,0,23,0
+355,Liberty,Conference USA,2335,True,http,available,https://libertyflames.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+30136,Lindenwood (MO),Ohio Valley Conference,2815,True,http,available,https://lindenwoodlions.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+28600,Lipscomb,Atlantic Sun Conference,288,True,http,available,https://lipscombsports.com/sports/mens-basketball/roster/2026-27,athletics,16,9,9,0,23,0
+99,Long Beach State,Big West Conference,299,True,http,available,https://longbeachstate.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+361,Long Island,Northeast Conference,112358,True,http,available,https://www.liuathletics.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,23,0
+363,Longwood,Big South Conference,2344,True,http,available,https://longwoodlancers.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+671,Louisiana,Sun Belt Conference,309,True,http,available,https://ragincajuns.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,24,0
+498,Louisiana Monroe,Sun Belt Conference,2433,True,http,available,https://ulmwarhawks.com/sports/mens-basketball/roster/2026-27,athletics,15,9,9,0,22,0
+366,Louisiana Tech,Sun Belt Conference,2348,True,http,available,https://latechsports.com/sports/mens-basketball/roster/2026-27,athletics,13,8,8,0,23,0
+367,Louisville,Atlantic Coast Conference,97,True,http,available,https://gocards.com/sports/mens-basketball/roster/2026-27,athletics,13,6,6,0,25,0
+370,Loyola Marymount,West Coast Conference,2351,True,http,available,https://lmulions.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+371,Loyola-Chicago,Atlantic 10 Conference,2350,True,http,available,https://loyolaramblers.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,24,0
+369,Loyola-Maryland,Patriot League,2352,True,http,available,https://loyolagreyhounds.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,24,0
+380,Maine,America East Conference,311,True,http,available,https://goblackbears.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+381,Manhattan,Metro Conference,2363,True,http,available,https://gojaspers.com/sports/mens-basketball/roster/2026-27,athletics,18,7,7,0,25,0
+386,Marist,Metro Conference,2368,True,http,available,https://goredfoxes.com/sports/mens-basketball/roster/2026-27,athletics,13,6,6,0,24,0
+387,Marquette,Big East Conference,269,True,http,available,https://gomarquette.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+388,Marshall,Sun Belt Conference,276,True,http,available,https://herdzone.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+392,Maryland,Big Ten Conference,120,True,http,available,https://umterps.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+393,Maryland-Eastern Shore,Mid-Eastern Athletic Conference,2379,True,http,available,https://umeshawksports.com/sports/mens-basketball/roster,athletics,15,9,9,0,22,0
+400,Massachusetts,Mid-American Conference,113,True,http,available,https://umassathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,5,5,0,26,0
+402,McNeese State,Southland Conference,2377,True,http,available,https://mcneesesports.com/sports/mens-basketball/roster,athletics,16,4,4,0,27,0
+404,Memphis,American Conference,235,True,http,available,https://gotigersgo.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,1,25,0
+406,Mercer,Southern Conference,2382,True,http,available,https://mercerbears.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+408,Mercyhurst,Northeast Conference,2385,True,http,available,https://hurstathletics.com/sports/mens-basketball/roster/2026-27,athletics,14,9,9,0,23,0
+410,Merrimack,Metro Conference,2771,True,http,available,https://merrimackathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+415,Miami,Atlantic Coast Conference,2390,True,http,available,https://miamihurricanes.com/sports/mbball/roster/season/2026-27,athletics,15,8,8,0,24,0
+414,Miami Ohio,Mid-American Conference,193,True,http,available,https://miamiredhawks.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,25,0
+418,Michigan,Big Ten Conference,130,True,http,available,https://mgoblue.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+416,Michigan State,Big Ten Conference,127,True,http,available,https://msuspartans.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+419,Middle Tennessee,Conference USA,2393,True,http,available,https://goblueraiders.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+797,Milwaukee,Horizon League,270,True,http,available,https://mkepanthers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+428,Minnesota,Big Ten Conference,135,True,http,available,https://gophersports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+433,Mississippi,Southeastern Conference,145,True,http,available,https://olemisssports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+430,Mississippi State,Southeastern Conference,344,True,http,available,https://hailstate.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+432,Mississippi Valley State,Southwestern Athletic Conference,2400,True,http,available,https://mvsusports.com/sports/mens-basketball/roster,athletics,13,6,6,0,27,0
+434,Missouri,Southeastern Conference,142,True,http,available,https://mutigers.com/sports/mens-basketball/roster/season/2026-27,athletics,16,8,8,0,24,0
+669,Missouri St.,Conference USA,2623,True,http,available,https://missouristatebears.com/sports/mens-basketball/roster/2026-27,athletics,15,5,5,0,25,0
+439,Monmouth,Coastal Athletic Association,2405,True,http,available,https://monmouthhawks.com/sports/mens-basketball/roster/2026-27,athletics,17,6,6,0,26,0
+441,Montana,Big Sky Conference,149,True,http,available,https://gogriz.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+440,Montana State,Big Sky Conference,147,True,http,available,https://msubobcats.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+444,Morehead State,Ohio Valley Conference,2413,True,http,available,https://msueagles.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+446,Morgan St.,Mid-Eastern Athletic Conference,2415,True,http,available,https://morganstatebears.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,21,0
+450,Mount St. Mary's,Metro Conference,116,True,http,available,https://mountathletics.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,25,0
+454,Murray State,Missouri Valley Conference,93,True,http,available,https://goracers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+488,N.C. A&T,Coastal Athletic Association,2448,True,http,available,https://ncataggies.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,1,25,0
+490,NC State,Atlantic Coast Conference,152,True,http,available,https://gopack.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+726,Navy,Patriot League,2426,True,http,available,https://navysports.com/sports/mens-basketball/roster/2026-27,athletics,23,9,9,0,23,0
+463,Nebraska,Big Ten Conference,158,True,http,available,https://huskers.com/sports/mens-basketball/roster/season/2026-27,athletics,15,7,7,0,25,0
+466,Nevada,Mountain West Conference,2440,True,http,available,https://nevadawolfpack.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+469,New Hampshire,America East Conference,160,True,http,available,https://unhwildcats.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+470,New Haven,Northeast Conference,2441,True,http,available,https://newhavenchargers.com/sports/mens-basketball/roster/2026-27,athletics,20,7,7,0,24,0
+471,New Jersey Institute of Technology,America East Conference,2885,True,http,available,https://njithighlanders.com/sports/mens-basketball/roster/2026-27,athletics,13,9,9,0,23,0
+473,New Mexico,Mountain West Conference,167,True,http,available,https://golobos.com/sports/mbball/roster/season/2026-27,athletics,13,6,6,0,25,0
+472,New Mexico State,Conference USA,166,True,http,available,https://nmstatesports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,1,23,0
+474,New Orleans,Southland Conference,2443,True,http,available,https://privateersports.com/sports/mens-basketball/roster/2026-27,athletics,17,6,6,0,26,0
+482,Niagara,Metro Conference,315,True,http,available,https://purpleeagles.com/sports/mens-basketball/roster/2026-27,athletics,14,6,6,0,25,0
+483,Nicholls State,Southland Conference,2447,True,http,available,https://geauxcolonels.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+485,Norfolk State,Mid-Eastern Athletic Conference,2450,True,http,available,https://nsuspartans.com/sports/mens-basketball/roster/2026-27,athletics,13,8,8,0,24,0
+487,North Alabama,United Athletic Conference,2453,True,http,available,https://roarlions.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+457,North Carolina,Atlantic Coast Conference,153,True,http,available,https://goheels.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+489,North Carolina Central,Mid-Eastern Athletic Conference,2428,True,http,available,https://nccueaglepride.com/sports/mens-basketball/roster,athletics,15,7,7,0,23,0
+494,North Dakota,Summit League,155,True,http,available,https://fightinghawks.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+493,North Dakota State,Summit League,2449,True,http,available,https://gobison.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+2711,North Florida,Atlantic Sun Conference,2454,True,http,available,https://unfospreys.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+497,North Texas,American Conference,249,True,http,available,https://meangreensports.com/sports/mens-basketball/roster/2026-27,athletics,13,5,5,0,27,0
+500,Northeastern,Coastal Athletic Association,111,True,http,available,https://nuhuskies.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+501,Northern Arizona,Big Sky Conference,2464,True,http,available,https://nauathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+502,Northern Colorado,Big Sky Conference,2458,True,http,available,https://uncbears.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+503,Northern Illinois,Horizon League,2459,True,http,available,https://niuhuskies.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+504,Northern Iowa,Missouri Valley Conference,2460,True,http,available,https://unipanthers.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+505,Northern Kentucky,Horizon League,94,True,http,available,https://nkunorse.com/sports/mens-basketball/roster/2026-27,athletics,12,8,8,0,24,0
+509,Northwestern,Big Ten Conference,77,True,http,available,https://nusports.com/sports/mens-basketball/roster/season/2026-27,athletics,13,7,7,0,25,0
+508,Northwestern State,Southland Conference,2466,True,http,available,https://nsudemons.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+513,Notre Dame,Atlantic Coast Conference,87,True,http,available,https://fightingirish.com/sports/mbball/roster/season/2026-27,athletics,16,8,8,0,24,0
+514,Oakland,Horizon League,2473,True,http,available,https://goldengrizzlies.com/sports/mens-basketball/roster/2026-27,athletics,15,9,9,0,23,0
+519,Ohio,Mid-American Conference,195,True,http,available,https://ohiobobcats.com/sports/mbball/roster/2026-27,athletics,15,6,6,1,25,0
+518,Ohio State,Big Ten Conference,194,True,http,available,https://ohiostatebuckeyes.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+522,Oklahoma,Southeastern Conference,201,True,http,available,https://soonersports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+521,Oklahoma State,Big 12 Conference,197,True,http,available,https://okstate.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+523,Old Dominion,Sun Belt Conference,295,True,http,available,https://odusports.com/sports/mens-basketball/roster/season/2026-27,athletics,17,8,8,0,23,0
+464,Omaha,Summit League,2437,True,http,available,https://omahamavs.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,22,0
+527,Oral Roberts,Summit League,198,True,http,available,https://oruathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+529,Oregon,Big Ten Conference,2483,True,http,available,https://goducks.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+528,Oregon State,Pac-12 Conference,204,True,http,available,https://osubeavers.com/sports/mens-basketball/roster/2026-27,athletics,13,8,8,0,24,0
+534,Pacific,West Coast Conference,279,True,http,available,https://pacifictigers.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,25,0
+539,Penn State,Big Ten Conference,213,True,http,available,https://gopsusports.com/sports/mens-basketball/roster/season/2026-27,athletics,14,7,7,0,25,0
+540,Pennsylvania,Ivy League,219,True,http,available,https://pennathletics.com/sports/mens-basketball/roster/2026-27,athletics,19,8,8,0,20,0
+541,Pepperdine,West Coast Conference,2492,True,http,available,https://pepperdinewaves.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,25,0
+545,Pittsburgh,Atlantic Coast Conference,221,True,http,available,https://pittsburghpanthers.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+551,Portland,West Coast Conference,2501,True,http,available,https://portlandpilots.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+550,Portland State,Big Sky Conference,2502,True,http,available,https://goviks.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+553,Prairie View A&M,Southwestern Athletic Conference,2504,True,http,available,https://pvpanthers.com/sports/mens-basketball/roster/2026-27,athletics,13,7,7,0,25,0
+1320,Presbyterian College,Big South Conference,2506,True,http,available,https://gobluehose.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,25,0
+554,Princeton,Ivy League,163,True,http,available,https://goprincetontigers.com/sports/mens-basketball/roster/2026-27,athletics,21,8,8,0,21,0
+556,Providence,Big East Conference,2507,True,http,available,https://friars.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+559,Purdue,Big Ten Conference,2509,True,http,available,https://purduesports.com/sports/mens-basketball/roster/season/2026-27,athletics,16,8,8,0,24,0
+308,Purdue-Fort Wayne,Horizon League,2870,True,http,available,https://gomastodons.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+11504,Queens (NC),Atlantic Sun Conference,2511,True,http,available,https://queensathletics.com/sports/mens-basketball/roster/2026-2027,athletics,19,7,7,0,25,0
+562,Quinnipiac,Metro Conference,2514,True,http,available,https://gobobcats.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+563,Radford,Big South Conference,2515,True,http,available,https://radfordathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+572,Rhode Island,Atlantic 10 Conference,227,True,http,available,https://gorhody.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+574,Rice,American Conference,242,True,http,available,https://riceowls.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+575,Richmond,Atlantic 10 Conference,257,True,http,available,https://richmondspiders.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+576,Rider,Metro Conference,2520,True,http,available,https://gobroncs.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,23,0
+579,Robert Morris,Horizon League,2523,True,http,available,https://rmucolonials.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+587,Rutgers,Big Ten Conference,164,True,http,available,https://scarletknights.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+660,SIUE,Ohio Valley Conference,2565,True,http,available,https://siuecougars.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,23,0
+102,Sacramento State,Big West Conference,16,True,http,available,https://hornetsports.com/sports/mens-basketball/roster/2026-27,athletics,16,4,4,0,27,0
+590,Sacred Heart,Metro Conference,2529,True,http,available,https://sacredheartpioneers.com/sports/mens-basketball/roster/2026-27,athletics,14,6,6,0,26,0
+606,Saint Joseph's (PA),Atlantic 10 Conference,2603,True,http,available,https://sjuhawks.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+609,Saint Louis,Atlantic 10 Conference,139,True,http,available,https://slubillikens.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+610,Saint Mary's (CA),West Coast Conference,2608,True,http,available,https://smcgaels.com/sports/mens-basketball/roster/2026-27,athletics,16,9,9,0,23,0
+617,Saint Peter's,Metro Conference,2612,True,http,available,https://saintpeterspeacocks.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,23,0
+624,Sam Houston State,Conference USA,2534,True,http,available,https://gobearkats.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+625,Samford,Southern Conference,2535,True,http,available,https://samfordsports.com/sports/mens-basketball/roster/2026,athletics,18,6,6,0,26,0
+627,San Diego,West Coast Conference,301,True,http,available,https://usdtoreros.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+626,San Diego State,Pac-12 Conference,21,True,http,available,https://goaztecs.com/sports/mens-basketball/roster/season/2026-27,athletics,16,7,7,0,23,0
+629,San Francisco,West Coast Conference,2539,True,http,available,https://usfdons.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+630,San Jose State,Mountain West Conference,23,True,http,available,https://sjsuspartans.com/sports/mens-basketball/roster/season/2026-27,athletics,15,7,7,0,25,0
+631,Santa Clara,West Coast Conference,2541,True,http,available,https://santaclarabroncos.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+1356,Seattle,West Coast Conference,2547,True,http,available,https://goseattleu.com/sports/mens-basketball/roster/season/2026-27,athletics,16,7,7,0,24,0
+635,Seton Hall,Big East Conference,2550,True,http,available,https://shupirates.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+639,Siena,Metro Conference,2561,True,http,available,https://sienasaints.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+646,South Alabama,Sun Belt Conference,6,True,http,available,https://usajaguars.com/sports/mens-basketball/roster/2026-27,athletics,14,10,10,1,21,0
+648,South Carolina,Southeastern Conference,2579,True,http,available,https://gamecocksonline.com/sports/mbball/roster/season/2026-27/,athletics,15,7,7,0,25,0
+647,South Carolina St.,Mid-Eastern Athletic Conference,2569,True,http,available,https://www.scsuathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+650,South Dakota,Summit League,233,True,http,available,https://goyotes.com/sports/mens-basketball/roster/2026-27,athletics,16,10,10,0,22,0
+649,South Dakota State,Summit League,2571,True,http,available,https://gojacks.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+651,South Florida,American Conference,58,True,http,available,https://gousfbulls.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+654,Southeast Missouri State,Ohio Valley Conference,2546,True,http,available,https://semoredhawks.com/sports/mens-basketball/roster/2026-27,athletics,13,7,7,0,24,0
+655,Southeastern Louisiana,Southland Conference,2545,True,http,available,https://lionsports.net/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,26,0
+665,Southern,Southwestern Athletic Conference,2582,True,http,available,https://gojagsports.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+657,Southern Cal,Big Ten Conference,30,True,http,available,https://usctrojans.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+659,Southern Ill.,Missouri Valley Conference,79,True,http,available,https://siusalukis.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,25,0
+661,Southern Ind.,Ohio Valley Conference,88,True,http,available,https://usiscreamingeagles.com/sports/mens-basketball/roster,athletics,15,8,8,0,23,0
+663,Southern Methodist,Atlantic Coast Conference,2567,True,http,available,https://smumustangs.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+664,Southern Miss,Sun Belt Conference,2572,True,http,available,https://southernmiss.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+667,Southern Utah,Big Sky Conference,253,True,http,available,https://suutbirds.com/sports/mens-basketball/roster/2026-27,athletics,14,9,9,0,23,0
+596,St. Bonaventure,Atlantic 10 Conference,179,True,http,available,https://gobonnies.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+603,St. John's,Big East Conference,2599,True,http,available,https://redstormsports.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+620,St. Thomas (MN),Summit League,2900,True,http,available,https://tommiesports.com/sports/mbball/roster/2026-27,athletics,15,10,10,0,22,0
+674,Stanford,Atlantic Coast Conference,24,True,http,available,https://gostanford.com/sports/mens-basketball/roster/season/2026-27,athletics,16,8,8,0,24,0
+676,Stephen F. Austin,Southland Conference,2617,True,http,available,https://sfajacks.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+678,Stetson,Atlantic Sun Conference,56,True,http,available,https://gohatters.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+682,Stonehill,Northeast Conference,284,True,http,available,https://stonehillskyhawks.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,24,0
+683,Stony Brook,Coastal Athletic Association,2619,True,http,available,https://stonybrookathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+688,Syracuse,Atlantic Coast Conference,183,True,http,available,https://cuse.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+1395,Tarleton St.,United Athletic Conference,2627,True,http,available,https://tarletonsports.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+690,Temple,American Conference,218,True,http,available,https://owlsports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,24,0
+694,Tennessee,Southeastern Conference,2633,True,http,available,https://utsports.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+691,Tennessee St.,Ohio Valley Conference,2634,True,http,available,https://tsutigers.com/sports/mens-basketball/roster/2026-27,athletics,15,5,5,0,22,0
+692,Tennessee Tech,Southern Conference,2635,True,http,available,https://www.ttusports.com/sports/mbkb/2026-27/roster,athletics,15,8,8,0,24,0
+199,Tex. A&M-Commerce,Southland Conference,2837,True,http,available,https://lionathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+703,Texas,Southeastern Conference,251,True,http,available,https://texaslonghorns.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+697,Texas A&M,Southeastern Conference,245,True,http,available,https://12thman.com/sports/mens-basketball/roster/season/2026-27,athletics,17,8,8,0,24,0
+698,Texas Christian,Big 12 Conference,2628,True,http,available,https://gofrogs.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+699,Texas Southern,Southwestern Athletic Conference,2640,True,http,available,https://tsusports.com/sports/mens-basketball/roster/2026-27,athletics,13,7,7,0,24,0
+670,Texas State,Pac-12 Conference,326,True,http,available,https://txst.com/sports/mens-basketball/roster,athletics,15,9,9,0,23,0
+700,Texas Tech,Big 12 Conference,2641,True,http,available,https://texastech.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+702,Texas-Arlington,United Athletic Conference,250,True,http,available,https://utamavs.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,25,0
+704,Texas-El Paso,Mountain West Conference,2638,True,http,available,https://utepminers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+141,The Citadel,Southern Conference,2643,True,http,available,https://citadelsports.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+709,Toledo,Mid-American Conference,2649,True,http,available,https://utrockets.com/sports/mens-basketball/roster/2026-27,athletics,13,6,6,0,25,0
+711,Towson,Coastal Athletic Association,119,True,http,available,https://towsontigers.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+716,Troy,Sun Belt Conference,2653,True,http,available,https://troytrojans.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,23,0
+718,Tulane,American Conference,2655,True,http,available,https://tulanegreenwave.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+719,Tulsa,American Conference,202,True,http,available,https://tulsahurricane.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+9,UAB,American Conference,5,True,http,available,https://uabsports.com/sports/mens-basketball/roster/2026-27,athletics,13,8,8,0,24,0
+108,UC Davis,Mountain West Conference,302,True,http,available,https://ucdavisaggies.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+109,UC Irvine,Big West Conference,300,True,http,available,https://ucirvinesports.com/sports/mens-basketball/roster/2026-27,athletics,18,6,6,0,27,0
+111,UC Riverside,Big West Conference,27,True,http,available,https://gohighlanders.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+112,UC San Diego,Big West Conference,28,True,http,available,https://ucsdtritons.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,26,0
+104,UC Santa Barbara,Big West Conference,2540,True,http,available,https://ucsbgauchos.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+110,UCLA,Big Ten Conference,26,True,http,available,https://uclabruins.com/sports/mens-basketball/roster/season/2026-27,athletics,15,8,8,0,24,0
+164,UConn,Big East Conference,41,True,http,available,https://uconnhuskies.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+391,UMBC,America East Conference,2378,True,http,available,https://umbcretrievers.com/sports/mens-basketball/roster/2026-27,athletics,15,10,10,0,22,0
+368,UMass Lowell,America East Conference,2349,True,http,available,https://goriverhawks.com/sports/mens-basketball/roster/2026-27,athletics,12,7,7,0,25,0
+456,UNC Asheville,Big South Conference,2427,True,http,available,https://uncabulldogs.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+459,UNC Greensboro,Southern Conference,2430,True,http,available,https://uncgspartans.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+460,UNCW,Coastal Athletic Association,350,True,http,available,https://uncwsports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,25,0
+465,UNLV,Mountain West Conference,2439,True,http,available,https://unlvrebels.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,26,0
+10411,USC Upstate,Big South Conference,2908,True,http,available,https://upstatespartans.com/sports/mens-basketball/roster/2026-27,athletics,15,9,9,0,24,0
+695,UT Martin,Ohio Valley Conference,2630,True,http,available,https://utmsports.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+536,UT-Rio Grande Valley,Southland Conference,292,True,http,available,https://goutrgv.com/sports/mens-basketball/roster/2026-27,athletics,15,6,6,0,26,0
+706,UT-San Antonio,American Conference,2636,True,http,available,https://goutsa.com/sports/mens-basketball/roster/season/2026-27,athletics,15,7,7,0,25,0
+732,Utah,Big 12 Conference,254,True,http,available,https://utahutes.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,26,0
+731,Utah St.,Pac-12 Conference,328,True,http,available,https://utahstateaggies.com/sports/mens-basketball/roster/2026-27,espn,15,7,7,0,25,0
+30095,Utah Tech,Big Sky Conference,3101,True,http,available,https://utahtechtrailblazers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+30024,Utah Valley,Big West Conference,3084,True,http,available,https://gouvu.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,26,0
+741,VMI,Southern Conference,2678,True,http,available,https://vmikeydets.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+735,Valparaiso,Missouri Valley Conference,2674,True,http,available,https://valpoathletics.com/sports/mens-basketball/roster/2026-27,athletics,16,6,6,0,25,0
+736,Vanderbilt,Southeastern Conference,238,True,http,available,https://vucommodores.com/sports/mbball/roster/season/2026-27,athletics,15,8,8,1,24,0
+738,Vermont,America East Conference,261,True,http,available,https://uvmathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+739,Villanova,Big East Conference,222,True,http,available,https://villanova.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,23,0
+746,Virginia,Atlantic Coast Conference,258,True,http,available,https://virginiasports.com/sports/mbball/roster/season/2026-27,athletics,18,9,9,0,22,0
+740,Virginia Commonwealth,Atlantic 10 Conference,2670,True,http,available,https://vcuathletics.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+742,Virginia Tech,Atlantic Coast Conference,259,True,http,available,https://hokiesports.com/sports/mens-basketball/roster/season/2026-27,athletics,15,8,8,1,24,0
+748,Wagner,Northeast Conference,2681,True,http,available,https://wagnerathletics.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,22,0
+749,Wake Forest,Atlantic Coast Conference,154,True,http,available,https://godeacs.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+756,Washington,Big Ten Conference,264,True,http,available,https://gohuskies.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+754,Washington State,Pac-12 Conference,265,True,http,available,https://wsucougars.com/sports/mens-basketball/roster/season/2026-27,athletics,16,7,7,0,25,0
+758,Weber State,Big Sky Conference,2692,True,http,available,https://weberstatesports.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+11740,West Florida,Atlantic Sun Conference,2697,True,http,available,https://goargos.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+766,West Georgia,United Athletic Conference,2698,True,http,available,https://uwgathletics.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+768,West Virginia,Big 12 Conference,277,True,http,available,https://wvusports.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+769,Western Carolina,Southern Conference,2717,True,http,available,https://catamountsports.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,24,0
+771,Western Illinois,Ohio Valley Conference,2710,True,http,available,https://goleathernecks.com/sports/mens-basketball/roster/2026-27,espn,13,8,8,0,23,0
+772,Western Ky.,Conference USA,98,True,http,available,https://wkusports.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+774,Western Michigan,Mid-American Conference,2711,True,http,available,https://wmubroncos.com/sports/mens-basketball/roster/2026-27,athletics,14,7,7,0,24,0
+782,Wichita State,American Conference,2724,True,http,available,https://goshockers.com/sports/mens-basketball/roster/2026-27,athletics,17,7,7,0,25,0
+786,William & Mary,Coastal Athletic Association,2729,True,http,available,https://tribeathletics.com/sports/mens-basketball/roster/2026-27,athletics,15,8,8,0,24,0
+792,Winthrop,Big South Conference,2737,True,http,available,https://winthropeagles.com/sports/mens-basketball/roster/2026-27,athletics,16,7,7,0,25,0
+796,Wisconsin,Big Ten Conference,275,True,http,available,https://uwbadgers.com/sports/mens-basketball/roster/2026-27,athletics,15,7,7,0,25,0
+2915,Wofford,Southern Conference,2747,True,http,available,https://woffordterriers.com/sports/mens-basketball/roster/2026-27,athletics,16,8,8,0,24,0
+810,Wright St.,Horizon League,2750,True,http,available,https://wsuraiders.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0
+811,Wyoming,Mountain West Conference,2751,True,http,available,https://gowyo.com/sports/mens-basketball/roster/2026,athletics,15,7,7,0,25,0
+812,Xavier,Big East Conference,2752,True,http,available,https://goxavier.com/sports/mens-basketball/roster/2026-27,athletics,17,8,8,0,24,0
+813,Yale,Ivy League,43,True,http,available,https://yalebulldogs.com/sports/mens-basketball/roster/2026-27,athletics,15,9,9,0,20,0
+817,Youngstown St.,Horizon League,2754,True,http,available,https://ysusports.com/sports/mens-basketball/roster/2026-27,athletics,14,8,8,0,24,0

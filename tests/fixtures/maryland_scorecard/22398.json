@@ -1,0 +1,128 @@
+{
+  "Game": {
+    "Type": "BasketballGame",
+    "IsComplete": true,
+    "Date": "11/2/2026",
+    "PeriodsRegulation": 2,
+    "HomeTeam": {
+      "Id": "MD",
+      "Name": "Maryland",
+      "Score": 96,
+      "CurrentRecord": "1-0,0-0 Big Ten",
+      "PostgameRecord": "",
+      "NcaaSchoolCode": "",
+      "Color": "#CF102D",
+      "TextColor": "#FFCC00",
+      "Logo": "https://admin.umterps.com/images/logos/site/site.png",
+      "Url": "https://admin.umterps.com",
+      "PeriodScores": [
+        44,
+        52
+      ],
+      "PeriodTimeouts": [
+        1,
+        1
+      ]
+    },
+    "VisitingTeam": {
+      "Id": "Buck",
+      "Name": "Bucknell",
+      "Score": 67,
+      "CurrentRecord": "0-1,0-0 Patriot",
+      "PostgameRecord": "",
+      "NcaaSchoolCode": "",
+      "Color": "#EEEEEE",
+      "TextColor": "#232323",
+      "Logo": "https://admin.umterps.com/images/logos/bucknell_logo.png",
+      "Url": null,
+      "PeriodScores": [
+        30,
+        37
+      ],
+      "PeriodTimeouts": [
+        1,
+        2
+      ]
+    }
+  },
+  "Stats": {
+    "HomeTeam": {
+      "Totals": {
+        "Values": {
+          "Points": "96",
+          "Fgam": "34-72",
+          "ShootingPercentage": "47.2%",
+          "Tpam": "7-28",
+          "Tppercentage": "25.0%",
+          "Ftma": "21-31",
+          "Ftp": "67.7%",
+          "TotalRebounds": "54",
+          "OffensiveRebounds": "28",
+          "DefensiveRebounds": "26",
+          "Ties": "4",
+          "Leads": "4",
+          "TimeWithLead": "38:04",
+          "PercentLead": "95.1%",
+          "LastLeadScore": "",
+          "LastLeadTime": "",
+          "LargestLead": "29",
+          "LargestLeadScores": "96-67",
+          "LargestLeadTime": "0:36 (2nd)",
+          "Assists": "11",
+          "Turnovers": "13",
+          "PointsFromBench": "35",
+          "Blocks": "6",
+          "PointsOnCourt": "0",
+          "PointsOffFastBreak": "18",
+          "Steals": "9",
+          "PointsOffTurnovers": "22",
+          "PointsInPaint": "54",
+          "PointsOffSecondChance": "28",
+          "PersonalFouls": "17",
+          "TechnicalFouls": "0",
+          "Possession": "0",
+          "AverageScoringPossession": "-"
+        }
+      }
+    },
+    "VisitingTeam": {
+      "Totals": {
+        "Values": {
+          "Points": "67",
+          "Fgam": "23-53",
+          "ShootingPercentage": "43.4%",
+          "Tpam": "12-31",
+          "Tppercentage": "38.7%",
+          "Ftma": "9-14",
+          "Ftp": "64.3%",
+          "TotalRebounds": "22",
+          "OffensiveRebounds": "6",
+          "DefensiveRebounds": "16",
+          "Ties": "4",
+          "Leads": "4",
+          "TimeWithLead": "1:07",
+          "PercentLead": "2.8%",
+          "LastLeadScore": "25-23",
+          "LastLeadTime": "7:01 (1st)",
+          "LargestLead": "2",
+          "LargestLeadScores": "25-23",
+          "LargestLeadTime": "7:14 (1st)",
+          "Assists": "17",
+          "Turnovers": "18",
+          "PointsFromBench": "14",
+          "Blocks": "1",
+          "PointsOnCourt": "0",
+          "PointsOffFastBreak": "11",
+          "Steals": "5",
+          "PointsOffTurnovers": "14",
+          "PointsInPaint": "18",
+          "PointsOffSecondChance": "4",
+          "PersonalFouls": "19",
+          "TechnicalFouls": "0",
+          "Possession": "0",
+          "AverageScoringPossession": "-"
+        }
+      }
+    }
+  }
+}

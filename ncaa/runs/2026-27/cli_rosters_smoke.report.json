@@ -1,0 +1,32 @@
+[
+  {
+    "team_id": 406,
+    "team": "Mercer",
+    "players": 16,
+    "status": "ok",
+    "error": null,
+    "source": "athletics",
+    "source_url": "https://mercerbears.com/sports/mens-basketball/roster/2026-27",
+    "athletics_error": null
+  },
+  {
+    "team_id": 275,
+    "team": "Harvard",
+    "players": 20,
+    "status": "ok",
+    "error": null,
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/108/roster?season=2027",
+    "athletics_error": "Page does not confirm men\u2019s basketball roster and requested season"
+  },
+  {
+    "team_id": 671,
+    "team": "Louisiana",
+    "players": 16,
+    "status": "ok",
+    "error": null,
+    "source": "athletics",
+    "source_url": "https://ragincajuns.com/sports/mens-basketball/roster/2026-27",
+    "athletics_error": null
+  }
+]

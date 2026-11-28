@@ -1,0 +1,10 @@
+[
+  {
+    "file": "/Users/dwillis/code/mbb-game-data/769-western-carolina/2026-27/16117.json",
+    "team": "Western Caro.",
+    "score": 63,
+    "shooting_points": 61,
+    "selected_duplicate_source": "file:///Users/dwillis/code/mbb-game-data/749-wake-forest/2026-27/14803.json",
+    "analysis_status": "Excluded by existing scorecard shooting/score consistency validation; the selected Wake Forest duplicate has the same discrepancy."
+  }
+]

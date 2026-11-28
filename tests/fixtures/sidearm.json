@@ -1,0 +1,47 @@
+{
+  "Game": {
+    "Type": "BasketballGame",
+    "PeriodsRegulation": 2,
+    "Date": "2/8/2026",
+    "HomeTeam": {
+      "Id": "MINN",
+      "Name": "Minnesota",
+      "Score": 62,
+      "CurrentRecord": "11-13,4-9 Big Ten",
+      "PostgameRecord": "",
+      "NcaaSchoolCode": "",
+      "Color": "#EEEEEE",
+      "TextColor": "#232323",
+      "Logo": "https://admin.umterps.com/images/logos/Minnesota-200.png",
+      "Url": null,
+      "PeriodScores": [
+        33,
+        29
+      ],
+      "PeriodTimeouts": [
+        0,
+        2
+      ]
+    },
+    "VisitingTeam": {
+      "Id": "MD",
+      "Name": "Maryland",
+      "Score": 67,
+      "CurrentRecord": "9-14,2-10 Big Ten",
+      "PostgameRecord": "",
+      "NcaaSchoolCode": "",
+      "Color": "#CF102D",
+      "TextColor": "#FFCC00",
+      "Logo": "https://admin.umterps.com/images/logos/site/site.png",
+      "Url": "https://admin.umterps.com",
+      "PeriodScores": [
+        32,
+        35
+      ],
+      "PeriodTimeouts": [
+        1,
+        3
+      ]
+    }
+  }
+}

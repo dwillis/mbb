@@ -1,0 +1,410 @@
+{
+  "completed_at": "2026-11-28T14:37:49.840436+00:00",
+  "division_i_teams_audited": 365,
+  "retry_teams": 92,
+  "new_files_saved": 604,
+  "already_recovered_files_skipped": 2,
+  "source_verified_aliases_added": 35,
+  "remaining_failed": 10,
+  "remaining_unavailable": 5,
+  "remaining_discovery_errors": [
+    {
+      "team": "Central Connecticut",
+      "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded."
+    },
+    {
+      "team": "Tennessee Tech",
+      "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded."
+    }
+  ],
+  "remaining_failed_teams": [
+    {
+      "team": "Oregon",
+      "failed": 1,
+      "refs": [
+        "24692"
+      ]
+    },
+    {
+      "team": "Harvard",
+      "failed": 9,
+      "refs": [
+        "33317",
+        "33318",
+        "33529",
+        "33319",
+        "33320",
+        "33321",
+        "33322",
+        "33323",
+        "33324"
+      ]
+    }
+  ],
+  "notes": [
+    "Harvard returns an access-challenge HTML page instead of game JSON.",
+    "Oregon game 24692 returns an empty response and its box-score page returns 404.",
+    "Central Connecticut and Tennessee Tech use PrestoSports schedule pages; the Sidearm/WMT discovery paths do not find game feeds.",
+    "Five WMT October listings have no scores, team stats, or play-by-play, rather than completed box scores."
+  ],
+  "archive_before": {
+    "season": "2026-27",
+    "division": "I",
+    "teams": 349,
+    "indexed_games": 1492,
+    "rows": 2588,
+    "rows_without_box_score": 0,
+    "files_scanned": 2254,
+    "data_dir": "/Users/dwillis/code/mbb-game-data",
+    "exhibition_rows": 137,
+    "neutral_rows": 440,
+    "rows_unknown_game_type": 484,
+    "rows_unknown_venue": 484,
+    "files_unreadable": 0,
+    "files_unsupported": 0,
+    "games_incomplete": 3,
+    "entries_outside_season_window": 0,
+    "games_unidentified": 0,
+    "duplicates": 759
+  },
+  "archive_after": {
+    "season": "2026-27",
+    "division": "I",
+    "teams": 364,
+    "indexed_games": 1656,
+    "rows": 2958,
+    "rows_without_box_score": 0,
+    "files_scanned": 2858,
+    "data_dir": "/Users/dwillis/code/mbb-game-data",
+    "exhibition_rows": 137,
+    "neutral_rows": 504,
+    "rows_unknown_game_type": 470,
+    "rows_unknown_venue": 470,
+    "files_unreadable": 0,
+    "files_unsupported": 0,
+    "games_incomplete": 3,
+    "entries_outside_season_window": 0,
+    "games_unidentified": 0,
+    "duplicates": 1199
+  },
+  "comparison_teams_before": 254,
+  "comparison_teams_after": 340,
+  "maryland_adjusted_net_before": 3.398735454237371,
+  "maryland_adjusted_net_after": 3.706456722405738,
+  "scorecard_cutoff": "2026-11-27",
+  "recovered_files_validated": 604,
+  "source_data_issues": [
+    {
+      "file": "/Users/dwillis/code/mbb-game-data/769-western-carolina/2026-27/16117.json",
+      "team": "Western Caro.",
+      "score": 63,
+      "shooting_points": 61,
+      "selected_duplicate_source": "file:///Users/dwillis/code/mbb-game-data/749-wake-forest/2026-27/14803.json",
+      "analysis_status": "Excluded by existing scorecard shooting/score consistency validation; the selected Wake Forest duplicate has the same discrepancy."
+    }
+  ],
+  "game_log_columns": 60,
+  "remaining_coverage": [
+    {
+      "team_id": 127,
+      "team": "Central Connecticut",
+      "conference": "Northeast Conference",
+      "usable_games": 0,
+      "known_completed_di_games": 5,
+      "coverage": 0.0,
+      "eligible": false,
+      "reason": "fewer than 5 usable games; insufficient coverage of known completed DI schedule",
+      "excluded_games": 0,
+      "missing_known_games": 5
+    },
+    {
+      "team_id": 147,
+      "team": "Clemson",
+      "conference": "Atlantic Coast Conference",
+      "usable_games": 8,
+      "known_completed_di_games": 9,
+      "coverage": 0.8888888888888888,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 153,
+      "team": "Colgate",
+      "conference": "Patriot League",
+      "usable_games": 4,
+      "known_completed_di_games": 5,
+      "coverage": 0.8,
+      "eligible": false,
+      "reason": "fewer than 5 usable games",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 157,
+      "team": "Colorado",
+      "conference": "Big 12 Conference",
+      "usable_games": 7,
+      "known_completed_di_games": 8,
+      "coverage": 0.875,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 1,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 156,
+      "team": "Colorado St.",
+      "conference": "Pac-12 Conference",
+      "usable_games": 8,
+      "known_completed_di_games": 9,
+      "coverage": 0.8888888888888888,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 1,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 172,
+      "team": "Dartmouth",
+      "conference": "Ivy League",
+      "usable_games": 4,
+      "known_completed_di_games": 5,
+      "coverage": 0.8,
+      "eligible": false,
+      "reason": "fewer than 5 usable games",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 260,
+      "team": "Gonzaga",
+      "conference": "Pac-12 Conference",
+      "usable_games": 5,
+      "known_completed_di_games": 6,
+      "coverage": 0.8333333333333334,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 19651,
+      "team": "High Point",
+      "conference": "Big South Conference",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 1,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 327,
+      "team": "Kansas State",
+      "conference": "Big 12 Conference",
+      "usable_games": 7,
+      "known_completed_di_games": 8,
+      "coverage": 0.875,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 355,
+      "team": "Liberty",
+      "conference": "Conference USA",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 669,
+      "team": "Missouri St.",
+      "conference": "Conference USA",
+      "usable_games": 2,
+      "known_completed_di_games": 3,
+      "coverage": 0.6666666666666666,
+      "eligible": false,
+      "reason": "fewer than 5 usable games; insufficient coverage of known completed DI schedule",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 493,
+      "team": "North Dakota State",
+      "conference": "Summit League",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 497,
+      "team": "North Texas",
+      "conference": "American Conference",
+      "usable_games": 4,
+      "known_completed_di_games": 5,
+      "coverage": 0.8,
+      "eligible": false,
+      "reason": "fewer than 5 usable games",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 527,
+      "team": "Oral Roberts",
+      "conference": "Summit League",
+      "usable_games": 5,
+      "known_completed_di_games": 6,
+      "coverage": 0.8333333333333334,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 11504,
+      "team": "Queens (NC)",
+      "conference": "Atlantic Sun Conference",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 562,
+      "team": "Quinnipiac",
+      "conference": "Metro Conference",
+      "usable_games": 5,
+      "known_completed_di_games": 6,
+      "coverage": 0.8333333333333334,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 590,
+      "team": "Sacred Heart",
+      "conference": "Metro Conference",
+      "usable_games": 4,
+      "known_completed_di_games": 5,
+      "coverage": 0.8,
+      "eligible": false,
+      "reason": "fewer than 5 usable games",
+      "excluded_games": 2,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 609,
+      "team": "Saint Louis",
+      "conference": "Atlantic 10 Conference",
+      "usable_games": 7,
+      "known_completed_di_games": 8,
+      "coverage": 0.875,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 1,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 674,
+      "team": "Stanford",
+      "conference": "Atlantic Coast Conference",
+      "usable_games": 8,
+      "known_completed_di_games": 10,
+      "coverage": 0.8,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 2,
+      "missing_known_games": 2
+    },
+    {
+      "team_id": 688,
+      "team": "Syracuse",
+      "conference": "Atlantic Coast Conference",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 4,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 690,
+      "team": "Temple",
+      "conference": "American Conference",
+      "usable_games": 6,
+      "known_completed_di_games": 7,
+      "coverage": 0.8571428571428571,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 1,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 749,
+      "team": "Wake Forest",
+      "conference": "Atlantic Coast Conference",
+      "usable_games": 7,
+      "known_completed_di_games": 8,
+      "coverage": 0.875,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 756,
+      "team": "Washington",
+      "conference": "Big Ten Conference",
+      "usable_games": 5,
+      "known_completed_di_games": 6,
+      "coverage": 0.8333333333333334,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 4,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 769,
+      "team": "Western Carolina",
+      "conference": "Southern Conference",
+      "usable_games": 4,
+      "known_completed_di_games": 5,
+      "coverage": 0.8,
+      "eligible": false,
+      "reason": "fewer than 5 usable games",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    },
+    {
+      "team_id": 2915,
+      "team": "Wofford",
+      "conference": "Southern Conference",
+      "usable_games": 5,
+      "known_completed_di_games": 6,
+      "coverage": 0.8333333333333334,
+      "eligible": true,
+      "reason": "",
+      "excluded_games": 3,
+      "missing_known_games": 1
+    }
+  ],
+  "tests_passed": 104
+}

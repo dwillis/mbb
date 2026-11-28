@@ -1,0 +1,3724 @@
+[
+  {
+    "team_id": 26172,
+    "team": "A&M-Corpus Christi",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goislanders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2,
+    "team": "Abilene Christian",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://acusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 721,
+    "team": "Air Force",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goairforcefalcons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 20,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 5,
+    "team": "Akron",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gozips.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 8,
+    "team": "Alabama",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://rolltide.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 6,
+    "team": "Alabama A&M",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://aamusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 7,
+    "team": "Alabama State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bamastatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 14,
+    "team": "Albany",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ualbanysports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 17,
+    "team": "Alcorn State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://alcornsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 23,
+    "team": "American",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://aueagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 27,
+    "team": "Appalachian State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://appstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 29,
+    "team": "Arizona",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://arizonawildcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 28,
+    "team": "Arizona State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://thesundevils.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {
+      "year": 13,
+      "jersey": 1
+    }
+  },
+  {
+    "team_id": 31,
+    "team": "Arkansas",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://arkansasrazorbacks.com/sport/m-baskbl/roster/",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 30,
+    "team": "Arkansas St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://astateredwolves.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 32,
+    "team": "Arkansas-Little Rock",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lrtrojans.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2678,
+    "team": "Arkansas-Pine Bluff",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uapblionsroar.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 725,
+    "team": "Army",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goarmywestpoint.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 37,
+    "team": "Auburn",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://auburntigers.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 43,
+    "team": "Austin Peay",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://letsgopeay.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 12,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 47,
+    "team": "Ball State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ballstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 51,
+    "team": "Baylor",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://baylorbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 52,
+    "team": "Bellarmine",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://athletics.bellarmine.edu/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 14927,
+    "team": "Belmont",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://belmontbruins.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 61,
+    "team": "Bethune-Cookman",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bcuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 62,
+    "team": "Binghamton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://binghamtonbearcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 66,
+    "team": "Boise State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://broncosports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 68,
+    "team": "Boston",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goterriers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 67,
+    "team": "Boston College",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bceagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 71,
+    "team": "Bowling Green",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bgsufalcons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 72,
+    "team": "Bradley",
+    "url_status": "verified",
+    "athletics_error": "Implausible athletics roster count: 0",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/71/roster?season=2027",
+    "status": "ok",
+    "players": 15
+  },
+  {
+    "team_id": 77,
+    "team": "Brigham Young",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://byucougars.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 14,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "position": 14,
+      "year": 14
+    }
+  },
+  {
+    "team_id": 80,
+    "team": "Brown",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://brownbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 81,
+    "team": "Bryant",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bryantbulldogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 83,
+    "team": "Bucknell",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bucknellbison.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 86,
+    "team": "Buffalo",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ubbulls.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 87,
+    "team": "Butler",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://butlersports.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 101,
+    "team": "CSUN",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gomatadors.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 90,
+    "team": "Cal Poly",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gopoly.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 94,
+    "team": "Cal State Bakersfield",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gorunners.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 97,
+    "team": "Cal State Fullerton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fullertontitans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 107,
+    "team": "California",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://calbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 30135,
+    "team": "California Baptist",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cbulancers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 115,
+    "team": "Campbell",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gocamels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 116,
+    "team": "Canisius",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gogriffs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1004,
+    "team": "Central Arkansas",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucasports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ccsubluedevils.com/sports/mbkb/2026-27/roster",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 128,
+    "team": "Central Florida",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucfknights.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 129,
+    "team": "Central Michigan",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cmuchippewas.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 48,
+    "team": "Charleston Southern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://csusports.com:443/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 458,
+    "team": "Charlotte",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://charlotte49ers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 693,
+    "team": "Chattanooga",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gomocs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 136,
+    "team": "Chicago State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://www.gocsucougars.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 140,
+    "team": "Cincinnati",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobearcats.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {
+      "year": 16,
+      "height": 15
+    }
+  },
+  {
+    "team_id": 147,
+    "team": "Clemson",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://clemsontigers.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {
+      "year": 7,
+      "position": 1
+    }
+  },
+  {
+    "team_id": 148,
+    "team": "Cleveland State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://csuvikings.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 149,
+    "team": "Coastal Carolina",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goccusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 153,
+    "team": "Colgate",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://colgateathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1014,
+    "team": "College of Charleston",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cofcsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 157,
+    "team": "Colorado",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cubuffs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 156,
+    "team": "Colorado St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://csurams.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 158,
+    "team": "Columbia",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gocolumbialions.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 165,
+    "team": "Coppin State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://coppinstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 167,
+    "team": "Cornell",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cornellbigred.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 19,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 169,
+    "team": "Creighton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gocreighton.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 172,
+    "team": "Dartmouth",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://dartmouthsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 173,
+    "team": "Davidson",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://davidsonwildcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 175,
+    "team": "Dayton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://daytonflyers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 176,
+    "team": "DePaul",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://depaulbluedemons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 180,
+    "team": "Delaware",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://bluehens.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 178,
+    "team": "Delaware State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://dsuhornets.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {
+      "height": 1,
+      "hometown": 1
+    }
+  },
+  {
+    "team_id": 183,
+    "team": "Denver",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://denverpioneers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 184,
+    "team": "Detroit Mercy",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://detroittitans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 189,
+    "team": "Drake",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://godrakebulldogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 191,
+    "team": "Drexel",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://drexeldragons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 193,
+    "team": "Duke",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goduke.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 194,
+    "team": "Duquesne",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goduquesne.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 196,
+    "team": "East Carolina",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ecupirates.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 198,
+    "team": "East Tennessee State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://etsubucs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 201,
+    "team": "Eastern Illinois",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://eiupanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 202,
+    "team": "Eastern Kentucky",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ekusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 204,
+    "team": "Eastern Michigan",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://emueagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 207,
+    "team": "Eastern Washington",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goeags.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1068,
+    "team": "Elon",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://elonphoenix.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 219,
+    "team": "Evansville",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gopurpleaces.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 231,
+    "team": "FIU",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fiusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 220,
+    "team": "Fairfield",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fairfieldstags.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 222,
+    "team": "Fairleigh Dickinson",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fduknights.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 235,
+    "team": "Florida",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://floridagators.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 228,
+    "team": "Florida A&M",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://famuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 229,
+    "team": "Florida Atlantic",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fausports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 28755,
+    "team": "Florida Gulf Coast",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fgcuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 234,
+    "team": "Florida St",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://seminoles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 236,
+    "team": "Fordham",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fordhamsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 96,
+    "team": "Fresno State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobulldogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 244,
+    "team": "Furman",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://furmanpaladins.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1092,
+    "team": "Gardner-Webb",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gwusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 248,
+    "team": "George Mason",
+    "url_status": "verified",
+    "athletics_error": "Implausible athletics roster count: 0",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2244/roster?season=2027",
+    "status": "ok",
+    "players": 17
+  },
+  {
+    "team_id": 249,
+    "team": "George Washington",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gwsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 251,
+    "team": "Georgetown",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://guhoyas.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 257,
+    "team": "Georgia",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://georgiadogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 253,
+    "team": "Georgia Southern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gseagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 254,
+    "team": "Georgia State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://georgiastatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 255,
+    "team": "Georgia Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "position": 15,
+      "height": 15,
+      "year": 15,
+      "hometown": 15
+    }
+  },
+  {
+    "team_id": 260,
+    "team": "Gonzaga",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gozags.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 261,
+    "team": "Grambling",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gsutigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {
+      "hometown": 1
+    }
+  },
+  {
+    "team_id": 1104,
+    "team": "Grand Canyon",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gculopes.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 794,
+    "team": "Green Bay",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://greenbayphoenix.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 270,
+    "team": "Hampton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hamptonpirates.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 275,
+    "team": "Harvard",
+    "url_status": "verified",
+    "athletics_error": "Local clients receive an Incapsula challenge page; official URL confirmed by web retrieval",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/108/roster?season=2027",
+    "status": "ok",
+    "players": 20
+  },
+  {
+    "team_id": 277,
+    "team": "Hawaii",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hawaiiathletics.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 19651,
+    "team": "High Point",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://highpointpanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 283,
+    "team": "Hofstra",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gohofstra.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 285,
+    "team": "Holy Cross",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goholycross.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 288,
+    "team": "Houston",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uhcougars.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 287,
+    "team": "Houston Christian",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hcuhuskies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 290,
+    "team": "Howard",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hubison.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2699,
+    "team": "IUPUI",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://iuindyjags.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 295,
+    "team": "Idaho",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://govandals.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 294,
+    "team": "Idaho St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://isubengals.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 301,
+    "team": "Illinois",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fightingillini.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 299,
+    "team": "Illinois State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goredbirds.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 302,
+    "team": "Illinois-Chicago",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uicflames.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2743,
+    "team": "Incarnate Word",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uiwcardinals.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 306,
+    "team": "Indiana",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://iuhoosiers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 305,
+    "team": "Indiana State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gosycamores.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 310,
+    "team": "Iona",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ionagaels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 312,
+    "team": "Iowa",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hawkeyesports.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 14,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 311,
+    "team": "Iowa State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cyclones.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 314,
+    "team": "Jackson St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gojsutigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 316,
+    "team": "Jacksonville",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://judolphins.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 315,
+    "team": "Jacksonville St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://jaxstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 317,
+    "team": "James Madison",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://jmusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 328,
+    "team": "Kansas",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://kuathletics.com/sports/mbball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2707,
+    "team": "Kansas City",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://kcroos.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 327,
+    "team": "Kansas State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://www.kstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1157,
+    "team": "Kennesaw State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ksuowls.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 331,
+    "team": "Kent State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://kentstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 334,
+    "team": "Kentucky",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ukathletics.com/sports/mbball/roster/season/2026-27/",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 365,
+    "team": "LSU",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lsusports.net/sports/mb/roster/season/2026-27",
+    "status": "ok",
+    "players": 14,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "hometown": 14
+    }
+  },
+  {
+    "team_id": 340,
+    "team": "LaSalle",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goexplorers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 342,
+    "team": "Lafayette",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goleopards.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 346,
+    "team": "Lamar",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lamarcardinals.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {
+      "year": 13
+    }
+  },
+  {
+    "team_id": 349,
+    "team": "Le Moyne",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lemoynedolphins.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 352,
+    "team": "Lehigh",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lehighsports.com/sports/mens-basketball/roster/2026-2027",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 355,
+    "team": "Liberty",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://libertyflames.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 30136,
+    "team": "Lindenwood (MO)",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lindenwoodlions.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 28600,
+    "team": "Lipscomb",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lipscombsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 99,
+    "team": "Long Beach State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://longbeachstate.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 361,
+    "team": "Long Island",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://www.liuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 363,
+    "team": "Longwood",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://longwoodlancers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 671,
+    "team": "Louisiana",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ragincajuns.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16
+  },
+  {
+    "team_id": 498,
+    "team": "Louisiana Monroe",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ulmwarhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 366,
+    "team": "Louisiana Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://latechsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 367,
+    "team": "Louisville",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gocards.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 370,
+    "team": "Loyola Marymount",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lmulions.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 371,
+    "team": "Loyola-Chicago",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://loyolaramblers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 369,
+    "team": "Loyola-Maryland",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://loyolagreyhounds.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {
+      "position": 5
+    }
+  },
+  {
+    "team_id": 380,
+    "team": "Maine",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goblackbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 381,
+    "team": "Manhattan",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gojaspers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 386,
+    "team": "Marist",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goredfoxes.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {
+      "position": 3
+    }
+  },
+  {
+    "team_id": 387,
+    "team": "Marquette",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gomarquette.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 388,
+    "team": "Marshall",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://herdzone.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://umterps.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 393,
+    "team": "Maryland-Eastern Shore",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://umeshawksports.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 400,
+    "team": "Massachusetts",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://umassathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 402,
+    "team": "McNeese State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mcneesesports.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 404,
+    "team": "Memphis",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gotigersgo.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 406,
+    "team": "Mercer",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mercerbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16
+  },
+  {
+    "team_id": 408,
+    "team": "Mercyhurst",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hurstathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 410,
+    "team": "Merrimack",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://merrimackathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 415,
+    "team": "Miami",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://miamihurricanes.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 414,
+    "team": "Miami Ohio",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://miamiredhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 418,
+    "team": "Michigan",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mgoblue.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 416,
+    "team": "Michigan State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://msuspartans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 419,
+    "team": "Middle Tennessee",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goblueraiders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 797,
+    "team": "Milwaukee",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mkepanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 428,
+    "team": "Minnesota",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gophersports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 433,
+    "team": "Mississippi",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://olemisssports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 430,
+    "team": "Mississippi State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hailstate.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 432,
+    "team": "Mississippi Valley State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mvsusports.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 434,
+    "team": "Missouri",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mutigers.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 669,
+    "team": "Missouri St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://missouristatebears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 439,
+    "team": "Monmouth",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://monmouthhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {
+      "jersey": 1
+    }
+  },
+  {
+    "team_id": 441,
+    "team": "Montana",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gogriz.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 440,
+    "team": "Montana State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://msubobcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 444,
+    "team": "Morehead State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://msueagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 446,
+    "team": "Morgan St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://morganstatebears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 450,
+    "team": "Mount St. Mary's",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://mountathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 454,
+    "team": "Murray State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goracers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 488,
+    "team": "N.C. A&T",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ncataggies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 490,
+    "team": "NC State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gopack.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 726,
+    "team": "Navy",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://navysports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 23,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 463,
+    "team": "Nebraska",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://huskers.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 466,
+    "team": "Nevada",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nevadawolfpack.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 469,
+    "team": "New Hampshire",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://unhwildcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 470,
+    "team": "New Haven",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://newhavenchargers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 20,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 471,
+    "team": "New Jersey Institute of Technology",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://njithighlanders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 473,
+    "team": "New Mexico",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://golobos.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {
+      "jersey": 3,
+      "year": 9
+    }
+  },
+  {
+    "team_id": 472,
+    "team": "New Mexico State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nmstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 474,
+    "team": "New Orleans",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://privateersports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 482,
+    "team": "Niagara",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://purpleeagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 483,
+    "team": "Nicholls State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://geauxcolonels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 485,
+    "team": "Norfolk State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nsuspartans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 487,
+    "team": "North Alabama",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://roarlions.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 457,
+    "team": "North Carolina",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goheels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 489,
+    "team": "North Carolina Central",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nccueaglepride.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 494,
+    "team": "North Dakota",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fightinghawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 493,
+    "team": "North Dakota State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobison.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2711,
+    "team": "North Florida",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://unfospreys.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 497,
+    "team": "North Texas",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://meangreensports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 500,
+    "team": "Northeastern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nuhuskies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 501,
+    "team": "Northern Arizona",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nauathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 502,
+    "team": "Northern Colorado",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uncbears.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 503,
+    "team": "Northern Illinois",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://niuhuskies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 504,
+    "team": "Northern Iowa",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://unipanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 505,
+    "team": "Northern Kentucky",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nkunorse.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 12,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 509,
+    "team": "Northwestern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nusports.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 13,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 508,
+    "team": "Northwestern State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://nsudemons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 513,
+    "team": "Notre Dame",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://fightingirish.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 514,
+    "team": "Oakland",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goldengrizzlies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 519,
+    "team": "Ohio",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ohiobobcats.com/sports/mbball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 518,
+    "team": "Ohio State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ohiostatebuckeyes.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 522,
+    "team": "Oklahoma",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://soonersports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 521,
+    "team": "Oklahoma State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://okstate.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 523,
+    "team": "Old Dominion",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://odusports.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 17,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "position": 17,
+      "height": 17,
+      "year": 17,
+      "hometown": 17
+    }
+  },
+  {
+    "team_id": 464,
+    "team": "Omaha",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://omahamavs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 527,
+    "team": "Oral Roberts",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://oruathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 529,
+    "team": "Oregon",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goducks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 528,
+    "team": "Oregon State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://osubeavers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 534,
+    "team": "Pacific",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://pacifictigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gopsusports.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 14,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 540,
+    "team": "Pennsylvania",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://pennathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 19,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 541,
+    "team": "Pepperdine",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://pepperdinewaves.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 545,
+    "team": "Pittsburgh",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://pittsburghpanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 551,
+    "team": "Portland",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://portlandpilots.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 550,
+    "team": "Portland State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goviks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 553,
+    "team": "Prairie View A&M",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://pvpanthers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1320,
+    "team": "Presbyterian College",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobluehose.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 554,
+    "team": "Princeton",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goprincetontigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 21,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 556,
+    "team": "Providence",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://friars.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 559,
+    "team": "Purdue",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://purduesports.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 308,
+    "team": "Purdue-Fort Wayne",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gomastodons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://queensathletics.com/sports/mens-basketball/roster/2026-2027",
+    "status": "ok",
+    "players": 19,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 562,
+    "team": "Quinnipiac",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobobcats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 563,
+    "team": "Radford",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://radfordathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 572,
+    "team": "Rhode Island",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gorhody.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 574,
+    "team": "Rice",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://riceowls.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 575,
+    "team": "Richmond",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://richmondspiders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 576,
+    "team": "Rider",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobroncs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 579,
+    "team": "Robert Morris",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://rmucolonials.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 587,
+    "team": "Rutgers",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://scarletknights.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 660,
+    "team": "SIUE",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://siuecougars.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 102,
+    "team": "Sacramento State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hornetsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 590,
+    "team": "Sacred Heart",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://sacredheartpioneers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 606,
+    "team": "Saint Joseph's (PA)",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://sjuhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 609,
+    "team": "Saint Louis",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://slubillikens.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 610,
+    "team": "Saint Mary's (CA)",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://smcgaels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 617,
+    "team": "Saint Peter's",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://saintpeterspeacocks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 624,
+    "team": "Sam Houston State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobearkats.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 625,
+    "team": "Samford",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://samfordsports.com/sports/mens-basketball/roster/2026",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 627,
+    "team": "San Diego",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://usdtoreros.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 626,
+    "team": "San Diego State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goaztecs.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 629,
+    "team": "San Francisco",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://usfdons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 630,
+    "team": "San Jose State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://sjsuspartans.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 631,
+    "team": "Santa Clara",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://santaclarabroncos.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1356,
+    "team": "Seattle",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goseattleu.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {
+      "year": 16
+    }
+  },
+  {
+    "team_id": 635,
+    "team": "Seton Hall",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://shupirates.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 639,
+    "team": "Siena",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://sienasaints.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 646,
+    "team": "South Alabama",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://usajaguars.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 648,
+    "team": "South Carolina",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gamecocksonline.com/sports/mbball/roster/season/2026-27/",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 647,
+    "team": "South Carolina St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://www.scsuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {
+      "position": 1
+    }
+  },
+  {
+    "team_id": 650,
+    "team": "South Dakota",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goyotes.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 649,
+    "team": "South Dakota State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gojacks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 651,
+    "team": "South Florida",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gousfbulls.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 654,
+    "team": "Southeast Missouri State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://semoredhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 655,
+    "team": "Southeastern Louisiana",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lionsports.net/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 665,
+    "team": "Southern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gojagsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 657,
+    "team": "Southern Cal",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://usctrojans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 659,
+    "team": "Southern Ill.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://siusalukis.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 661,
+    "team": "Southern Ind.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://usiscreamingeagles.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 663,
+    "team": "Southern Methodist",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://smumustangs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 664,
+    "team": "Southern Miss",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://southernmiss.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 667,
+    "team": "Southern Utah",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://suutbirds.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 596,
+    "team": "St. Bonaventure",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gobonnies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 603,
+    "team": "St. John's",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://redstormsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 620,
+    "team": "St. Thomas (MN)",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tommiesports.com/sports/mbball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 674,
+    "team": "Stanford",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gostanford.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 676,
+    "team": "Stephen F. Austin",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://sfajacks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 678,
+    "team": "Stetson",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gohatters.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 682,
+    "team": "Stonehill",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://stonehillskyhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 683,
+    "team": "Stony Brook",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://stonybrookathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 688,
+    "team": "Syracuse",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://cuse.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 1395,
+    "team": "Tarleton St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tarletonsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 690,
+    "team": "Temple",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://owlsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 694,
+    "team": "Tennessee",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 691,
+    "team": "Tennessee St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tsutigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 692,
+    "team": "Tennessee Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://www.ttusports.com/sports/mbkb/2026-27/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 199,
+    "team": "Tex. A&M-Commerce",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://lionathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 703,
+    "team": "Texas",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://texaslonghorns.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 697,
+    "team": "Texas A&M",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://12thman.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 17,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 698,
+    "team": "Texas Christian",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gofrogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 699,
+    "team": "Texas Southern",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tsusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 670,
+    "team": "Texas State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://txst.com/sports/mens-basketball/roster",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {
+      "year": 15
+    }
+  },
+  {
+    "team_id": 700,
+    "team": "Texas Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://texastech.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 702,
+    "team": "Texas-Arlington",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utamavs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 704,
+    "team": "Texas-El Paso",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utepminers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 141,
+    "team": "The Citadel",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://citadelsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 709,
+    "team": "Toledo",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utrockets.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 711,
+    "team": "Towson",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://towsontigers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 716,
+    "team": "Troy",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://troytrojans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 718,
+    "team": "Tulane",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tulanegreenwave.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 719,
+    "team": "Tulsa",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tulsahurricane.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 9,
+    "team": "UAB",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uabsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 13,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 108,
+    "team": "UC Davis",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucdavisaggies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 109,
+    "team": "UC Irvine",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucirvinesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 18,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 111,
+    "team": "UC Riverside",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gohighlanders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 112,
+    "team": "UC San Diego",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucsdtritons.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 104,
+    "team": "UC Santa Barbara",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ucsbgauchos.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 110,
+    "team": "UCLA",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uclabruins.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "year": 1
+    }
+  },
+  {
+    "team_id": 164,
+    "team": "UConn",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uconnhuskies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 391,
+    "team": "UMBC",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://umbcretrievers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 368,
+    "team": "UMass Lowell",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goriverhawks.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 12,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 456,
+    "team": "UNC Asheville",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uncabulldogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 459,
+    "team": "UNC Greensboro",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uncgspartans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 460,
+    "team": "UNCW",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uncwsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 465,
+    "team": "UNLV",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://unlvrebels.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 10411,
+    "team": "USC Upstate",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://upstatespartans.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 695,
+    "team": "UT Martin",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utmsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 536,
+    "team": "UT-Rio Grande Valley",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goutrgv.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 706,
+    "team": "UT-San Antonio",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goutsa.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 732,
+    "team": "Utah",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utahutes.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 731,
+    "team": "Utah St.",
+    "url_status": "verified",
+    "athletics_error": "Implausible athletics roster count: 0",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/328/roster?season=2027",
+    "status": "ok",
+    "players": 15
+  },
+  {
+    "team_id": 30095,
+    "team": "Utah Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://utahtechtrailblazers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 30024,
+    "team": "Utah Valley",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gouvu.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 741,
+    "team": "VMI",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://vmikeydets.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 735,
+    "team": "Valparaiso",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://valpoathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 736,
+    "team": "Vanderbilt",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://vucommodores.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {
+      "position": 15
+    }
+  },
+  {
+    "team_id": 738,
+    "team": "Vermont",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uvmathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 739,
+    "team": "Villanova",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://villanova.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 746,
+    "team": "Virginia",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://virginiasports.com/sports/mbball/roster/season/2026-27",
+    "status": "ok",
+    "players": 18,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 740,
+    "team": "Virginia Commonwealth",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://vcuathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 742,
+    "team": "Virginia Tech",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://hokiesports.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 15,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 748,
+    "team": "Wagner",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wagnerathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 749,
+    "team": "Wake Forest",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://godeacs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 756,
+    "team": "Washington",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gohuskies.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 754,
+    "team": "Washington State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wsucougars.com/sports/mens-basketball/roster/season/2026-27",
+    "status": "ok",
+    "players": 16,
+    "parser": "rendered WMT season fields",
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 758,
+    "team": "Weber State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://weberstatesports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 11740,
+    "team": "West Florida",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goargos.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 766,
+    "team": "West Georgia",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uwgathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 768,
+    "team": "West Virginia",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wvusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 769,
+    "team": "Western Carolina",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://catamountsports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 771,
+    "team": "Western Illinois",
+    "url_status": "verified",
+    "athletics_error": "Implausible athletics roster count: 0",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2710/roster?season=2027",
+    "status": "ok",
+    "players": 13
+  },
+  {
+    "team_id": 772,
+    "team": "Western Ky.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wkusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 774,
+    "team": "Western Michigan",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wmubroncos.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 782,
+    "team": "Wichita State",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goshockers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 786,
+    "team": "William & Mary",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://tribeathletics.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 792,
+    "team": "Winthrop",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://winthropeagles.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 796,
+    "team": "Wisconsin",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://uwbadgers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 2915,
+    "team": "Wofford",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://woffordterriers.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 16,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 810,
+    "team": "Wright St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://wsuraiders.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 811,
+    "team": "Wyoming",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://gowyo.com/sports/mens-basketball/roster/2026",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 812,
+    "team": "Xavier",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://goxavier.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 17,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 813,
+    "team": "Yale",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://yalebulldogs.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 15,
+    "espn_supplement_fields": {}
+  },
+  {
+    "team_id": 817,
+    "team": "Youngstown St.",
+    "url_status": "verified",
+    "source": "athletics",
+    "source_url": "https://ysusports.com/sports/mens-basketball/roster/2026-27",
+    "status": "ok",
+    "players": 14,
+    "espn_supplement_fields": {}
+  }
+]

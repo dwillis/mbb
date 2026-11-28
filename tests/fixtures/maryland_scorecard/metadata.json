@@ -1,0 +1,175 @@
+{
+  "season": "2026-27",
+  "records": [
+    {
+      "date": "2026-10-11",
+      "teams": [
+        255,
+        392
+      ],
+      "exhibition": true,
+      "neutral": true,
+      "home_id": null,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22455"
+    },
+    {
+      "date": "2026-10-18",
+      "teams": [
+        392,
+        768
+      ],
+      "exhibition": true,
+      "neutral": false,
+      "home_id": 392,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22397"
+    },
+    {
+      "date": "2026-11-02",
+      "teams": [
+        83,
+        392
+      ],
+      "exhibition": false,
+      "neutral": false,
+      "home_id": 392,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22398"
+    },
+    {
+      "date": "2026-11-07",
+      "teams": [
+        251,
+        392
+      ],
+      "exhibition": false,
+      "neutral": false,
+      "home_id": 251,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22399"
+    },
+    {
+      "date": "2026-11-13",
+      "teams": [
+        392,
+        746
+      ],
+      "exhibition": false,
+      "neutral": false,
+      "home_id": 392,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22400"
+    },
+    {
+      "date": "2026-11-16",
+      "teams": [
+        17,
+        392
+      ],
+      "exhibition": false,
+      "neutral": false,
+      "home_id": 392,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22401"
+    },
+    {
+      "date": "2026-11-20",
+      "teams": [
+        392,
+        748
+      ],
+      "exhibition": false,
+      "neutral": false,
+      "home_id": 392,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22402"
+    },
+    {
+      "date": "2026-11-24",
+      "teams": [
+        392,
+        694
+      ],
+      "exhibition": false,
+      "neutral": true,
+      "home_id": null,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22403"
+    },
+    {
+      "date": "2026-11-26",
+      "teams": [
+        392,
+        626
+      ],
+      "exhibition": false,
+      "neutral": true,
+      "home_id": null,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22404"
+    },
+    {
+      "date": "2026-11-27",
+      "teams": [
+        392,
+        529
+      ],
+      "exhibition": false,
+      "neutral": true,
+      "home_id": null,
+      "conference_game": false,
+      "completed": true,
+      "priority": 3,
+      "sources": [
+        "https://umterps.com/sports/mens-basketball/schedule/2026-27"
+      ],
+      "provider_key": "392/22405"
+    }
+  ]
+}

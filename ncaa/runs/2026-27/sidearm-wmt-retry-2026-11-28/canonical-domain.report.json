@@ -1,0 +1,23 @@
+{
+  "team_id": 315,
+  "team": "Jacksonville St.",
+  "found": 8,
+  "saved": 8,
+  "skipped": 0,
+  "failed": 0,
+  "unavailable": 0,
+  "unavailable_refs": [],
+  "failed_refs": [],
+  "method": "static",
+  "error": null,
+  "files": [
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8979.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8980.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8981.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8982.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8983.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8984.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8985.json",
+    "/Users/dwillis/code/mbb-game-data/315-jacksonville-st/2026-27/8986.json"
+  ]
+}

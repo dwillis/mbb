@@ -1,0 +1,498 @@
+[
+  {
+    "ncaa_id": 17,
+    "team": "Alcorn State",
+    "team_state": "MS",
+    "url": "https://alcornsports.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Southwestern Athletic Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://alcornsports.com/sports/womens-basketball",
+    "espn_id": "2016",
+    "espn_name": "Alcorn State Braves",
+    "aliases": [
+      "Alcorn",
+      "Alcorn St",
+      "Alcorn State Braves"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Southwestern Athletic Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "2016"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:45.720835+00:00",
+    "roster_url": "https://alcornsports.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "standard",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://alcornsports.com/sports/mens-basketball",
+        "roster_url": "https://alcornsports.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "standard",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:40:45.720835+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 83,
+    "team": "Bucknell",
+    "team_state": "PA",
+    "url": "https://bucknellbison.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Patriot League",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://bucknellbison.com/sports/womens-basketball",
+    "espn_id": "2083",
+    "espn_name": "Bucknell Bison",
+    "aliases": [
+      "Bucknell Bison"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Patriot League",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "2083"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:48.620724+00:00",
+    "roster_url": "https://bucknellbison.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "person_card",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://bucknellbison.com/sports/mens-basketball",
+        "roster_url": "https://bucknellbison.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:40:48.620724+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 251,
+    "team": "Georgetown",
+    "team_state": "DC",
+    "url": "https://guhoyas.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Big East Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://guhoyas.com/sports/womens-basketball",
+    "espn_id": "46",
+    "espn_name": "Georgetown Hoyas",
+    "aliases": [
+      "Georgetown Hoyas"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Big East Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "46"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:33.041652+00:00",
+    "roster_url": "https://guhoyas.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "standard",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://guhoyas.com/sports/mens-basketball",
+        "roster_url": "https://guhoyas.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "standard",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:40:33.041652+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 255,
+    "team": "Georgia Tech",
+    "team_state": "GA",
+    "url": "https://ramblinwreck.com/sports/m-baskbl",
+    "division": "I",
+    "conference": "Atlantic Coast Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://ramblinwreck.com/sports/w-baskbl/",
+    "espn_id": "59",
+    "espn_name": "Georgia Tech Yellow Jackets",
+    "aliases": [
+      "Georgia Tech Yellow Jackets"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Atlantic Coast Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "59"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:58.028959+00:00",
+    "roster_url": "https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27",
+    "scraper": {
+      "type": "nuxt_data",
+      "url_format": "season_path"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://ramblinwreck.com/sports/m-baskbl",
+        "roster_url": "https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27",
+        "scraper": {
+          "type": "nuxt_data",
+          "url_format": "season_path"
+        },
+        "verified_at": "2026-11-28T02:40:58.028959+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 392,
+    "team": "Maryland",
+    "team_state": "MD",
+    "url": "https://umterps.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Big Ten Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://umterps.com/sports/womens-basketball",
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:41:18.387226+00:00",
+    "roster_url": "https://umterps.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "person_card",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2025-26": {
+        "url": "https://umterps.com/sports/mens-basketball",
+        "roster_url": "https://umterps.com/sports/mens-basketball/roster/2025-26",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:12:35.129512+00:00"
+      },
+      "2026-27": {
+        "url": "https://umterps.com/sports/mens-basketball",
+        "roster_url": "https://umterps.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:41:18.387226+00:00"
+      }
+    },
+    "espn_id": "120",
+    "espn_name": "Maryland Terrapins",
+    "aliases": [
+      "Maryland Terrapins"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Big Ten Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "120"
+      }
+    }
+  },
+  {
+    "ncaa_id": 529,
+    "team": "Oregon",
+    "team_state": "OR",
+    "url": "https://goducks.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Big Ten Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://goducks.com/sports/womens-basketball",
+    "espn_id": "2483",
+    "espn_name": "Oregon Ducks",
+    "aliases": [
+      "Oregon Ducks"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Big Ten Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "2483"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:38.854634+00:00",
+    "roster_url": "https://goducks.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "person_card",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://goducks.com/sports/mens-basketball",
+        "roster_url": "https://goducks.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:40:38.854634+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 626,
+    "team": "San Diego State",
+    "team_state": "CA",
+    "url": "https://goaztecs.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Pac-12 Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://goaztecs.com/sports/womens-basketball",
+    "espn_id": "21",
+    "espn_name": "San Diego State Aztecs",
+    "aliases": [
+      "San Diego St",
+      "San Diego State Aztecs"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Pac-12 Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "21"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:46.083185+00:00",
+    "roster_url": "https://goaztecs.com/sports/mens-basketball/roster/season/2026-27",
+    "scraper": {
+      "type": "nuxt_data",
+      "url_format": "season_path"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://goaztecs.com/sports/mens-basketball",
+        "roster_url": "https://goaztecs.com/sports/mens-basketball/roster/season/2026-27",
+        "scraper": {
+          "type": "nuxt_data",
+          "url_format": "season_path"
+        },
+        "verified_at": "2026-11-28T02:40:46.083185+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 694,
+    "team": "Tennessee",
+    "team_state": "TN",
+    "url": "https://utsports.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Southeastern Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://utsports.com/sports/womens-basketball",
+    "espn_id": "2633",
+    "espn_name": "Tennessee Volunteers",
+    "aliases": [
+      "Tennessee Volunteers"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Southeastern Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "2633"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:40:36.060028+00:00",
+    "roster_url": "https://utsports.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "person_card",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://utsports.com/sports/mens-basketball",
+        "roster_url": "https://utsports.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:40:36.060028+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 746,
+    "team": "Virginia",
+    "team_state": "VA",
+    "url": "https://virginiasports.com/sports/mbball",
+    "division": "I",
+    "conference": "Atlantic Coast Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://virginiasports.com/sports/wbball/",
+    "espn_id": "258",
+    "espn_name": "Virginia Cavaliers",
+    "aliases": [
+      "Virginia Cavaliers"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Atlantic Coast Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "258"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:41:35.048232+00:00",
+    "roster_url": "https://virginiasports.com/sports/mbball/roster/season/2026-27",
+    "scraper": {
+      "type": "nuxt_data",
+      "url_format": "season_path"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://virginiasports.com/sports/mbball",
+        "roster_url": "https://virginiasports.com/sports/mbball/roster/season/2026-27",
+        "scraper": {
+          "type": "nuxt_data",
+          "url_format": "season_path"
+        },
+        "verified_at": "2026-11-28T02:41:35.048232+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 748,
+    "team": "Wagner",
+    "team_state": "NY",
+    "url": "https://wagnerathletics.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Northeast Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://wagnerathletics.com/sports/womens-basketball",
+    "espn_id": "2681",
+    "espn_name": "Wagner Seahawks",
+    "aliases": [
+      "Wagner Seahawks"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Northeast Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "2681"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:41:35.211046+00:00",
+    "roster_url": "https://wagnerathletics.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "standard",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://wagnerathletics.com/sports/mens-basketball",
+        "roster_url": "https://wagnerathletics.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "standard",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:41:35.211046+00:00"
+      }
+    }
+  },
+  {
+    "ncaa_id": 768,
+    "team": "West Virginia",
+    "team_state": "WV",
+    "url": "https://wvusports.com/sports/mens-basketball",
+    "division": "I",
+    "conference": "Big 12 Conference",
+    "status": "verified",
+    "source": "wbb directory seed; MBB sponsorship and membership unverified",
+    "seed_url": "https://wvusports.com/sports/womens-basketball",
+    "espn_id": "277",
+    "espn_name": "West Virginia Mountaineers",
+    "aliases": [
+      "West Virginia Mountaineers"
+    ],
+    "memberships": {
+      "2026-27": {
+        "division": "I",
+        "conference": "Big 12 Conference",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?groups=50&limit=1000&enable=groups&season=2027",
+        "retrieved_at": "2026-11-28T02:47:05.115035+00:00",
+        "espn_id": "277"
+      }
+    },
+    "verification_season": "2026-27",
+    "verified_at": "2026-11-28T02:41:22.910403+00:00",
+    "roster_url": "https://wvusports.com/sports/mens-basketball/roster/2026-27",
+    "scraper": {
+      "type": "person_card",
+      "url_format": "default"
+    },
+    "verification_error": "",
+    "verifications": {
+      "2026-27": {
+        "url": "https://wvusports.com/sports/mens-basketball",
+        "roster_url": "https://wvusports.com/sports/mens-basketball/roster/2026-27",
+        "scraper": {
+          "type": "person_card",
+          "url_format": "default"
+        },
+        "verified_at": "2026-11-28T02:41:22.910403+00:00"
+      }
+    }
+  }
+]

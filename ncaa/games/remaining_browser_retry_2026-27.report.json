@@ -1,0 +1,44 @@
+[
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "",
+    "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded.",
+    "files": []
+  },
+  {
+    "team_id": 275,
+    "team": "Harvard",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "",
+    "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded.",
+    "files": []
+  },
+  {
+    "team_id": 692,
+    "team": "Tennessee Tech",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "",
+    "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded.",
+    "files": []
+  }
+]

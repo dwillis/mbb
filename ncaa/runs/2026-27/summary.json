@@ -1,0 +1,54 @@
+{
+  "season": "2026-27",
+  "audit_at": "2026-11-28T02:50:34.257987+00:00",
+  "membership_source": "ESPN men’s basketball Division I conference directory; NCAA statistics blocked with HTTP 403",
+  "teams": 365,
+  "verified_roster_urls": 365,
+  "url_verification_methods": {
+    "http": 364,
+    "web retrieval": 1
+  },
+  "teams_with_rosters": 365,
+  "roster_entries": 5577,
+  "roster_sources": {
+    "athletics": 360,
+    "espn": 5
+  },
+  "teams_with_completed_game_data": 365,
+  "unique_completed_games": 1491,
+  "team_game_references": 2664,
+  "games_without_play_by_play": [
+    {
+      "event_id": "401917950",
+      "name": "Livingstone Blue Bears at Austin Peay Governors"
+    },
+    {
+      "event_id": "401918987",
+      "name": "Memphis Tigers at Vanderbilt Commodores"
+    },
+    {
+      "event_id": "401920378",
+      "name": "Virginia Tech Hokies at Iowa Hawkeyes"
+    },
+    {
+      "event_id": "401921153",
+      "name": "Warren Wilson Owls at North Carolina A&T Aggies"
+    },
+    {
+      "event_id": "401928791",
+      "name": "Ohio Bobcats at New Mexico State Aggies"
+    },
+    {
+      "event_id": "401929181",
+      "name": "Fresno State Bulldogs at South Alabama Jaguars"
+    }
+  ],
+  "upcoming_team_game_references": 8876,
+  "fetch_failures": 0,
+  "roster_qa": "Every comparable team had at least 80% name overlap with ESPN. Source differences retained in roster_source_comparison.json; athletics fields take precedence.",
+  "local_access_exceptions": [
+    "Harvard: URL confirmed through official page web retrieval; local clients receive a challenge page. ESPN roster fallback used."
+  ],
+  "offline_tests": 29,
+  "teams_with_espn_field_supplements": 19
+}

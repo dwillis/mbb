@@ -1,0 +1,387 @@
+[
+  {
+    "team_id": 725,
+    "team": "Army",
+    "alias": "Army West Point",
+    "source": "https://goarmywestpoint.com/api/livestats?game_id=20249&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Duke",
+      "Army West Point"
+    ]
+  },
+  {
+    "team_id": 129,
+    "team": "Central Michigan",
+    "alias": "Central Mich.",
+    "source": "https://cmuchippewas.com/api/livestats?game_id=15644&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Ulm",
+      "Central Mich."
+    ]
+  },
+  {
+    "team_id": 419,
+    "team": "Middle Tennessee",
+    "alias": "Middle Tenn.",
+    "source": "https://goblueraiders.com/api/livestats?game_id=16068&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Middle Tenn.",
+      "Fisk"
+    ]
+  },
+  {
+    "team_id": 501,
+    "team": "Northern Arizona",
+    "alias": "Northern Ariz.",
+    "source": "https://nauathletics.com/api/livestats?game_id=5411&detail=full",
+    "date": "11/3/2026",
+    "participants": [
+      "Unlv",
+      "Northern Ariz."
+    ]
+  },
+  {
+    "team_id": 654,
+    "team": "Southeast Missouri State",
+    "alias": "Southeast Mo. St.",
+    "source": "https://semoredhawks.com/api/livestats?game_id=19024&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Southeast Mo. St.",
+      "Lipscomb"
+    ]
+  },
+  {
+    "team_id": 603,
+    "team": "St. John's",
+    "alias": "St. John's (NY)",
+    "source": "https://redstormsports.com/api/livestats?game_id=15495&detail=full",
+    "date": "10/14/2026",
+    "participants": [
+      "St. John's (NY)",
+      "Drexel"
+    ]
+  },
+  {
+    "team_id": 651,
+    "team": "South Florida",
+    "alias": "South Fla.",
+    "source": "https://gousfbulls.com/api/livestats?game_id=14615&detail=full",
+    "date": "10/19/2026",
+    "participants": [
+      "South Fla.",
+      "Saint Leo"
+    ]
+  },
+  {
+    "team_id": 771,
+    "team": "Western Illinois",
+    "alias": "Western Ill.",
+    "source": "https://goleathernecks.com/api/livestats?game_id=14814&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Valparaiso",
+      "Western Ill."
+    ]
+  },
+  {
+    "team_id": 769,
+    "team": "Western Carolina",
+    "alias": "Western Caro.",
+    "source": "https://catamountsports.com/api/livestats?game_id=16112&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "North Carolina",
+      "Western Caro."
+    ]
+  },
+  {
+    "team_id": 1014,
+    "team": "College of Charleston",
+    "alias": "Col. of Charleston",
+    "source": "https://cofcsports.com/api/livestats?game_id=13195&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Col. of Charleston",
+      "Southern Wesleyan"
+    ]
+  },
+  {
+    "team_id": 94,
+    "team": "Cal State Bakersfield",
+    "alias": "CSU Bakersfield",
+    "source": "https://gorunners.com/api/livestats?game_id=12860&detail=full",
+    "date": "11/5/2026",
+    "participants": [
+      "CSU Bakersfield",
+      "Stanton"
+    ]
+  },
+  {
+    "team_id": 201,
+    "team": "Eastern Illinois",
+    "alias": "Eastern Ill.",
+    "source": "https://eiupanthers.com/api/livestats?game_id=14295&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Indiana",
+      "Eastern Ill."
+    ]
+  },
+  {
+    "team_id": 202,
+    "team": "Eastern Kentucky",
+    "alias": "Eastern Ky.",
+    "source": "https://ekusports.com/api/livestats?game_id=9904&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Eastern Ky.",
+      "Ky. Christian"
+    ]
+  },
+  {
+    "team_id": 204,
+    "team": "Eastern Michigan",
+    "alias": "Eastern Mich.",
+    "source": "https://emueagles.com/api/livestats?game_id=19921&detail=full",
+    "date": "10/11/2026",
+    "participants": [
+      "Michigan",
+      "Eastern Mich."
+    ]
+  },
+  {
+    "team_id": 393,
+    "team": "Maryland-Eastern Shore",
+    "alias": "Umes",
+    "source": "https://umeshawksports.com/api/livestats?game_id=16029&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Wake Forest",
+      "Umes"
+    ]
+  },
+  {
+    "team_id": 207,
+    "team": "Eastern Washington",
+    "alias": "Eastern Wash.",
+    "source": "https://goeags.com/api/livestats?game_id=6244&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Stanford",
+      "Eastern Wash."
+    ]
+  },
+  {
+    "team_id": 229,
+    "team": "Florida Atlantic",
+    "alias": "Fla. Atlantic",
+    "source": "https://fausports.com/api/livestats?game_id=24760&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Fla. Atlantic",
+      "Liu"
+    ]
+  },
+  {
+    "team_id": 503,
+    "team": "Northern Illinois",
+    "alias": "Niu",
+    "source": "https://niuhuskies.com/api/livestats?game_id=25205&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Niu",
+      "Grambling"
+    ]
+  },
+  {
+    "team_id": 665,
+    "team": "Southern",
+    "alias": "Southern U.",
+    "source": "https://gojagsports.com/api/livestats?game_id=7745&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Smu",
+      "Southern U."
+    ]
+  },
+  {
+    "team_id": 655,
+    "team": "Southeastern Louisiana",
+    "alias": "Southeastern La.",
+    "source": "https://lionsports.net/api/livestats?game_id=10014&detail=full",
+    "date": "11/4/2026",
+    "participants": [
+      "Auburn",
+      "Southeastern La."
+    ]
+  },
+  {
+    "team_id": 361,
+    "team": "Long Island",
+    "alias": "Liu",
+    "source": "https://www.liuathletics.com/api/livestats?game_id=6255&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Fla. Atlantic",
+      "Liu"
+    ]
+  },
+  {
+    "team_id": 505,
+    "team": "Northern Kentucky",
+    "alias": "Northern Ky.",
+    "source": "https://nkunorse.com/api/livestats?game_id=8043&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Utep",
+      "Northern Ky."
+    ]
+  },
+  {
+    "team_id": 676,
+    "team": "Stephen F. Austin",
+    "alias": "Sfa",
+    "source": "https://sfajacks.com/api/livestats?game_id=14372&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Sfa",
+      "Lyon"
+    ]
+  },
+  {
+    "team_id": 2678,
+    "team": "Arkansas-Pine Bluff",
+    "alias": "Ark.-Pine Bluff",
+    "source": "https://uapblionsroar.com/api/livestats?game_id=7308&detail=full",
+    "date": "11/3/2026",
+    "participants": [
+      "Arkansas",
+      "Ark.-Pine Bluff"
+    ]
+  },
+  {
+    "team_id": 1004,
+    "team": "Central Arkansas",
+    "alias": "Central Ark.",
+    "source": "https://ucasports.com/api/livestats?game_id=12467&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Central Ark.",
+      "Oral Roberts"
+    ]
+  },
+  {
+    "team_id": 2743,
+    "team": "Incarnate Word",
+    "alias": "Uiw",
+    "source": "https://uiwcardinals.com/api/livestats?game_id=8037&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Oklahoma St.",
+      "Uiw"
+    ]
+  },
+  {
+    "team_id": 498,
+    "team": "Louisiana Monroe",
+    "alias": "Ulm",
+    "source": "https://ulmwarhawks.com/api/livestats?game_id=16641&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Ulm",
+      "Central Mich."
+    ]
+  },
+  {
+    "team_id": 502,
+    "team": "Northern Colorado",
+    "alias": "Northern Colo.",
+    "source": "https://uncbears.com/api/livestats?game_id=15032&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Northern Colo.",
+      "Colorado Col."
+    ]
+  },
+  {
+    "team_id": 504,
+    "team": "Northern Iowa",
+    "alias": "Uni",
+    "source": "https://unipanthers.com/api/livestats?game_id=8502&detail=full",
+    "date": "11/3/2026",
+    "participants": [
+      "Uni",
+      "Cornell College"
+    ]
+  },
+  {
+    "team_id": 657,
+    "team": "Southern Cal",
+    "alias": "Southern California",
+    "source": "https://usctrojans.com/api/livestats?game_id=35521&detail=full",
+    "date": "10/9/2026",
+    "participants": [
+      "North Carolina",
+      "Southern California"
+    ]
+  },
+  {
+    "team_id": 536,
+    "team": "UT-Rio Grande Valley",
+    "alias": "Utrgv",
+    "source": "https://goutrgv.com/api/livestats?game_id=29749&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Utrgv",
+      "Tex. A&M-Kingsville"
+    ]
+  },
+  {
+    "team_id": 774,
+    "team": "Western Michigan",
+    "alias": "Western Mich.",
+    "source": "https://wmubroncos.com/api/livestats?game_id=17019&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "Old Dominion",
+      "Western Mich."
+    ]
+  },
+  {
+    "team_id": 432,
+    "team": "Mississippi Valley State",
+    "alias": "Mississippi Val.",
+    "source": "https://mvsusports.com/api/livestats?game_id=10802&detail=full",
+    "date": "11/6/2026",
+    "participants": [
+      "Oklahoma",
+      "Mississippi Val."
+    ]
+  },
+  {
+    "team_id": 487,
+    "team": "North Alabama",
+    "alias": "North Ala.",
+    "source": "http://www.roarlions.com/api/livestats?game_id=5600&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "UC Davis",
+      "North Ala."
+    ]
+  },
+  {
+    "team_id": 766,
+    "team": "West Georgia",
+    "alias": "West Ga.",
+    "source": "https://uwgathletics.com/api/livestats?game_id=6920&detail=full",
+    "date": "11/2/2026",
+    "participants": [
+      "DePaul",
+      "West Ga."
+    ]
+  }
+]

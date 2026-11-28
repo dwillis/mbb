@@ -1,0 +1,110 @@
+Retrying 83 teams' known references and 2 discovery failures
+1: Texas: 0 saved, 0 existing, 0 failed, 2 without PBP; wmt
+2: Northern Arizona: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+3: Northwestern State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+4: Western Carolina: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+5: Alabama State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+6: Western Illinois: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+7: College of Charleston: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+8: Ball State: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+9: North Dakota State: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+10: Portland State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+11: Norfolk State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+12: Morehead State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 24692 at goducks.com returned non-JSON content (application/json, 0 bytes)
+13: Oregon: 0 saved, 0 existing, 1 failed, 0 without PBP; static
+14: St. John's: 11 saved, 0 existing, 0 failed, 0 without PBP; static
+15: Montana State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+16: Middle Tennessee: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+17: Cleveland State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+18: Southeast Missouri State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+19: Texas A&M: 0 saved, 0 existing, 0 failed, 1 without PBP; wmt
+20: South Florida: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+21: Ohio State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+22: Long Beach State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+23: Stephen F. Austin: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+24: West Georgia: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+25: Boise State: 10 saved, 0 existing, 0 failed, 0 without PBP; static
+26: Mississippi Valley State: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+27: Maryland-Eastern Shore: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+28: Southern Miss: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+29: Southern: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+30: Northern Iowa: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+31: Georgia Southern: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+32: Cincinnati: 0 saved, 0 existing, 0 failed, 1 without PBP; wmt
+33: Boston: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+34: Weber State: 10 saved, 0 existing, 0 failed, 0 without PBP; static
+35: Kent State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+36: Georgia State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+37: Northern Illinois: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+38: Florida Atlantic: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+39: Eastern Illinois: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+40: Incarnate Word: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+41: Florida St: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+42: Long Island: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+43: Delaware State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+44: Murray State: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+45: Lamar: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+46: Virginia: 0 saved, 0 existing, 0 failed, 1 without PBP; wmt
+47: North Carolina Central: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+48: Arkansas-Pine Bluff: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+49: Central Michigan: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+50: Western Michigan: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+51: Eastern Kentucky: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+52: Central Arkansas: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+53: Michigan State: 10 saved, 0 existing, 0 failed, 0 without PBP; static
+54: Cal State Fullerton: 5 saved, 0 existing, 0 failed, 0 without PBP; static
+55: Cal State Bakersfield: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+56: Fresno State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+57: Chicago State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+58: Sacramento State: 4 saved, 0 existing, 0 failed, 0 without PBP; static
+59: Coppin State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8979 at jsugamecocksports.com returned HTTP 500
+60: Oklahoma State: 10 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8980 at jsugamecocksports.com returned HTTP 500
+61: Southern Cal: 11 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8981 at jsugamecocksports.com returned HTTP 500
+62: Southeastern Louisiana: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+63: Wichita State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+64: Oregon State: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+65: Kennesaw State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+66: Northern Kentucky: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8982 at jsugamecocksports.com returned HTTP 500
+67: UT-Rio Grande Valley: 6 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8983 at jsugamecocksports.com returned HTTP 500
+68: North Alabama: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+69: Iowa State: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+70: Eastern Washington: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+71: Texas State: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+72: Indiana State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+73: New Mexico State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+74: Illinois State: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+75: South Dakota State: 7 saved, 0 existing, 0 failed, 0 without PBP; static
+76: Louisiana Monroe: 9 saved, 0 existing, 0 failed, 0 without PBP; static
+77: Eastern Michigan: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 33317 at gocrimson.com returned non-JSON content (text/html, 949 bytes)
+78: Kansas State: 10 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 33318 at gocrimson.com returned non-JSON content (text/html, 953 bytes)
+DEBUG:mbb.games:Sidearm game 33529 at gocrimson.com returned non-JSON content (text/html, 959 bytes)
+DEBUG:mbb.games:Sidearm game 33319 at gocrimson.com returned non-JSON content (text/html, 957 bytes)
+DEBUG:mbb.games:Sidearm game 33320 at gocrimson.com returned non-JSON content (text/html, 955 bytes)
+DEBUG:mbb.games:Sidearm game 33321 at gocrimson.com returned non-JSON content (text/html, 955 bytes)
+DEBUG:mbb.games:Sidearm game 33322 at gocrimson.com returned non-JSON content (text/html, 953 bytes)
+DEBUG:mbb.games:Sidearm game 33323 at gocrimson.com returned non-JSON content (text/html, 953 bytes)
+DEBUG:mbb.games:Sidearm game 33324 at gocrimson.com returned non-JSON content (text/html, 951 bytes)
+79: Harvard: 0 saved, 0 existing, 9 failed, 0 without PBP; playwright
+80: Northern Colorado: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+81: Charleston Southern: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+DEBUG:mbb.games:Sidearm game 8984 at jsugamecocksports.com returned HTTP 500
+DEBUG:mbb.games:Sidearm game 8985 at jsugamecocksports.com returned HTTP 500
+DEBUG:mbb.games:Sidearm game 8986 at jsugamecocksports.com returned HTTP 500
+82: Jacksonville St.: 0 saved, 0 existing, 8 failed, 0 without PBP; static
+83: Army: 8 saved, 0 existing, 0 failed, 0 without PBP; static
+INFO:mbb.games:discovering (static/wmt requests): 2 teams, 3 workers
+DEBUG:mbb.games:request discovery for Tennessee Tech: 404 Client Error: Not Found for url: https://www.ttusports.com/sports/mbkb/stats/2026-27#game -> trying browser
+DEBUG:mbb.games:request discovery for Central Connecticut: 404 Client Error: Not Found for url: https://ccsubluedevils.com/sports/mbkb/stats/2026-27#game -> trying browser
+INFO:mbb.games:discovering (browser): 2 teams, sequential
+DEBUG:mbb.games:static stats page failed for Tennessee Tech: 404 Client Error: Not Found for url: https://www.ttusports.com/sports/mbkb/stats/2026-27#game
+84: Central Connecticut: 0 saved, 0 existing, 0 failed, 0 without PBP; Browser discovery timed out: Page.click: Timeout 30000ms exceeded.
+85: Tennessee Tech: 0 saved, 0 existing, 0 failed, 0 without PBP; Browser discovery timed out: Page.click: Timeout 30000ms exceeded.
+COMPLETE {"started_at": "2026-11-28T14:35:22.177889+00:00", "updated_at": "2026-11-28T14:36:51.116204+00:00", "teams_finished": 85, "teams_planned": 85, "found": 607, "saved": 584, "skipped": 0, "failed": 18, "unavailable": 5, "discovery_errors": 2, "completed_at": "2026-11-28T14:36:51.153870+00:00", "division_i_teams": 365, "previous_failed": 602, "remaining_failed": 18, "remaining_discovery_errors": 2, "remaining_unavailable": 5}

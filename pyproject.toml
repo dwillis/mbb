@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mbb"
+version = "0.1.0"
+description = "NCAA men's basketball team directory, roster and game fetching"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["beautifulsoup4>=4.12", "requests>=2.32", "sqlite-utils>=3.38", "playwright>=1.52"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+browser = ["shot-scraper>=1.8"]
+
+[project.scripts]
+mbb = "mbb.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mbb"]

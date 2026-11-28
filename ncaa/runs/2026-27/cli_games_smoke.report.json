@@ -1,0 +1,66 @@
+[
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/120/schedule?season=2027",
+    "completed": 8,
+    "upcoming": 24,
+    "event_ids": [
+      "401916296",
+      "401909513",
+      "401916297",
+      "401916298",
+      "401916299",
+      "401906853",
+      "401920528",
+      "401920532"
+    ],
+    "saved": 0,
+    "skipped": 8,
+    "failed": 0,
+    "without_play_by_play": 0,
+    "files": [
+      "ncaa/runs/2026-27/games/espn/2026-27/401916296.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401909513.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401916297.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401916298.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401916299.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401906853.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401920528.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401920532.json"
+    ],
+    "errors": []
+  },
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/213/schedule?season=2027",
+    "completed": 7,
+    "upcoming": 25,
+    "event_ids": [
+      "401917173",
+      "401917177",
+      "401909707",
+      "401917176",
+      "401917175",
+      "401917181",
+      "401917182"
+    ],
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "without_play_by_play": 0,
+    "files": [
+      "ncaa/runs/2026-27/games/espn/2026-27/401917173.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401917177.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401909707.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401917176.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401917175.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401917181.json",
+      "ncaa/runs/2026-27/games/espn/2026-27/401917182.json"
+    ],
+    "errors": []
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "found": 34,
+    "saved": 0,
+    "skipped": 34,
+    "failed": 0,
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "found": 34,
+    "saved": 0,
+    "skipped": 34,
+    "failed": 0,
+    "method": "wmt",
+    "error": null,
+    "files": []
+  }
+]

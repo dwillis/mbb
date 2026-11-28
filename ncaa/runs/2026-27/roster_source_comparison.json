@@ -1,0 +1,1273 @@
+[
+  {
+    "team_id": 37,
+    "team": "Auburn",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "mantasrubstavicius"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 52,
+    "team": "Bellarmine",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "isaiahwhite"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 67,
+    "team": "Boston College",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "zaksmrekar"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 14927,
+    "team": "Belmont",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "brycebradley"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 596,
+    "team": "St. Bonaventure",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "achillelonati"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 107,
+    "team": "California",
+    "name_overlap": 0.889,
+    "athletics_only": [
+      "dionyciusnycebakare",
+      "semetrittcarr"
+    ],
+    "espn_only": [
+      "dionyciusbakare",
+      "semetricarr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 415,
+    "team": "Miami",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "chrisbirdenjr"
+    ],
+    "espn_only": [
+      "christopherbirdenjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 147,
+    "team": "Clemson",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "dillonhunter"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 169,
+    "team": "Creighton",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "kaydenbuggedwards"
+    ],
+    "espn_only": [
+      "kaydenedwards"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 175,
+    "team": "Dayton",
+    "name_overlap": 0.941,
+    "athletics_only": [
+      "amaelletang"
+    ],
+    "espn_only": [
+      "amalletang"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 193,
+    "team": "Duke",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "brockdavis"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 194,
+    "team": "Duquesne",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "dimitrisntapsis"
+    ],
+    "espn_only": [
+      "dimitriosntapsis"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 794,
+    "team": "Green Bay",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "jalenoverway",
+      "jaxonedwards"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 301,
+    "team": "Illinois",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "lucasmorillo"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 381,
+    "team": "Manhattan",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Ben Pearce",
+        "athletics": "5",
+        "espn": "4"
+      }
+    ]
+  },
+  {
+    "team_id": 434,
+    "team": "Missouri",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "markmitchell"
+    ],
+    "espn_only": [
+      "markmitchelljr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 450,
+    "team": "Mount St. Mary's",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "wilguensjuniorexacte"
+    ],
+    "espn_only": [
+      "wilguensjrexacte"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 466,
+    "team": "Nevada",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "johnmattingly"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 529,
+    "team": "Oregon",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "drewcarter"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 617,
+    "team": "Saint Peter's",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "robertwilmotejr"
+    ],
+    "espn_only": [
+      "robertwilmote"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 545,
+    "team": "Pittsburgh",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "jermaljonesjr"
+    ],
+    "espn_only": [
+      "jermaljones"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 31,
+    "team": "Arkansas",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "isaiahsealy"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 635,
+    "team": "Seton Hall",
+    "name_overlap": 0.867,
+    "athletics_only": [
+      "roddieandersoniii",
+      "rodneybrown"
+    ],
+    "espn_only": [
+      "roddieanderson",
+      "rodneybrownjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 418,
+    "team": "Michigan",
+    "name_overlap": 0.941,
+    "athletics_only": [
+      "marcusmller"
+    ],
+    "espn_only": [
+      "marcusmoller"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 811,
+    "team": "Wyoming",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "nasirnazmeyer"
+    ],
+    "espn_only": [
+      "nasirmeyer"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 17,
+    "team": "Alcorn State",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "calvinsirmansiii"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 7,
+    "team": "Alabama State",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "terrencehampton"
+    ],
+    "espn_only": [
+      "terrancehampton"
+    ],
+    "jersey_differences": [
+      {
+        "name": "Prince Mensah",
+        "athletics": "24",
+        "espn": "1"
+      }
+    ]
+  },
+  {
+    "team_id": 66,
+    "team": "Boise State",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "brennanramirez"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 77,
+    "team": "Brigham Young",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "adamstewart"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "victorpayne"
+    ],
+    "espn_only": [
+      "victorpaynejr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 149,
+    "team": "Coastal Carolina",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "qwilliams"
+    ],
+    "espn_only": [
+      "qwilliamsiv"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 94,
+    "team": "Cal State Bakersfield",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "ejbryson"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 173,
+    "team": "Davidson",
+    "name_overlap": 0.867,
+    "athletics_only": [
+      "jaqualonjqroberts",
+      "quadribashbashiru"
+    ],
+    "espn_only": [
+      "jaqualonroberts",
+      "quadribashiru"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 178,
+    "team": "Delaware State",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "perrysmithjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 204,
+    "team": "Eastern Michigan",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "sencireharris"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 207,
+    "team": "Eastern Washington",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Alan Gballou",
+        "athletics": "5",
+        "espn": "55"
+      }
+    ]
+  },
+  {
+    "team_id": 229,
+    "team": "Florida Atlantic",
+    "name_overlap": 0.867,
+    "athletics_only": [
+      "fawaztackoifaola",
+      "matthewmataspuodziukaitis"
+    ],
+    "espn_only": [
+      "matthewpuodziukaitis",
+      "tackoifaola"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 234,
+    "team": "Florida St",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Amare Robinson",
+        "athletics": "8",
+        "espn": "00"
+      }
+    ]
+  },
+  {
+    "team_id": 610,
+    "team": "Saint Mary's (CA)",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "samcurvy"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 140,
+    "team": "Cincinnati",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Akai Fleming",
+        "athletics": "6",
+        "espn": "5"
+      }
+    ]
+  },
+  {
+    "team_id": 115,
+    "team": "Campbell",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Nordin Kapic",
+        "athletics": "24",
+        "espn": "45"
+      }
+    ]
+  },
+  {
+    "team_id": 253,
+    "team": "Georgia Southern",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "haydenclay"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 277,
+    "team": "Hawaii",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "aloisleyrolles"
+    ],
+    "espn_only": [
+      "hourandan"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 665,
+    "team": "Southern",
+    "name_overlap": 0.875,
+    "athletics_only": [
+      "danieldjdormu",
+      "lionellarvadainiii"
+    ],
+    "espn_only": [
+      "danieldormu",
+      "lionellarvadain"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 1157,
+    "team": "Kennesaw State",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "leviball"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 328,
+    "team": "Kansas",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Atticus Richmond",
+        "athletics": "6",
+        "espn": "3"
+      },
+      {
+        "name": "Luke Barnett",
+        "athletics": "1",
+        "espn": "14"
+      }
+    ]
+  },
+  {
+    "team_id": 346,
+    "team": "Lamar",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "nicomoretti"
+    ],
+    "espn_only": [
+      "niccolomoretti"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 32,
+    "team": "Arkansas-Little Rock",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Bradyn Hubbard",
+        "athletics": "51",
+        "espn": "13"
+      }
+    ]
+  },
+  {
+    "team_id": 363,
+    "team": "Longwood",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "kanymusungaytchanda"
+    ],
+    "espn_only": [
+      "kanymusungay"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 369,
+    "team": "Loyola-Maryland",
+    "name_overlap": 0.875,
+    "athletics_only": [
+      "ezekielwalker",
+      "gagehowardjr"
+    ],
+    "espn_only": [
+      "gagehoward",
+      "zekewalker"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 386,
+    "team": "Marist",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "joshwilliams"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 402,
+    "team": "McNeese State",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "elijahchoppamoore"
+    ],
+    "espn_only": [
+      "elijahmoore"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 497,
+    "team": "North Texas",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "ethanbilyeu"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 410,
+    "team": "Merrimack",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "quinnturtlekwasniak"
+    ],
+    "espn_only": [
+      "quinnkwasniak"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 414,
+    "team": "Miami Ohio",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "blakeanderson"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 797,
+    "team": "Milwaukee",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "austinvillarreal"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 444,
+    "team": "Morehead State",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "lonniebassjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 726,
+    "team": "Navy",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "nyleshoward",
+      "owengray"
+    ],
+    "jersey_differences": [
+      {
+        "name": "Bryce Reynierson",
+        "athletics": "15",
+        "espn": "19"
+      },
+      {
+        "name": "Luke Mayberry",
+        "athletics": "5",
+        "espn": "55"
+      }
+    ]
+  },
+  {
+    "team_id": 505,
+    "team": "Northern Kentucky",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "patrickottomae"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 485,
+    "team": "Norfolk State",
+    "name_overlap": 0.923,
+    "athletics_only": [
+      "jeromejcrileyjr"
+    ],
+    "espn_only": [
+      "jcrileyjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 509,
+    "team": "Northwestern",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "lukemceldon"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 433,
+    "team": "Mississippi",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "adambuddclark"
+    ],
+    "espn_only": [
+      "adamclark"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 527,
+    "team": "Oral Roberts",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Cam Haffner",
+        "athletics": "4",
+        "espn": "1"
+      }
+    ]
+  },
+  {
+    "team_id": 550,
+    "team": "Portland State",
+    "name_overlap": 0.875,
+    "athletics_only": [
+      "emilskytta",
+      "gantaskrizanauskas"
+    ],
+    "espn_only": [
+      "emilskytt",
+      "gantaskrianauskas"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 454,
+    "team": "Murray State",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "navonshabazz"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 572,
+    "team": "Rhode Island",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "miftahibiyemi"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 590,
+    "team": "Sacred Heart",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "darrelbrownjr"
+    ],
+    "espn_only": [
+      "djbrown"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 630,
+    "team": "San Jose State",
+    "name_overlap": 0.867,
+    "athletics_only": [
+      "moeodum",
+      "mosesdau"
+    ],
+    "espn_only": [
+      "mauriceodum",
+      "mosesdaunyangol"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 631,
+    "team": "Santa Clara",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Alex Ensor",
+        "athletics": "18",
+        "espn": "8"
+      }
+    ]
+  },
+  {
+    "team_id": 663,
+    "team": "Southern Methodist",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "jakubszumert"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 664,
+    "team": "Southern Miss",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "brooksroberts"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 674,
+    "team": "Stanford",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Nick Townsend",
+        "athletics": "42",
+        "espn": "41"
+      }
+    ]
+  },
+  {
+    "team_id": 1356,
+    "team": "Seattle",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "Maleek Arington",
+        "athletics": "1",
+        "espn": "17"
+      },
+      {
+        "name": "Will Heimbrodt",
+        "athletics": "15",
+        "espn": "5"
+      }
+    ]
+  },
+  {
+    "team_id": 2678,
+    "team": "Arkansas-Pine Bluff",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [],
+    "jersey_differences": [
+      {
+        "name": "C J Smith",
+        "athletics": "55",
+        "espn": "5"
+      },
+      {
+        "name": "Cedric Dixon",
+        "athletics": "22",
+        "espn": "11"
+      },
+      {
+        "name": "Lataevyon Taylor",
+        "athletics": "0",
+        "espn": "44"
+      },
+      {
+        "name": "Braylon Johnson",
+        "athletics": "20",
+        "espn": "0"
+      }
+    ]
+  },
+  {
+    "team_id": 108,
+    "team": "UC Davis",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "andrewteamimpact",
+      "caspianjones",
+      "veniaminbenabosi"
+    ],
+    "espn_only": [
+      "veniaminabosi"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 104,
+    "team": "UC Santa Barbara",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "isaacshingange",
+      "kylehaughy"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 257,
+    "team": "Georgia",
+    "name_overlap": 0.867,
+    "athletics_only": [
+      "kemaurikemomillender",
+      "marcussmurfmillender"
+    ],
+    "espn_only": [
+      "kemaurimillender",
+      "marcusmillender"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 302,
+    "team": "Illinois-Chicago",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "jalenjohnson",
+      "nicolasortiz"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 2743,
+    "team": "Incarnate Word",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "mekhiconnor"
+    ],
+    "espn_only": [
+      "mekhiconner"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 400,
+    "team": "Massachusetts",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "christianmartin"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 469,
+    "team": "New Hampshire",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "nicksangermanoii"
+    ],
+    "espn_only": [
+      "nicholassangermanoii"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 473,
+    "team": "New Mexico",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "ajpierrejerome"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 627,
+    "team": "San Diego",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "marquiworthy"
+    ],
+    "espn_only": [
+      "marquiworthyjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 756,
+    "team": "Washington",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "winisilvabraga"
+    ],
+    "espn_only": [
+      "winibraga"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 786,
+    "team": "William & Mary",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "johnroland"
+    ],
+    "espn_only": [
+      "johnrolandjr"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 1092,
+    "team": "Gardner-Webb",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "mikhailpocknett"
+    ],
+    "espn_only": [
+      "mikhalipocknett"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "name_overlap": 0.947,
+    "athletics_only": [
+      "nicmclean"
+    ],
+    "espn_only": [
+      "nicholasmclean"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 1395,
+    "team": "Tarleton St.",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "treyharrisiii"
+    ],
+    "espn_only": [
+      "treyharris"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 30095,
+    "team": "Utah Tech",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "aaronbliss",
+      "samueltobiariyibi"
+    ],
+    "espn_only": [
+      "samuelariyibi"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 349,
+    "team": "Le Moyne",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "ametrimoss"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 366,
+    "team": "Louisiana Tech",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "trashauncombspierce"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 370,
+    "team": "Loyola Marymount",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "aaronbanks"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 408,
+    "team": "Mercyhurst",
+    "name_overlap": 0.929,
+    "athletics_only": [
+      "johnathonpierce"
+    ],
+    "espn_only": [
+      "shutosakihama"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 432,
+    "team": "Mississippi Valley State",
+    "name_overlap": 0.923,
+    "athletics_only": [
+      "tianhaohowiewu"
+    ],
+    "espn_only": [
+      "tianhaowu"
+    ],
+    "jersey_differences": [
+      {
+        "name": "Chance Sutton",
+        "athletics": "3",
+        "espn": "5"
+      }
+    ]
+  },
+  {
+    "team_id": 488,
+    "team": "N.C. A&T",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "antoinebohurns"
+    ],
+    "espn_only": [
+      "antoinehurns"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 553,
+    "team": "Prairie View A&M",
+    "name_overlap": 0.923,
+    "athletics_only": [
+      "jaylenlee"
+    ],
+    "espn_only": [
+      "derrickrivers",
+      "jaelynlee"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 6,
+    "team": "Alabama A&M",
+    "name_overlap": 1.0,
+    "athletics_only": [
+      "mikebanks"
+    ],
+    "espn_only": [],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 647,
+    "team": "South Carolina St.",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "deshaunjackson"
+    ],
+    "espn_only": [
+      "deshaunjacksonjr"
+    ],
+    "jersey_differences": [
+      {
+        "name": "Ja' Caiden Cone",
+        "athletics": "11",
+        "espn": "14"
+      }
+    ]
+  },
+  {
+    "team_id": 659,
+    "team": "Southern Ill.",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "princealigbe"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 667,
+    "team": "Southern Utah",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "braydenjohnson"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 691,
+    "team": "Tennessee St.",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "joshrivera"
+    ],
+    "espn_only": [
+      "joshuarivera"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 699,
+    "team": "Texas Southern",
+    "name_overlap": 1.0,
+    "athletics_only": [],
+    "espn_only": [
+      "anthonyandrews",
+      "jordanhamilton"
+    ],
+    "jersey_differences": [
+      {
+        "name": "Ahmed Nedal",
+        "athletics": "7",
+        "espn": "9"
+      }
+    ]
+  },
+  {
+    "team_id": 86,
+    "team": "Buffalo",
+    "name_overlap": 0.933,
+    "athletics_only": [
+      "antoinelorick"
+    ],
+    "espn_only": [
+      "antoinelorickiii"
+    ],
+    "jersey_differences": []
+  },
+  {
+    "team_id": 766,
+    "team": "West Georgia",
+    "name_overlap": 0.938,
+    "athletics_only": [
+      "louhutchinson"
+    ],
+    "espn_only": [
+      "louhutchinsoniii"
+    ],
+    "jersey_differences": []
+  }
+]

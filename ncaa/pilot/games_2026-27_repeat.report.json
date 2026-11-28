@@ -1,0 +1,32 @@
+[
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "found": 10,
+    "saved": 0,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "found": 10,
+    "saved": 0,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 1,
+    "unavailable_refs": [
+      "https://wmt.games/gopsusports/stats/match/full/6668263"
+    ],
+    "failed_refs": [],
+    "method": "wmt",
+    "error": null,
+    "files": []
+  }
+]

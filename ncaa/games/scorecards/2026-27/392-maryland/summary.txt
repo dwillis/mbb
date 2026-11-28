@@ -1,0 +1,25 @@
+Maryland comparison scorecard · 2026-27 · through 2026-11-27
+Record 3–5 | 8 regular DI games | known-schedule coverage 8/8
+Eligible comparison teams: 340/365
+Adjusted offense 109.8 | defense 106.1 | net +3.7
+
+Effective FG%                     49.9%   DI peers    50.7%
+Opponent effective FG%            53.2%   DI peers    51.0%
+Turnover rate                     18.4%   DI peers    18.1%
+Offensive rebound share           41.9%   DI peers    31.9%
+Three-point shooting              29.7%   DI peers    32.9%
+
+Game diagnostics
+2026-11-02 Bucknell                Home    W 96-67  no large four-factor deficit
+2026-11-07 Georgetown              Away    L 74-86  shooting deficit
+2026-11-13 Virginia                Home    L 83-87  shooting deficit; offensive rebound deficit
+2026-11-16 Alcorn State            Home    W 117-57  no large four-factor deficit
+2026-11-20 Wagner                  Home    W 62-45  no large four-factor deficit
+2026-11-24 Tennessee               Neutral L 64-72  shooting deficit
+2026-11-26 San Diego State         Neutral L 71-75  free-throw opportunity deficit
+2026-11-27 Oregon                  Neutral L 73-88  shooting deficit; turnover deficit
+
+Player breakdown: 8/8 games with player data; all/wins/losses splits and game logs in HTML and player CSVs.
+Rotation continuity 83.4% | DI peers 82.2% (330 teams) | stability rank 146/331 | usable pairs 7/7
+
+Ranks describe eligible downloaded teams, not all Division I teams.

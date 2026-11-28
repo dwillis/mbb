@@ -1,0 +1,12 @@
+{
+  "started_at": "2026-11-28T14:35:22.177889+00:00",
+  "updated_at": "2026-11-28T14:36:51.116204+00:00",
+  "teams_finished": 85,
+  "teams_planned": 85,
+  "found": 607,
+  "saved": 584,
+  "skipped": 0,
+  "failed": 18,
+  "unavailable": 5,
+  "discovery_errors": 2
+}

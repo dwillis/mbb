@@ -1,0 +1,61 @@
+{
+  "team_id": 17,
+  "team": "Alcorn State",
+  "season": "2026-27",
+  "retrieved_at": "2026-11-28T14:02:33.001332+00:00",
+  "games": [
+    {
+      "game_id": "7892",
+      "status": "saved",
+      "file": "ncaa/runs/2026-27/alcorn-recovery/17-alcorn-state/2026-27/7892.json",
+      "source": "https://alcornsports.com/sports/mens-basketball/stats/2026-27/murray-state/boxscore/7892",
+      "json_source": "https://alcornsports.com/api/livestats?game_id=7892&detail=full",
+      "date": "11/10/2026",
+      "teams": [
+        "Murray St.",
+        "Alcorn"
+      ],
+      "scores": [
+        94,
+        57
+      ],
+      "plays": 443,
+      "archive_file": "/Users/dwillis/code/mbb-game-data/17-alcorn-state/2026-27/7892.json",
+      "sha256": "c010c875012106268e62880e732dda8aba73d6d19815264fae32fecee01d133c"
+    },
+    {
+      "game_id": "7897",
+      "status": "saved",
+      "file": "ncaa/runs/2026-27/alcorn-recovery/17-alcorn-state/2026-27/7897.json",
+      "source": "https://alcornsports.com/sports/mens-basketball/stats/2026-27/texas-state-university/boxscore/7897",
+      "json_source": "https://alcornsports.com/api/livestats?game_id=7897&detail=full",
+      "date": "11/25/2026",
+      "teams": [
+        "Texas St.",
+        "Alcorn"
+      ],
+      "scores": [
+        97,
+        70
+      ],
+      "plays": 392,
+      "archive_file": "/Users/dwillis/code/mbb-game-data/17-alcorn-state/2026-27/7897.json",
+      "sha256": "fd039bfb14442f0ac2807dba8b30168359176294232218014f491024c084bdbc"
+    }
+  ],
+  "verified_coverage": {
+    "team_id": 17,
+    "team": "Alcorn State",
+    "conference": "Southwestern Athletic Conference",
+    "usable_games": 8,
+    "known_completed_di_games": 8,
+    "coverage": 1.0,
+    "eligible": true,
+    "reason": "",
+    "excluded_games": 0,
+    "missing_known_games": 0
+  },
+  "updated_scorecard": "/Users/dwillis/code/mbb/ncaa/games/scorecards/2026-27/392-maryland/report.html",
+  "maryland_adjusted_net_before": 3.50990271893511,
+  "maryland_adjusted_net_after": 3.398735454237371
+}

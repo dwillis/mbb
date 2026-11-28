@@ -1,0 +1,2920 @@
+[
+  {
+    "team_id": 697,
+    "team": "Texas A&M",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/245/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 721,
+    "team": "Air Force",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2005/roster?season=2027",
+    "players": 20,
+    "status": "ok"
+  },
+  {
+    "team_id": 796,
+    "team": "Wisconsin",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/275/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 51,
+    "team": "Baylor",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/239/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 725,
+    "team": "Army",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/349/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 29,
+    "team": "Arizona",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/12/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 8,
+    "team": "Alabama",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/333/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 37,
+    "team": "Auburn",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 52,
+    "team": "Bellarmine",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/91/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 67,
+    "team": "Boston College",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/103/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 528,
+    "team": "Oregon State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/204/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 14927,
+    "team": "Belmont",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2057/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 30135,
+    "team": "California Baptist",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2856/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 596,
+    "team": "St. Bonaventure",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/179/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 107,
+    "team": "California",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/25/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 415,
+    "team": "Miami",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2390/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 136,
+    "team": "Chicago State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2130/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 147,
+    "team": "Clemson",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/228/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 688,
+    "team": "Syracuse",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/183/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 129,
+    "team": "Central Michigan",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2117/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 165,
+    "team": "Coppin State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2154/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 169,
+    "team": "Creighton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/156/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 157,
+    "team": "Colorado",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/38/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 175,
+    "team": "Dayton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2168/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 311,
+    "team": "Iowa State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/66/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 194,
+    "team": "Duquesne",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2184/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 648,
+    "team": "South Carolina",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2579/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 189,
+    "team": "Drake",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2181/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 193,
+    "team": "Duke",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/150/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 794,
+    "team": "Green Bay",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2739/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 251,
+    "team": "Georgetown",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/46/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 742,
+    "team": "Virginia Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/259/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 463,
+    "team": "Nebraska",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/158/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 301,
+    "team": "Illinois",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/356/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 306,
+    "team": "Indiana",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/84/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 430,
+    "team": "Mississippi State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/344/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 249,
+    "team": "George Washington",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/45/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 649,
+    "team": "South Dakota State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2571/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 310,
+    "team": "Iona",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/314/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 312,
+    "team": "Iowa",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2294/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 270,
+    "team": "Hampton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2261/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 334,
+    "team": "Kentucky",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/96/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 340,
+    "team": "LaSalle",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2325/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 327,
+    "team": "Kansas State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2306/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 381,
+    "team": "Manhattan",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2363/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 694,
+    "team": "Tennessee",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2633/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 387,
+    "team": "Marquette",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/269/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 404,
+    "team": "Memphis",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/235/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 450,
+    "team": "Mount St. Mary's",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/116/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 419,
+    "team": "Middle Tennessee",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2393/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 513,
+    "team": "Notre Dame",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/87/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 501,
+    "team": "Northern Arizona",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2464/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 466,
+    "team": "Nevada",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2440/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 739,
+    "team": "Villanova",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/222/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 654,
+    "team": "Southeast Missouri State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2546/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 529,
+    "team": "Oregon",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2483/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 617,
+    "team": "Saint Peter's",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2612/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 540,
+    "team": "Pennsylvania",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/219/roster?season=2027",
+    "players": 19,
+    "status": "ok"
+  },
+  {
+    "team_id": 434,
+    "team": "Missouri",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/142/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 545,
+    "team": "Pittsburgh",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/221/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 554,
+    "team": "Princeton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/163/roster?season=2027",
+    "players": 21,
+    "status": "ok"
+  },
+  {
+    "team_id": 31,
+    "team": "Arkansas",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/8/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 559,
+    "team": "Purdue",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2509/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 556,
+    "team": "Providence",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2507/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 587,
+    "team": "Rutgers",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/164/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 635,
+    "team": "Seton Hall",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2550/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 579,
+    "team": "Robert Morris",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2523/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 603,
+    "team": "St. John's",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2599/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 28,
+    "team": "Arizona State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/9/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 690,
+    "team": "Temple",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/218/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 703,
+    "team": "Texas",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/251/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 709,
+    "team": "Toledo",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2649/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 716,
+    "team": "Troy",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2653/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 128,
+    "team": "Central Florida",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2116/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 14,
+    "team": "Albany",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/399/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 110,
+    "team": "UCLA",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/26/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 164,
+    "team": "UConn",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/41/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 418,
+    "team": "Michigan",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/130/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 367,
+    "team": "Louisville",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/97/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 732,
+    "team": "Utah",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/254/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 629,
+    "team": "San Francisco",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2539/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 740,
+    "team": "Virginia Commonwealth",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2670/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 702,
+    "team": "Texas-Arlington",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/250/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 295,
+    "team": "Idaho",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/70/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 749,
+    "team": "Wake Forest",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/154/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 651,
+    "team": "South Florida",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/58/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 754,
+    "team": "Washington State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/265/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 771,
+    "team": "Western Illinois",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2710/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 2,
+    "team": "Abilene Christian",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2000/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 812,
+    "team": "Xavier",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2752/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 811,
+    "team": "Wyoming",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2751/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 17,
+    "team": "Alcorn State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2016/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 626,
+    "team": "San Diego State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/21/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 43,
+    "team": "Austin Peay",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2046/roster?season=2027",
+    "players": 12,
+    "status": "ok"
+  },
+  {
+    "team_id": 47,
+    "team": "Ball State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2050/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 27,
+    "team": "Appalachian State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2026/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 7,
+    "team": "Alabama State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2011/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 99,
+    "team": "Long Beach State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/299/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 62,
+    "team": "Binghamton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2066/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 624,
+    "team": "Sam Houston State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2534/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 380,
+    "team": "Maine",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/311/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 71,
+    "team": "Bowling Green",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/189/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 72,
+    "team": "Bradley",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/71/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 81,
+    "team": "Bryant",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2803/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 87,
+    "team": "Butler",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2086/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 66,
+    "team": "Boise State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/68/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 77,
+    "team": "Brigham Young",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/252/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 61,
+    "team": "Bethune-Cookman",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2065/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 90,
+    "team": "Cal Poly",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/13/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2115/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 769,
+    "team": "Western Carolina",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2717/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 1320,
+    "team": "Presbyterian College",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2506/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 83,
+    "team": "Bucknell",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2083/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 458,
+    "team": "Charlotte",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2429/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 148,
+    "team": "Cleveland State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/325/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 149,
+    "team": "Coastal Carolina",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/324/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 167,
+    "team": "Cornell",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/172/roster?season=2027",
+    "players": 19,
+    "status": "ok"
+  },
+  {
+    "team_id": 153,
+    "team": "Colgate",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2142/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 94,
+    "team": "Cal State Bakersfield",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2934/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 1014,
+    "team": "College of Charleston",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/232/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 158,
+    "team": "Columbia",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/171/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 48,
+    "team": "Charleston Southern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2127/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 173,
+    "team": "Davidson",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2166/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 180,
+    "team": "Delaware",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/48/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 176,
+    "team": "DePaul",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/305/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 172,
+    "team": "Dartmouth",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/159/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 184,
+    "team": "Detroit Mercy",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2174/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 191,
+    "team": "Drexel",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2182/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 178,
+    "team": "Delaware State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2169/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 201,
+    "team": "Eastern Illinois",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2197/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 202,
+    "team": "Eastern Kentucky",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2198/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 393,
+    "team": "Maryland-Eastern Shore",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2379/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 198,
+    "team": "East Tennessee State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2193/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 204,
+    "team": "Eastern Michigan",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2199/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 207,
+    "team": "Eastern Washington",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/331/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 229,
+    "team": "Florida Atlantic",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2226/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 222,
+    "team": "Fairleigh Dickinson",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/161/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 236,
+    "team": "Fordham",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2230/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 96,
+    "team": "Fresno State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/278/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 28755,
+    "team": "Florida Gulf Coast",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/526/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 234,
+    "team": "Florida St",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/52/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 244,
+    "team": "Furman",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/231/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 610,
+    "team": "Saint Mary's (CA)",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2608/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 1104,
+    "team": "Grand Canyon",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2253/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 115,
+    "team": "Campbell",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2097/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 140,
+    "team": "Cincinnati",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2132/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 97,
+    "team": "Cal State Fullerton",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2239/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 503,
+    "team": "Northern Illinois",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2459/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 782,
+    "team": "Wichita State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2724/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 718,
+    "team": "Tulane",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2655/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 428,
+    "team": "Minnesota",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/135/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 116,
+    "team": "Canisius",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2099/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 255,
+    "team": "Georgia Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/59/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 254,
+    "team": "Georgia State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2247/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 253,
+    "team": "Georgia Southern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/290/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 275,
+    "team": "Harvard",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/108/roster?season=2027",
+    "players": 20,
+    "status": "ok"
+  },
+  {
+    "team_id": 287,
+    "team": "Houston Christian",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2277/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 277,
+    "team": "Hawaii",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/62/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 283,
+    "team": "Hofstra",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2275/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 388,
+    "team": "Marshall",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/276/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 290,
+    "team": "Howard",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/47/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 19651,
+    "team": "High Point",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2272/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 665,
+    "team": "Southern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2582/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 316,
+    "team": "Jacksonville",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/294/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 305,
+    "team": "Indiana State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/282/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 285,
+    "team": "Holy Cross",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/107/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 1157,
+    "team": "Kennesaw State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/338/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 331,
+    "team": "Kent State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2309/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 328,
+    "team": "Kansas",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2305/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 346,
+    "team": "Lamar",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2320/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 342,
+    "team": "Lafayette",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/322/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 700,
+    "team": "Texas Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2641/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 655,
+    "team": "Southeastern Louisiana",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2545/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 352,
+    "team": "Lehigh",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2329/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 355,
+    "team": "Liberty",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2335/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 28600,
+    "team": "Lipscomb",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/288/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 363,
+    "team": "Longwood",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2344/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 361,
+    "team": "Long Island",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/112358/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 369,
+    "team": "Loyola-Maryland",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2352/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 406,
+    "team": "Mercer",
+    "source": "espn",
+    "status": "error",
+    "error": "404 Client Error: Not Found for url: https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2382/roster?season=2027"
+  },
+  {
+    "team_id": 248,
+    "team": "George Mason",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2244/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 32,
+    "team": "Arkansas-Little Rock",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2031/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 308,
+    "team": "Purdue-Fort Wayne",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2870/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 386,
+    "team": "Marist",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2368/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 402,
+    "team": "McNeese State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2377/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 410,
+    "team": "Merrimack",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2771/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 414,
+    "team": "Miami Ohio",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/193/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 441,
+    "team": "Montana",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/149/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 416,
+    "team": "Michigan State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/127/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 797,
+    "team": "Milwaukee",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/270/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 497,
+    "team": "North Texas",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/249/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 440,
+    "team": "Montana State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/147/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 444,
+    "team": "Morehead State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2413/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 439,
+    "team": "Monmouth",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2405/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 482,
+    "team": "Niagara",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/315/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 471,
+    "team": "New Jersey Institute of Technology",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2885/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 483,
+    "team": "Nicholls State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2447/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 493,
+    "team": "North Dakota State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2449/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 505,
+    "team": "Northern Kentucky",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/94/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 489,
+    "team": "North Carolina Central",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2428/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 472,
+    "team": "New Mexico State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/166/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 485,
+    "team": "Norfolk State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2450/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 509,
+    "team": "Northwestern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/77/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 508,
+    "team": "Northwestern State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2466/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 518,
+    "team": "Ohio State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/194/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 433,
+    "team": "Mississippi",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/145/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 523,
+    "team": "Old Dominion",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/295/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 464,
+    "team": "Omaha",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2437/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 527,
+    "team": "Oral Roberts",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/198/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 521,
+    "team": "Oklahoma State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/197/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 2711,
+    "team": "North Florida",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2454/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 550,
+    "team": "Portland State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2502/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 551,
+    "team": "Portland",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2501/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/213/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 562,
+    "team": "Quinnipiac",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2514/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 522,
+    "team": "Oklahoma",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/201/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 474,
+    "team": "New Orleans",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2443/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 454,
+    "team": "Murray State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/93/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 563,
+    "team": "Radford",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2515/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 726,
+    "team": "Navy",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2426/roster?season=2027",
+    "players": 25,
+    "status": "ok"
+  },
+  {
+    "team_id": 371,
+    "team": "Loyola-Chicago",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2350/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 576,
+    "team": "Rider",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2520/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 368,
+    "team": "UMass Lowell",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2349/roster?season=2027",
+    "players": 12,
+    "status": "ok"
+  },
+  {
+    "team_id": 572,
+    "team": "Rhode Island",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/227/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 574,
+    "team": "Rice",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/242/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 299,
+    "team": "Illinois State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2287/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 102,
+    "team": "Sacramento State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/16/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 625,
+    "team": "Samford",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2535/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 590,
+    "team": "Sacred Heart",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2529/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 631,
+    "team": "Santa Clara",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2541/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 609,
+    "team": "Saint Louis",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/139/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 630,
+    "team": "San Jose State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/23/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 650,
+    "team": "South Dakota",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/233/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 676,
+    "team": "Stephen F. Austin",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2617/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 664,
+    "team": "Southern Miss",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2572/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 575,
+    "team": "Richmond",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/257/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 220,
+    "team": "Fairfield",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2217/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 606,
+    "team": "Saint Joseph's (PA)",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2603/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 663,
+    "team": "Southern Methodist",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2567/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 674,
+    "team": "Stanford",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/24/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 678,
+    "team": "Stetson",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/56/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 1356,
+    "team": "Seattle",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2547/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 692,
+    "team": "Tennessee Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2635/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 68,
+    "team": "Boston",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/104/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 683,
+    "team": "Stony Brook",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2619/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 698,
+    "team": "Texas Christian",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2628/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 670,
+    "team": "Texas State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/326/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 711,
+    "team": "Towson",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/119/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 9,
+    "team": "UAB",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/5/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 1004,
+    "team": "Central Arkansas",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2110/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 108,
+    "team": "UC Davis",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/302/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 2678,
+    "team": "Arkansas-Pine Bluff",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2029/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 111,
+    "team": "UC Riverside",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/27/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 104,
+    "team": "UC Santa Barbara",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2540/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 219,
+    "team": "Evansville",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/339/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 109,
+    "team": "UC Irvine",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/300/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 302,
+    "team": "Illinois-Chicago",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/82/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 288,
+    "team": "Houston",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/248/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 257,
+    "team": "Georgia",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/61/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 2743,
+    "team": "Incarnate Word",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2916/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 498,
+    "team": "Louisiana Monroe",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2433/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 391,
+    "team": "UMBC",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2378/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/120/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 456,
+    "team": "UNC Asheville",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2427/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 459,
+    "team": "UNC Greensboro",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2430/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 502,
+    "team": "Northern Colorado",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2458/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 504,
+    "team": "Northern Iowa",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2460/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 400,
+    "team": "Massachusetts",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/113/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 469,
+    "team": "New Hampshire",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/160/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 457,
+    "team": "North Carolina",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/153/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 473,
+    "team": "New Mexico",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/167/roster?season=2027",
+    "players": 12,
+    "status": "ok"
+  },
+  {
+    "team_id": 627,
+    "team": "San Diego",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/301/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 657,
+    "team": "Southern Cal",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/30/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 704,
+    "team": "Texas-El Paso",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2638/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 695,
+    "team": "UT Martin",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2630/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 536,
+    "team": "UT-Rio Grande Valley",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/292/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 706,
+    "team": "UT-San Antonio",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2636/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 738,
+    "team": "Vermont",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/261/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 30024,
+    "team": "Utah Valley",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/3084/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 736,
+    "team": "Vanderbilt",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/238/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 756,
+    "team": "Washington",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/264/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 758,
+    "team": "Weber State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2692/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 735,
+    "team": "Valparaiso",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2674/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 792,
+    "team": "Winthrop",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2737/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 786,
+    "team": "William & Mary",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2729/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 774,
+    "team": "Western Michigan",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2711/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 2915,
+    "team": "Wofford",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2747/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 260,
+    "team": "Gonzaga",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2250/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 5,
+    "team": "Akron",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2006/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 768,
+    "team": "West Virginia",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/277/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 10411,
+    "team": "USC Upstate",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2908/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 101,
+    "team": "CSUN",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2463/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 1092,
+    "team": "Gardner-Webb",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2241/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 1068,
+    "team": "Elon",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2210/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2511/roster?season=2027",
+    "players": 19,
+    "status": "ok"
+  },
+  {
+    "team_id": 11740,
+    "team": "West Florida",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2697/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 1395,
+    "team": "Tarleton St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2627/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 112,
+    "team": "UC San Diego",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/28/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 156,
+    "team": "Colorado St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/36/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 196,
+    "team": "East Carolina",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/151/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 183,
+    "team": "Denver",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2172/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 231,
+    "team": "FIU",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2229/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 23,
+    "team": "American",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/44/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 199,
+    "team": "Tex. A&M-Commerce",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2837/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 235,
+    "team": "Florida",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/57/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 228,
+    "team": "Florida A&M",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/50/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 261,
+    "team": "Grambling",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2755/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 26172,
+    "team": "A&M-Corpus Christi",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/357/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 2699,
+    "team": "IUPUI",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/85/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 2707,
+    "team": "Kansas City",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/140/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 294,
+    "team": "Idaho St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/304/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 30,
+    "team": "Arkansas St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2032/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 30095,
+    "team": "Utah Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/3101/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 314,
+    "team": "Jackson St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2296/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 30136,
+    "team": "Lindenwood (MO)",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2815/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 315,
+    "team": "Jacksonville St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/55/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 349,
+    "team": "Le Moyne",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2330/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 317,
+    "team": "James Madison",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/256/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 365,
+    "team": "LSU",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/99/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 370,
+    "team": "Loyola Marymount",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2351/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 408,
+    "team": "Mercyhurst",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2385/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 366,
+    "team": "Louisiana Tech",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2348/roster?season=2027",
+    "players": 12,
+    "status": "ok"
+  },
+  {
+    "team_id": 432,
+    "team": "Mississippi Valley State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2400/roster?season=2027",
+    "players": 13,
+    "status": "ok"
+  },
+  {
+    "team_id": 446,
+    "team": "Morgan St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2415/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 460,
+    "team": "UNCW",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/350/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 487,
+    "team": "North Alabama",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2453/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 470,
+    "team": "New Haven",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2441/roster?season=2027",
+    "players": 20,
+    "status": "ok"
+  },
+  {
+    "team_id": 465,
+    "team": "UNLV",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2439/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 488,
+    "team": "N.C. A&T",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2448/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 494,
+    "team": "North Dakota",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/155/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 500,
+    "team": "Northeastern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/111/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 514,
+    "team": "Oakland",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2473/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 519,
+    "team": "Ohio",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/195/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 553,
+    "team": "Prairie View A&M",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2504/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 541,
+    "team": "Pepperdine",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2492/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 6,
+    "team": "Alabama A&M",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2010/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 490,
+    "team": "NC State",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/152/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 639,
+    "team": "Siena",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2561/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 646,
+    "team": "South Alabama",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/6/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 647,
+    "team": "South Carolina St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2569/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 660,
+    "team": "SIUE",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2565/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 659,
+    "team": "Southern Ill.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/79/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 661,
+    "team": "Southern Ind.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/88/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 669,
+    "team": "Missouri St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2623/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 691,
+    "team": "Tennessee St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2634/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 682,
+    "team": "Stonehill",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/284/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 699,
+    "team": "Texas Southern",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2640/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 667,
+    "team": "Southern Utah",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/253/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 693,
+    "team": "Chattanooga",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/236/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 719,
+    "team": "Tulsa",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/202/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 731,
+    "team": "Utah St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/328/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 746,
+    "team": "Virginia",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/258/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 748,
+    "team": "Wagner",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2681/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 620,
+    "team": "St. Thomas (MN)",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2900/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 810,
+    "team": "Wright St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2750/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 772,
+    "team": "Western Ky.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/98/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 80,
+    "team": "Brown",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/225/roster?season=2027",
+    "players": 18,
+    "status": "ok"
+  },
+  {
+    "team_id": 813,
+    "team": "Yale",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/43/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 534,
+    "team": "Pacific",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/279/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  },
+  {
+    "team_id": 671,
+    "team": "Louisiana",
+    "source": "espn",
+    "status": "error",
+    "error": "404 Client Error: Not Found for url: https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/309/roster?season=2027"
+  },
+  {
+    "team_id": 817,
+    "team": "Youngstown St.",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2754/roster?season=2027",
+    "players": 14,
+    "status": "ok"
+  },
+  {
+    "team_id": 86,
+    "team": "Buffalo",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2084/roster?season=2027",
+    "players": 15,
+    "status": "ok"
+  },
+  {
+    "team_id": 141,
+    "team": "The Citadel",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2643/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 741,
+    "team": "VMI",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2678/roster?season=2027",
+    "players": 17,
+    "status": "ok"
+  },
+  {
+    "team_id": 766,
+    "team": "West Georgia",
+    "source": "espn",
+    "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/2698/roster?season=2027",
+    "players": 16,
+    "status": "ok"
+  }
+]

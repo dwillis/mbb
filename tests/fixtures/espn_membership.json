@@ -1,0 +1,2368 @@
+{
+  "sports": [
+    {
+      "id": "40",
+      "leagues": [
+        {
+          "id": "41",
+          "season": {
+            "displayName": "2026-27",
+            "year": 2027
+          },
+          "groups": [
+            {
+              "name": "Atlantic Coast Conference",
+              "teams": [
+                {
+                  "id": "103",
+                  "location": "Boston College",
+                  "displayName": "Boston College Eagles",
+                  "shortDisplayName": "Boston College"
+                },
+                {
+                  "id": "25",
+                  "location": "California",
+                  "displayName": "California Golden Bears",
+                  "shortDisplayName": "California"
+                },
+                {
+                  "id": "228",
+                  "location": "Clemson",
+                  "displayName": "Clemson Tigers",
+                  "shortDisplayName": "Clemson"
+                },
+                {
+                  "id": "150",
+                  "location": "Duke",
+                  "displayName": "Duke Blue Devils",
+                  "shortDisplayName": "Duke"
+                },
+                {
+                  "id": "52",
+                  "location": "Florida State",
+                  "displayName": "Florida State Seminoles",
+                  "shortDisplayName": "Florida St"
+                },
+                {
+                  "id": "59",
+                  "location": "Georgia Tech",
+                  "displayName": "Georgia Tech Yellow Jackets",
+                  "shortDisplayName": "Georgia Tech"
+                },
+                {
+                  "id": "97",
+                  "location": "Louisville",
+                  "displayName": "Louisville Cardinals",
+                  "shortDisplayName": "Louisville"
+                },
+                {
+                  "id": "2390",
+                  "location": "Miami",
+                  "displayName": "Miami Hurricanes",
+                  "shortDisplayName": "Miami"
+                },
+                {
+                  "id": "152",
+                  "location": "NC State",
+                  "displayName": "NC State Wolfpack",
+                  "shortDisplayName": "NC State"
+                },
+                {
+                  "id": "153",
+                  "location": "North Carolina",
+                  "displayName": "North Carolina Tar Heels",
+                  "shortDisplayName": "North Carolina"
+                },
+                {
+                  "id": "87",
+                  "location": "Notre Dame",
+                  "displayName": "Notre Dame Fighting Irish",
+                  "shortDisplayName": "Notre Dame"
+                },
+                {
+                  "id": "221",
+                  "location": "Pittsburgh",
+                  "displayName": "Pittsburgh Panthers",
+                  "shortDisplayName": "Pitt"
+                },
+                {
+                  "id": "2567",
+                  "location": "SMU",
+                  "displayName": "SMU Mustangs",
+                  "shortDisplayName": "SMU"
+                },
+                {
+                  "id": "24",
+                  "location": "Stanford",
+                  "displayName": "Stanford Cardinal",
+                  "shortDisplayName": "Stanford"
+                },
+                {
+                  "id": "183",
+                  "location": "Syracuse",
+                  "displayName": "Syracuse Orange",
+                  "shortDisplayName": "Syracuse"
+                },
+                {
+                  "id": "258",
+                  "location": "Virginia",
+                  "displayName": "Virginia Cavaliers",
+                  "shortDisplayName": "Virginia"
+                },
+                {
+                  "id": "259",
+                  "location": "Virginia Tech",
+                  "displayName": "Virginia Tech Hokies",
+                  "shortDisplayName": "Virginia Tech"
+                },
+                {
+                  "id": "154",
+                  "location": "Wake Forest",
+                  "displayName": "Wake Forest Demon Deacons",
+                  "shortDisplayName": "Wake Forest"
+                }
+              ]
+            },
+            {
+              "name": "America East Conference",
+              "teams": [
+                {
+                  "id": "2066",
+                  "location": "Binghamton",
+                  "displayName": "Binghamton Bearcats",
+                  "shortDisplayName": "Binghamton"
+                },
+                {
+                  "id": "2803",
+                  "location": "Bryant",
+                  "displayName": "Bryant Bulldogs",
+                  "shortDisplayName": "Bryant"
+                },
+                {
+                  "id": "311",
+                  "location": "Maine",
+                  "displayName": "Maine Black Bears",
+                  "shortDisplayName": "Maine"
+                },
+                {
+                  "id": "2885",
+                  "location": "NJIT",
+                  "displayName": "NJIT Highlanders",
+                  "shortDisplayName": "NJIT"
+                },
+                {
+                  "id": "160",
+                  "location": "New Hampshire",
+                  "displayName": "New Hampshire Wildcats",
+                  "shortDisplayName": "New Hampshire"
+                },
+                {
+                  "id": "399",
+                  "location": "UAlbany",
+                  "displayName": "UAlbany Great Danes",
+                  "shortDisplayName": "UAlbany"
+                },
+                {
+                  "id": "2378",
+                  "location": "UMBC",
+                  "displayName": "UMBC Retrievers",
+                  "shortDisplayName": "UMBC"
+                },
+                {
+                  "id": "2349",
+                  "location": "UMass Lowell",
+                  "displayName": "UMass Lowell River Hawks",
+                  "shortDisplayName": "UMass Lowell"
+                },
+                {
+                  "id": "261",
+                  "location": "Vermont",
+                  "displayName": "Vermont Catamounts",
+                  "shortDisplayName": "Vermont"
+                }
+              ]
+            },
+            {
+              "name": "American Conference",
+              "teams": [
+                {
+                  "id": "2429",
+                  "location": "Charlotte",
+                  "displayName": "Charlotte 49ers",
+                  "shortDisplayName": "Charlotte"
+                },
+                {
+                  "id": "151",
+                  "location": "East Carolina",
+                  "displayName": "East Carolina Pirates",
+                  "shortDisplayName": "East Carolina"
+                },
+                {
+                  "id": "2226",
+                  "location": "Florida Atlantic",
+                  "displayName": "Florida Atlantic Owls",
+                  "shortDisplayName": "FAU"
+                },
+                {
+                  "id": "235",
+                  "location": "Memphis",
+                  "displayName": "Memphis Tigers",
+                  "shortDisplayName": "Memphis"
+                },
+                {
+                  "id": "249",
+                  "location": "North Texas",
+                  "displayName": "North Texas Mean Green",
+                  "shortDisplayName": "North Texas"
+                },
+                {
+                  "id": "242",
+                  "location": "Rice",
+                  "displayName": "Rice Owls",
+                  "shortDisplayName": "Rice"
+                },
+                {
+                  "id": "58",
+                  "location": "South Florida",
+                  "displayName": "South Florida Bulls",
+                  "shortDisplayName": "South Florida"
+                },
+                {
+                  "id": "218",
+                  "location": "Temple",
+                  "displayName": "Temple Owls",
+                  "shortDisplayName": "Temple"
+                },
+                {
+                  "id": "2655",
+                  "location": "Tulane",
+                  "displayName": "Tulane Green Wave",
+                  "shortDisplayName": "Tulane"
+                },
+                {
+                  "id": "202",
+                  "location": "Tulsa",
+                  "displayName": "Tulsa Golden Hurricane",
+                  "shortDisplayName": "Tulsa"
+                },
+                {
+                  "id": "5",
+                  "location": "UAB",
+                  "displayName": "UAB Blazers",
+                  "shortDisplayName": "UAB"
+                },
+                {
+                  "id": "2636",
+                  "location": "UTSA",
+                  "displayName": "UTSA Roadrunners",
+                  "shortDisplayName": "UTSA"
+                },
+                {
+                  "id": "2724",
+                  "location": "Wichita State",
+                  "displayName": "Wichita State Shockers",
+                  "shortDisplayName": "Wichita St"
+                }
+              ]
+            },
+            {
+              "name": "Atlantic 10 Conference",
+              "teams": [
+                {
+                  "id": "2166",
+                  "location": "Davidson",
+                  "displayName": "Davidson Wildcats",
+                  "shortDisplayName": "Davidson"
+                },
+                {
+                  "id": "2168",
+                  "location": "Dayton",
+                  "displayName": "Dayton Flyers",
+                  "shortDisplayName": "Dayton"
+                },
+                {
+                  "id": "2184",
+                  "location": "Duquesne",
+                  "displayName": "Duquesne Dukes",
+                  "shortDisplayName": "Duquesne"
+                },
+                {
+                  "id": "2230",
+                  "location": "Fordham",
+                  "displayName": "Fordham Rams",
+                  "shortDisplayName": "Fordham"
+                },
+                {
+                  "id": "2244",
+                  "location": "George Mason",
+                  "displayName": "George Mason Patriots",
+                  "shortDisplayName": "George Mason"
+                },
+                {
+                  "id": "45",
+                  "location": "George Washington",
+                  "displayName": "George Washington Revolutionaries",
+                  "shortDisplayName": "G Washington"
+                },
+                {
+                  "id": "2325",
+                  "location": "La Salle",
+                  "displayName": "La Salle Explorers",
+                  "shortDisplayName": "La Salle"
+                },
+                {
+                  "id": "2350",
+                  "location": "Loyola Chicago",
+                  "displayName": "Loyola Chicago Ramblers",
+                  "shortDisplayName": "Loyola Chicago"
+                },
+                {
+                  "id": "227",
+                  "location": "Rhode Island",
+                  "displayName": "Rhode Island Rams",
+                  "shortDisplayName": "Rhode Island"
+                },
+                {
+                  "id": "257",
+                  "location": "Richmond",
+                  "displayName": "Richmond Spiders",
+                  "shortDisplayName": "Richmond"
+                },
+                {
+                  "id": "2603",
+                  "location": "Saint Joseph's",
+                  "displayName": "Saint Joseph's Hawks",
+                  "shortDisplayName": "Saint Joseph's"
+                },
+                {
+                  "id": "139",
+                  "location": "Saint Louis",
+                  "displayName": "Saint Louis Billikens",
+                  "shortDisplayName": "Saint Louis"
+                },
+                {
+                  "id": "179",
+                  "location": "St. Bonaventure",
+                  "displayName": "St. Bonaventure Bonnies",
+                  "shortDisplayName": "St Bonaventure"
+                },
+                {
+                  "id": "2670",
+                  "location": "VCU",
+                  "displayName": "VCU Rams",
+                  "shortDisplayName": "VCU"
+                }
+              ]
+            },
+            {
+              "name": "Atlantic Sun Conference",
+              "teams": [
+                {
+                  "id": "91",
+                  "location": "Bellarmine",
+                  "displayName": "Bellarmine Knights",
+                  "shortDisplayName": "Bellarmine"
+                },
+                {
+                  "id": "526",
+                  "location": "Florida Gulf Coast",
+                  "displayName": "Florida Gulf Coast Eagles",
+                  "shortDisplayName": "FGCU"
+                },
+                {
+                  "id": "294",
+                  "location": "Jacksonville",
+                  "displayName": "Jacksonville Dolphins",
+                  "shortDisplayName": "Jacksonville"
+                },
+                {
+                  "id": "288",
+                  "location": "Lipscomb",
+                  "displayName": "Lipscomb Bisons",
+                  "shortDisplayName": "Lipscomb"
+                },
+                {
+                  "id": "2454",
+                  "location": "North Florida",
+                  "displayName": "North Florida Ospreys",
+                  "shortDisplayName": "North Florida"
+                },
+                {
+                  "id": "2511",
+                  "location": "Queens University",
+                  "displayName": "Queens University Royals",
+                  "shortDisplayName": "Queens"
+                },
+                {
+                  "id": "56",
+                  "location": "Stetson",
+                  "displayName": "Stetson Hatters",
+                  "shortDisplayName": "Stetson"
+                },
+                {
+                  "id": "2697",
+                  "location": "West Florida",
+                  "displayName": "West Florida Argonauts",
+                  "shortDisplayName": "West Florida"
+                }
+              ]
+            },
+            {
+              "name": "Big 12 Conference",
+              "teams": [
+                {
+                  "id": "9",
+                  "location": "Arizona State",
+                  "displayName": "Arizona State Sun Devils",
+                  "shortDisplayName": "Arizona St"
+                },
+                {
+                  "id": "12",
+                  "location": "Arizona",
+                  "displayName": "Arizona Wildcats",
+                  "shortDisplayName": "Arizona"
+                },
+                {
+                  "id": "252",
+                  "location": "BYU",
+                  "displayName": "BYU Cougars",
+                  "shortDisplayName": "BYU"
+                },
+                {
+                  "id": "239",
+                  "location": "Baylor",
+                  "displayName": "Baylor Bears",
+                  "shortDisplayName": "Baylor"
+                },
+                {
+                  "id": "2132",
+                  "location": "Cincinnati",
+                  "displayName": "Cincinnati Bearcats",
+                  "shortDisplayName": "Cincinnati"
+                },
+                {
+                  "id": "38",
+                  "location": "Colorado",
+                  "displayName": "Colorado Buffaloes",
+                  "shortDisplayName": "Colorado"
+                },
+                {
+                  "id": "248",
+                  "location": "Houston",
+                  "displayName": "Houston Cougars",
+                  "shortDisplayName": "Houston"
+                },
+                {
+                  "id": "66",
+                  "location": "Iowa State",
+                  "displayName": "Iowa State Cyclones",
+                  "shortDisplayName": "Iowa State"
+                },
+                {
+                  "id": "2305",
+                  "location": "Kansas",
+                  "displayName": "Kansas Jayhawks",
+                  "shortDisplayName": "Kansas"
+                },
+                {
+                  "id": "2306",
+                  "location": "Kansas State",
+                  "displayName": "Kansas State Wildcats",
+                  "shortDisplayName": "Kansas St"
+                },
+                {
+                  "id": "197",
+                  "location": "Oklahoma State",
+                  "displayName": "Oklahoma State Cowboys",
+                  "shortDisplayName": "Oklahoma St"
+                },
+                {
+                  "id": "2628",
+                  "location": "TCU",
+                  "displayName": "TCU Horned Frogs",
+                  "shortDisplayName": "TCU"
+                },
+                {
+                  "id": "2641",
+                  "location": "Texas Tech",
+                  "displayName": "Texas Tech Red Raiders",
+                  "shortDisplayName": "Texas Tech"
+                },
+                {
+                  "id": "2116",
+                  "location": "UCF",
+                  "displayName": "UCF Knights",
+                  "shortDisplayName": "UCF"
+                },
+                {
+                  "id": "254",
+                  "location": "Utah",
+                  "displayName": "Utah Utes",
+                  "shortDisplayName": "Utah"
+                },
+                {
+                  "id": "277",
+                  "location": "West Virginia",
+                  "displayName": "West Virginia Mountaineers",
+                  "shortDisplayName": "West Virginia"
+                }
+              ]
+            },
+            {
+              "name": "Big East Conference",
+              "teams": [
+                {
+                  "id": "2086",
+                  "location": "Butler",
+                  "displayName": "Butler Bulldogs",
+                  "shortDisplayName": "Butler"
+                },
+                {
+                  "id": "156",
+                  "location": "Creighton",
+                  "displayName": "Creighton Bluejays",
+                  "shortDisplayName": "Creighton"
+                },
+                {
+                  "id": "305",
+                  "location": "DePaul",
+                  "displayName": "DePaul Blue Demons",
+                  "shortDisplayName": "DePaul"
+                },
+                {
+                  "id": "46",
+                  "location": "Georgetown",
+                  "displayName": "Georgetown Hoyas",
+                  "shortDisplayName": "Georgetown"
+                },
+                {
+                  "id": "269",
+                  "location": "Marquette",
+                  "displayName": "Marquette Golden Eagles",
+                  "shortDisplayName": "Marquette"
+                },
+                {
+                  "id": "2507",
+                  "location": "Providence",
+                  "displayName": "Providence Friars",
+                  "shortDisplayName": "Providence"
+                },
+                {
+                  "id": "2550",
+                  "location": "Seton Hall",
+                  "displayName": "Seton Hall Pirates",
+                  "shortDisplayName": "Seton Hall"
+                },
+                {
+                  "id": "2599",
+                  "location": "St. John's",
+                  "displayName": "St. John's Red Storm",
+                  "shortDisplayName": "St John's"
+                },
+                {
+                  "id": "41",
+                  "location": "UConn",
+                  "displayName": "UConn Huskies",
+                  "shortDisplayName": "UConn"
+                },
+                {
+                  "id": "222",
+                  "location": "Villanova",
+                  "displayName": "Villanova Wildcats",
+                  "shortDisplayName": "Villanova"
+                },
+                {
+                  "id": "2752",
+                  "location": "Xavier",
+                  "displayName": "Xavier Musketeers",
+                  "shortDisplayName": "Xavier"
+                }
+              ]
+            },
+            {
+              "name": "Big Sky Conference",
+              "teams": [
+                {
+                  "id": "331",
+                  "location": "Eastern Washington",
+                  "displayName": "Eastern Washington Eagles",
+                  "shortDisplayName": "E Washington"
+                },
+                {
+                  "id": "304",
+                  "location": "Idaho State",
+                  "displayName": "Idaho State Bengals",
+                  "shortDisplayName": "Idaho St"
+                },
+                {
+                  "id": "70",
+                  "location": "Idaho",
+                  "displayName": "Idaho Vandals",
+                  "shortDisplayName": "Idaho"
+                },
+                {
+                  "id": "149",
+                  "location": "Montana",
+                  "displayName": "Montana Grizzlies",
+                  "shortDisplayName": "Montana"
+                },
+                {
+                  "id": "147",
+                  "location": "Montana State",
+                  "displayName": "Montana State Bobcats",
+                  "shortDisplayName": "Montana St"
+                },
+                {
+                  "id": "2464",
+                  "location": "Northern Arizona",
+                  "displayName": "Northern Arizona Lumberjacks",
+                  "shortDisplayName": "N Arizona"
+                },
+                {
+                  "id": "2458",
+                  "location": "Northern Colorado",
+                  "displayName": "Northern Colorado Bears",
+                  "shortDisplayName": "N Colorado"
+                },
+                {
+                  "id": "2502",
+                  "location": "Portland State",
+                  "displayName": "Portland State Vikings",
+                  "shortDisplayName": "Portland St"
+                },
+                {
+                  "id": "253",
+                  "location": "Southern Utah",
+                  "displayName": "Southern Utah Thunderbirds",
+                  "shortDisplayName": "Southern Utah"
+                },
+                {
+                  "id": "3101",
+                  "location": "Utah Tech",
+                  "displayName": "Utah Tech Trailblazers",
+                  "shortDisplayName": "Utah Tech"
+                },
+                {
+                  "id": "2692",
+                  "location": "Weber State",
+                  "displayName": "Weber State Wildcats",
+                  "shortDisplayName": "Weber St"
+                }
+              ]
+            },
+            {
+              "name": "Big South Conference",
+              "teams": [
+                {
+                  "id": "2127",
+                  "location": "Charleston Southern",
+                  "displayName": "Charleston Southern Buccaneers",
+                  "shortDisplayName": "Charleston So"
+                },
+                {
+                  "id": "2241",
+                  "location": "Gardner-Webb",
+                  "displayName": "Gardner-Webb Runnin' Bulldogs",
+                  "shortDisplayName": "Gardner-Webb"
+                },
+                {
+                  "id": "2272",
+                  "location": "High Point",
+                  "displayName": "High Point Panthers",
+                  "shortDisplayName": "High Point"
+                },
+                {
+                  "id": "2344",
+                  "location": "Longwood",
+                  "displayName": "Longwood Lancers",
+                  "shortDisplayName": "Longwood"
+                },
+                {
+                  "id": "2506",
+                  "location": "Presbyterian",
+                  "displayName": "Presbyterian Blue Hose",
+                  "shortDisplayName": "Presbyterian"
+                },
+                {
+                  "id": "2515",
+                  "location": "Radford",
+                  "displayName": "Radford Highlanders",
+                  "shortDisplayName": "Radford"
+                },
+                {
+                  "id": "2908",
+                  "location": "South Carolina Upstate",
+                  "displayName": "South Carolina Upstate Spartans",
+                  "shortDisplayName": "SC Upstate"
+                },
+                {
+                  "id": "2427",
+                  "location": "UNC Asheville",
+                  "displayName": "UNC Asheville Bulldogs",
+                  "shortDisplayName": "UNC Asheville"
+                },
+                {
+                  "id": "2737",
+                  "location": "Winthrop",
+                  "displayName": "Winthrop Eagles",
+                  "shortDisplayName": "Winthrop"
+                }
+              ]
+            },
+            {
+              "name": "Big Ten Conference",
+              "teams": [
+                {
+                  "id": "356",
+                  "location": "Illinois",
+                  "displayName": "Illinois Fighting Illini",
+                  "shortDisplayName": "Illinois"
+                },
+                {
+                  "id": "84",
+                  "location": "Indiana",
+                  "displayName": "Indiana Hoosiers",
+                  "shortDisplayName": "Indiana"
+                },
+                {
+                  "id": "2294",
+                  "location": "Iowa",
+                  "displayName": "Iowa Hawkeyes",
+                  "shortDisplayName": "Iowa"
+                },
+                {
+                  "id": "120",
+                  "location": "Maryland",
+                  "displayName": "Maryland Terrapins",
+                  "shortDisplayName": "Maryland"
+                },
+                {
+                  "id": "127",
+                  "location": "Michigan State",
+                  "displayName": "Michigan State Spartans",
+                  "shortDisplayName": "Michigan St"
+                },
+                {
+                  "id": "130",
+                  "location": "Michigan",
+                  "displayName": "Michigan Wolverines",
+                  "shortDisplayName": "Michigan"
+                },
+                {
+                  "id": "135",
+                  "location": "Minnesota",
+                  "displayName": "Minnesota Golden Gophers",
+                  "shortDisplayName": "Minnesota"
+                },
+                {
+                  "id": "158",
+                  "location": "Nebraska",
+                  "displayName": "Nebraska Cornhuskers",
+                  "shortDisplayName": "Nebraska"
+                },
+                {
+                  "id": "77",
+                  "location": "Northwestern",
+                  "displayName": "Northwestern Wildcats",
+                  "shortDisplayName": "Northwestern"
+                },
+                {
+                  "id": "194",
+                  "location": "Ohio State",
+                  "displayName": "Ohio State Buckeyes",
+                  "shortDisplayName": "Ohio State"
+                },
+                {
+                  "id": "2483",
+                  "location": "Oregon",
+                  "displayName": "Oregon Ducks",
+                  "shortDisplayName": "Oregon"
+                },
+                {
+                  "id": "213",
+                  "location": "Penn State",
+                  "displayName": "Penn State Nittany Lions",
+                  "shortDisplayName": "Penn State"
+                },
+                {
+                  "id": "2509",
+                  "location": "Purdue",
+                  "displayName": "Purdue Boilermakers",
+                  "shortDisplayName": "Purdue"
+                },
+                {
+                  "id": "164",
+                  "location": "Rutgers",
+                  "displayName": "Rutgers Scarlet Knights",
+                  "shortDisplayName": "Rutgers"
+                },
+                {
+                  "id": "26",
+                  "location": "UCLA",
+                  "displayName": "UCLA Bruins",
+                  "shortDisplayName": "UCLA"
+                },
+                {
+                  "id": "30",
+                  "location": "USC",
+                  "displayName": "USC Trojans",
+                  "shortDisplayName": "USC"
+                },
+                {
+                  "id": "264",
+                  "location": "Washington",
+                  "displayName": "Washington Huskies",
+                  "shortDisplayName": "Washington"
+                },
+                {
+                  "id": "275",
+                  "location": "Wisconsin",
+                  "displayName": "Wisconsin Badgers",
+                  "shortDisplayName": "Wisconsin"
+                }
+              ]
+            },
+            {
+              "name": "Big West Conference",
+              "teams": [
+                {
+                  "id": "13",
+                  "location": "Cal Poly",
+                  "displayName": "Cal Poly Mustangs",
+                  "shortDisplayName": "Cal Poly"
+                },
+                {
+                  "id": "2934",
+                  "location": "Cal State Bakersfield",
+                  "displayName": "Cal State Bakersfield Roadrunners",
+                  "shortDisplayName": "Bakersfield"
+                },
+                {
+                  "id": "2239",
+                  "location": "Cal State Fullerton",
+                  "displayName": "Cal State Fullerton Titans",
+                  "shortDisplayName": "Fullerton"
+                },
+                {
+                  "id": "2463",
+                  "location": "Cal State Northridge",
+                  "displayName": "Cal State Northridge Matadors",
+                  "shortDisplayName": "CSU Northridge"
+                },
+                {
+                  "id": "2856",
+                  "location": "California Baptist",
+                  "displayName": "California Baptist Lancers",
+                  "shortDisplayName": "CA Baptist"
+                },
+                {
+                  "id": "299",
+                  "location": "Long Beach State",
+                  "displayName": "Long Beach State Beach",
+                  "shortDisplayName": "Long Beach St"
+                },
+                {
+                  "id": "16",
+                  "location": "Sacramento State",
+                  "displayName": "Sacramento State Hornets",
+                  "shortDisplayName": "Sacramento St"
+                },
+                {
+                  "id": "300",
+                  "location": "UC Irvine",
+                  "displayName": "UC Irvine Anteaters",
+                  "shortDisplayName": "UC Irvine"
+                },
+                {
+                  "id": "27",
+                  "location": "UC Riverside",
+                  "displayName": "UC Riverside Highlanders",
+                  "shortDisplayName": "UC Riverside"
+                },
+                {
+                  "id": "28",
+                  "location": "UC San Diego",
+                  "displayName": "UC San Diego Tritons",
+                  "shortDisplayName": "UC San Diego"
+                },
+                {
+                  "id": "2540",
+                  "location": "UC Santa Barbara",
+                  "displayName": "UC Santa Barbara Gauchos",
+                  "shortDisplayName": "Santa Barbara"
+                },
+                {
+                  "id": "3084",
+                  "location": "Utah Valley",
+                  "displayName": "Utah Valley Wolverines",
+                  "shortDisplayName": "Utah Valley"
+                }
+              ]
+            },
+            {
+              "name": "Coastal Athletic Association",
+              "teams": [
+                {
+                  "id": "2097",
+                  "location": "Campbell",
+                  "displayName": "Campbell Fighting Camels",
+                  "shortDisplayName": "Campbell"
+                },
+                {
+                  "id": "232",
+                  "location": "Charleston",
+                  "displayName": "Charleston Cougars",
+                  "shortDisplayName": "Charleston"
+                },
+                {
+                  "id": "2182",
+                  "location": "Drexel",
+                  "displayName": "Drexel Dragons",
+                  "shortDisplayName": "Drexel"
+                },
+                {
+                  "id": "2210",
+                  "location": "Elon",
+                  "displayName": "Elon Phoenix",
+                  "shortDisplayName": "Elon"
+                },
+                {
+                  "id": "2261",
+                  "location": "Hampton",
+                  "displayName": "Hampton Pirates",
+                  "shortDisplayName": "Hampton"
+                },
+                {
+                  "id": "2275",
+                  "location": "Hofstra",
+                  "displayName": "Hofstra Pride",
+                  "shortDisplayName": "Hofstra"
+                },
+                {
+                  "id": "2405",
+                  "location": "Monmouth",
+                  "displayName": "Monmouth Hawks",
+                  "shortDisplayName": "Monmouth"
+                },
+                {
+                  "id": "2448",
+                  "location": "North Carolina A&T",
+                  "displayName": "North Carolina A&T Aggies",
+                  "shortDisplayName": "NC A&T"
+                },
+                {
+                  "id": "111",
+                  "location": "Northeastern",
+                  "displayName": "Northeastern Huskies",
+                  "shortDisplayName": "Northeastern"
+                },
+                {
+                  "id": "2619",
+                  "location": "Stony Brook",
+                  "displayName": "Stony Brook Seawolves",
+                  "shortDisplayName": "Stony Brook"
+                },
+                {
+                  "id": "119",
+                  "location": "Towson",
+                  "displayName": "Towson Tigers",
+                  "shortDisplayName": "Towson"
+                },
+                {
+                  "id": "350",
+                  "location": "UNC Wilmington",
+                  "displayName": "UNC Wilmington Seahawks",
+                  "shortDisplayName": "UNC Wilmington"
+                },
+                {
+                  "id": "2729",
+                  "location": "William & Mary",
+                  "displayName": "William & Mary Tribe",
+                  "shortDisplayName": "William & Mary"
+                }
+              ]
+            },
+            {
+              "name": "Conference USA",
+              "teams": [
+                {
+                  "id": "48",
+                  "location": "Delaware",
+                  "displayName": "Delaware Blue Hens",
+                  "shortDisplayName": "Delaware"
+                },
+                {
+                  "id": "2229",
+                  "location": "Florida International",
+                  "displayName": "Florida International Panthers",
+                  "shortDisplayName": "FIU"
+                },
+                {
+                  "id": "55",
+                  "location": "Jacksonville State",
+                  "displayName": "Jacksonville State Gamecocks",
+                  "shortDisplayName": "Jax State"
+                },
+                {
+                  "id": "338",
+                  "location": "Kennesaw State",
+                  "displayName": "Kennesaw State Owls",
+                  "shortDisplayName": "Kennesaw St"
+                },
+                {
+                  "id": "2335",
+                  "location": "Liberty",
+                  "displayName": "Liberty Flames",
+                  "shortDisplayName": "Liberty"
+                },
+                {
+                  "id": "2393",
+                  "location": "Middle Tennessee",
+                  "displayName": "Middle Tennessee Blue Raiders",
+                  "shortDisplayName": "MTSU"
+                },
+                {
+                  "id": "2623",
+                  "location": "Missouri State",
+                  "displayName": "Missouri State Bears",
+                  "shortDisplayName": "Missouri St"
+                },
+                {
+                  "id": "166",
+                  "location": "New Mexico State",
+                  "displayName": "New Mexico State Aggies",
+                  "shortDisplayName": "New Mexico St"
+                },
+                {
+                  "id": "2534",
+                  "location": "Sam Houston",
+                  "displayName": "Sam Houston Bearkats",
+                  "shortDisplayName": "Sam Houston"
+                },
+                {
+                  "id": "98",
+                  "location": "Western Kentucky",
+                  "displayName": "Western Kentucky Hilltoppers",
+                  "shortDisplayName": "Western KY"
+                }
+              ]
+            },
+            {
+              "name": "Horizon League",
+              "teams": [
+                {
+                  "id": "325",
+                  "location": "Cleveland State",
+                  "displayName": "Cleveland State Vikings",
+                  "shortDisplayName": "Cleveland St"
+                },
+                {
+                  "id": "2174",
+                  "location": "Detroit Mercy",
+                  "displayName": "Detroit Mercy Titans",
+                  "shortDisplayName": "Detroit Mercy"
+                },
+                {
+                  "id": "2739",
+                  "location": "Green Bay",
+                  "displayName": "Green Bay Phoenix",
+                  "shortDisplayName": "Green Bay"
+                },
+                {
+                  "id": "85",
+                  "location": "IU Indianapolis",
+                  "displayName": "IU Indianapolis Jaguars",
+                  "shortDisplayName": "IU Indy"
+                },
+                {
+                  "id": "270",
+                  "location": "Milwaukee",
+                  "displayName": "Milwaukee Panthers",
+                  "shortDisplayName": "Milwaukee"
+                },
+                {
+                  "id": "2459",
+                  "location": "Northern Illinois",
+                  "displayName": "Northern Illinois Huskies",
+                  "shortDisplayName": "N Illinois"
+                },
+                {
+                  "id": "94",
+                  "location": "Northern Kentucky",
+                  "displayName": "Northern Kentucky Norse",
+                  "shortDisplayName": "N Kentucky"
+                },
+                {
+                  "id": "2473",
+                  "location": "Oakland",
+                  "displayName": "Oakland Golden Grizzlies",
+                  "shortDisplayName": "Oakland"
+                },
+                {
+                  "id": "2870",
+                  "location": "Purdue Fort Wayne",
+                  "displayName": "Purdue Fort Wayne Mastodons",
+                  "shortDisplayName": "Purdue FW"
+                },
+                {
+                  "id": "2523",
+                  "location": "Robert Morris",
+                  "displayName": "Robert Morris Colonials",
+                  "shortDisplayName": "Robert Morris"
+                },
+                {
+                  "id": "2750",
+                  "location": "Wright State",
+                  "displayName": "Wright State Raiders",
+                  "shortDisplayName": "Wright St"
+                },
+                {
+                  "id": "2754",
+                  "location": "Youngstown State",
+                  "displayName": "Youngstown State Penguins",
+                  "shortDisplayName": "Youngstown St"
+                }
+              ]
+            },
+            {
+              "name": "Ivy League",
+              "teams": [
+                {
+                  "id": "225",
+                  "location": "Brown",
+                  "displayName": "Brown Bears",
+                  "shortDisplayName": "Brown"
+                },
+                {
+                  "id": "171",
+                  "location": "Columbia",
+                  "displayName": "Columbia Lions",
+                  "shortDisplayName": "Columbia"
+                },
+                {
+                  "id": "172",
+                  "location": "Cornell",
+                  "displayName": "Cornell Big Red",
+                  "shortDisplayName": "Cornell"
+                },
+                {
+                  "id": "159",
+                  "location": "Dartmouth",
+                  "displayName": "Dartmouth Big Green",
+                  "shortDisplayName": "Dartmouth"
+                },
+                {
+                  "id": "108",
+                  "location": "Harvard",
+                  "displayName": "Harvard Crimson",
+                  "shortDisplayName": "Harvard"
+                },
+                {
+                  "id": "219",
+                  "location": "Pennsylvania",
+                  "displayName": "Pennsylvania Quakers",
+                  "shortDisplayName": "Penn"
+                },
+                {
+                  "id": "163",
+                  "location": "Princeton",
+                  "displayName": "Princeton Tigers",
+                  "shortDisplayName": "Princeton"
+                },
+                {
+                  "id": "43",
+                  "location": "Yale",
+                  "displayName": "Yale Bulldogs",
+                  "shortDisplayName": "Yale"
+                }
+              ]
+            },
+            {
+              "name": "Mid-Eastern Athletic Conference",
+              "teams": [
+                {
+                  "id": "2154",
+                  "location": "Coppin State",
+                  "displayName": "Coppin State Eagles",
+                  "shortDisplayName": "Coppin St"
+                },
+                {
+                  "id": "2169",
+                  "location": "Delaware State",
+                  "displayName": "Delaware State Hornets",
+                  "shortDisplayName": "Delaware St"
+                },
+                {
+                  "id": "47",
+                  "location": "Howard",
+                  "displayName": "Howard Bison",
+                  "shortDisplayName": "Howard"
+                },
+                {
+                  "id": "2379",
+                  "location": "Maryland Eastern Shore",
+                  "displayName": "Maryland Eastern Shore Hawks",
+                  "shortDisplayName": "MD Eastern"
+                },
+                {
+                  "id": "2415",
+                  "location": "Morgan State",
+                  "displayName": "Morgan State Bears",
+                  "shortDisplayName": "Morgan St"
+                },
+                {
+                  "id": "2450",
+                  "location": "Norfolk State",
+                  "displayName": "Norfolk State Spartans",
+                  "shortDisplayName": "Norfolk St"
+                },
+                {
+                  "id": "2428",
+                  "location": "North Carolina Central",
+                  "displayName": "North Carolina Central Eagles",
+                  "shortDisplayName": "NC Central"
+                },
+                {
+                  "id": "2569",
+                  "location": "South Carolina State",
+                  "displayName": "South Carolina State Bulldogs",
+                  "shortDisplayName": "SC State"
+                }
+              ]
+            },
+            {
+              "name": "Metro Conference",
+              "teams": [
+                {
+                  "id": "2099",
+                  "location": "Canisius",
+                  "displayName": "Canisius Golden Griffins",
+                  "shortDisplayName": "Canisius"
+                },
+                {
+                  "id": "2217",
+                  "location": "Fairfield",
+                  "displayName": "Fairfield Stags",
+                  "shortDisplayName": "Fairfield"
+                },
+                {
+                  "id": "314",
+                  "location": "Iona",
+                  "displayName": "Iona Gaels",
+                  "shortDisplayName": "Iona"
+                },
+                {
+                  "id": "2363",
+                  "location": "Manhattan",
+                  "displayName": "Manhattan Jaspers",
+                  "shortDisplayName": "Manhattan"
+                },
+                {
+                  "id": "2368",
+                  "location": "Marist",
+                  "displayName": "Marist Red Foxes",
+                  "shortDisplayName": "Marist"
+                },
+                {
+                  "id": "2771",
+                  "location": "Merrimack",
+                  "displayName": "Merrimack Warriors",
+                  "shortDisplayName": "Merrimack"
+                },
+                {
+                  "id": "116",
+                  "location": "Mount St. Mary's",
+                  "displayName": "Mount St. Mary's Mountaineers",
+                  "shortDisplayName": "Mount St Marys"
+                },
+                {
+                  "id": "315",
+                  "location": "Niagara",
+                  "displayName": "Niagara Purple Eagles",
+                  "shortDisplayName": "Niagara"
+                },
+                {
+                  "id": "2514",
+                  "location": "Quinnipiac",
+                  "displayName": "Quinnipiac Bobcats",
+                  "shortDisplayName": "Quinnipiac"
+                },
+                {
+                  "id": "2520",
+                  "location": "Rider",
+                  "displayName": "Rider Broncs",
+                  "shortDisplayName": "Rider"
+                },
+                {
+                  "id": "2529",
+                  "location": "Sacred Heart",
+                  "displayName": "Sacred Heart Pioneers",
+                  "shortDisplayName": "Sacred Heart"
+                },
+                {
+                  "id": "2612",
+                  "location": "Saint Peter's",
+                  "displayName": "Saint Peter's Peacocks",
+                  "shortDisplayName": "Saint Peter's"
+                },
+                {
+                  "id": "2561",
+                  "location": "Siena",
+                  "displayName": "Siena Saints",
+                  "shortDisplayName": "Siena"
+                }
+              ]
+            },
+            {
+              "name": "Mid-American Conference",
+              "teams": [
+                {
+                  "id": "2006",
+                  "location": "Akron",
+                  "displayName": "Akron Zips",
+                  "shortDisplayName": "Akron"
+                },
+                {
+                  "id": "2050",
+                  "location": "Ball State",
+                  "displayName": "Ball State Cardinals",
+                  "shortDisplayName": "Ball State"
+                },
+                {
+                  "id": "189",
+                  "location": "Bowling Green",
+                  "displayName": "Bowling Green Falcons",
+                  "shortDisplayName": "Bowling Green"
+                },
+                {
+                  "id": "2084",
+                  "location": "Buffalo",
+                  "displayName": "Buffalo Bulls",
+                  "shortDisplayName": "Buffalo"
+                },
+                {
+                  "id": "2117",
+                  "location": "Central Michigan",
+                  "displayName": "Central Michigan Chippewas",
+                  "shortDisplayName": "C Michigan"
+                },
+                {
+                  "id": "2199",
+                  "location": "Eastern Michigan",
+                  "displayName": "Eastern Michigan Eagles",
+                  "shortDisplayName": "E Michigan"
+                },
+                {
+                  "id": "2309",
+                  "location": "Kent State",
+                  "displayName": "Kent State Golden Flashes",
+                  "shortDisplayName": "Kent State"
+                },
+                {
+                  "id": "113",
+                  "location": "Massachusetts",
+                  "displayName": "Massachusetts Minutemen",
+                  "shortDisplayName": "UMass"
+                },
+                {
+                  "id": "193",
+                  "location": "Miami (OH)",
+                  "displayName": "Miami (OH) RedHawks",
+                  "shortDisplayName": "Miami OH"
+                },
+                {
+                  "id": "195",
+                  "location": "Ohio",
+                  "displayName": "Ohio Bobcats",
+                  "shortDisplayName": "Ohio"
+                },
+                {
+                  "id": "2649",
+                  "location": "Toledo",
+                  "displayName": "Toledo Rockets",
+                  "shortDisplayName": "Toledo"
+                },
+                {
+                  "id": "2711",
+                  "location": "Western Michigan",
+                  "displayName": "Western Michigan Broncos",
+                  "shortDisplayName": "W Michigan"
+                }
+              ]
+            },
+            {
+              "name": "Missouri Valley Conference",
+              "teams": [
+                {
+                  "id": "2057",
+                  "location": "Belmont",
+                  "displayName": "Belmont Bruins",
+                  "shortDisplayName": "Belmont"
+                },
+                {
+                  "id": "71",
+                  "location": "Bradley",
+                  "displayName": "Bradley Braves",
+                  "shortDisplayName": "Bradley"
+                },
+                {
+                  "id": "2181",
+                  "location": "Drake",
+                  "displayName": "Drake Bulldogs",
+                  "shortDisplayName": "Drake"
+                },
+                {
+                  "id": "339",
+                  "location": "Evansville",
+                  "displayName": "Evansville Purple Aces",
+                  "shortDisplayName": "Evansville"
+                },
+                {
+                  "id": "2287",
+                  "location": "Illinois State",
+                  "displayName": "Illinois State Redbirds",
+                  "shortDisplayName": "Illinois St"
+                },
+                {
+                  "id": "282",
+                  "location": "Indiana State",
+                  "displayName": "Indiana State Sycamores",
+                  "shortDisplayName": "Indiana St"
+                },
+                {
+                  "id": "93",
+                  "location": "Murray State",
+                  "displayName": "Murray State Racers",
+                  "shortDisplayName": "Murray St"
+                },
+                {
+                  "id": "2460",
+                  "location": "Northern Iowa",
+                  "displayName": "Northern Iowa Panthers",
+                  "shortDisplayName": "Northern Iowa"
+                },
+                {
+                  "id": "79",
+                  "location": "Southern Illinois",
+                  "displayName": "Southern Illinois Salukis",
+                  "shortDisplayName": "S Illinois"
+                },
+                {
+                  "id": "82",
+                  "location": "UIC",
+                  "displayName": "UIC Flames",
+                  "shortDisplayName": "UIC"
+                },
+                {
+                  "id": "2674",
+                  "location": "Valparaiso",
+                  "displayName": "Valparaiso Beacons",
+                  "shortDisplayName": "Valparaiso"
+                }
+              ]
+            },
+            {
+              "name": "Mountain West Conference",
+              "teams": [
+                {
+                  "id": "2005",
+                  "location": "Air Force",
+                  "displayName": "Air Force Falcons",
+                  "shortDisplayName": "Air Force"
+                },
+                {
+                  "id": "2253",
+                  "location": "Grand Canyon",
+                  "displayName": "Grand Canyon Lopes",
+                  "shortDisplayName": "Grand Canyon"
+                },
+                {
+                  "id": "62",
+                  "location": "Hawai'i",
+                  "displayName": "Hawai'i Rainbow Warriors",
+                  "shortDisplayName": "Hawai'i"
+                },
+                {
+                  "id": "2440",
+                  "location": "Nevada",
+                  "displayName": "Nevada Wolf Pack",
+                  "shortDisplayName": "Nevada"
+                },
+                {
+                  "id": "167",
+                  "location": "New Mexico",
+                  "displayName": "New Mexico Lobos",
+                  "shortDisplayName": "New Mexico"
+                },
+                {
+                  "id": "23",
+                  "location": "San Jos\u00e9 State",
+                  "displayName": "San Jos\u00e9 State Spartans",
+                  "shortDisplayName": "San Jos\u00e9 St"
+                },
+                {
+                  "id": "302",
+                  "location": "UC Davis",
+                  "displayName": "UC Davis Aggies",
+                  "shortDisplayName": "UC Davis"
+                },
+                {
+                  "id": "2439",
+                  "location": "UNLV",
+                  "displayName": "UNLV Rebels",
+                  "shortDisplayName": "UNLV"
+                },
+                {
+                  "id": "2638",
+                  "location": "UTEP",
+                  "displayName": "UTEP Miners",
+                  "shortDisplayName": "UTEP"
+                },
+                {
+                  "id": "2751",
+                  "location": "Wyoming",
+                  "displayName": "Wyoming Cowboys",
+                  "shortDisplayName": "Wyoming"
+                }
+              ]
+            },
+            {
+              "name": "Northeast Conference",
+              "teams": [
+                {
+                  "id": "2115",
+                  "location": "Central Connecticut",
+                  "displayName": "Central Connecticut Blue Devils",
+                  "shortDisplayName": "C Connecticut"
+                },
+                {
+                  "id": "2130",
+                  "location": "Chicago State",
+                  "displayName": "Chicago State Cougars",
+                  "shortDisplayName": "Chicago St"
+                },
+                {
+                  "id": "161",
+                  "location": "Fairleigh Dickinson",
+                  "displayName": "Fairleigh Dickinson Knights",
+                  "shortDisplayName": "FDU"
+                },
+                {
+                  "id": "2330",
+                  "location": "Le Moyne",
+                  "displayName": "Le Moyne Dolphins",
+                  "shortDisplayName": "Le Moyne"
+                },
+                {
+                  "id": "112358",
+                  "location": "Long Island University",
+                  "displayName": "Long Island University Sharks",
+                  "shortDisplayName": "Long Island"
+                },
+                {
+                  "id": "2385",
+                  "location": "Mercyhurst",
+                  "displayName": "Mercyhurst Lakers",
+                  "shortDisplayName": "Mercyhurst"
+                },
+                {
+                  "id": "2441",
+                  "location": "New Haven",
+                  "displayName": "New Haven Chargers",
+                  "shortDisplayName": "New Haven"
+                },
+                {
+                  "id": "284",
+                  "location": "Stonehill",
+                  "displayName": "Stonehill Skyhawks",
+                  "shortDisplayName": "Stonehill"
+                },
+                {
+                  "id": "2681",
+                  "location": "Wagner",
+                  "displayName": "Wagner Seahawks",
+                  "shortDisplayName": "Wagner"
+                }
+              ]
+            },
+            {
+              "name": "Ohio Valley Conference",
+              "teams": [
+                {
+                  "id": "2197",
+                  "location": "Eastern Illinois",
+                  "displayName": "Eastern Illinois Panthers",
+                  "shortDisplayName": "E Illinois"
+                },
+                {
+                  "id": "2815",
+                  "location": "Lindenwood",
+                  "displayName": "Lindenwood Lions",
+                  "shortDisplayName": "Lindenwood"
+                },
+                {
+                  "id": "2413",
+                  "location": "Morehead State",
+                  "displayName": "Morehead State Eagles",
+                  "shortDisplayName": "Morehead St"
+                },
+                {
+                  "id": "2565",
+                  "location": "SIU Edwardsville",
+                  "displayName": "SIU Edwardsville Cougars",
+                  "shortDisplayName": "SIUE"
+                },
+                {
+                  "id": "2546",
+                  "location": "Southeast Missouri State",
+                  "displayName": "Southeast Missouri State Redhawks",
+                  "shortDisplayName": "SE Missouri"
+                },
+                {
+                  "id": "88",
+                  "location": "Southern Indiana",
+                  "displayName": "Southern Indiana Screaming Eagles",
+                  "shortDisplayName": "S Indiana"
+                },
+                {
+                  "id": "2634",
+                  "location": "Tennessee State",
+                  "displayName": "Tennessee State Tigers",
+                  "shortDisplayName": "Tennessee St"
+                },
+                {
+                  "id": "2630",
+                  "location": "UT Martin",
+                  "displayName": "UT Martin Skyhawks",
+                  "shortDisplayName": "UT Martin"
+                },
+                {
+                  "id": "2710",
+                  "location": "Western Illinois",
+                  "displayName": "Western Illinois Leathernecks",
+                  "shortDisplayName": "W Illinois"
+                }
+              ]
+            },
+            {
+              "name": "Pac-12 Conference",
+              "teams": [
+                {
+                  "id": "68",
+                  "location": "Boise State",
+                  "displayName": "Boise State Broncos",
+                  "shortDisplayName": "Boise St"
+                },
+                {
+                  "id": "36",
+                  "location": "Colorado State",
+                  "displayName": "Colorado State Rams",
+                  "shortDisplayName": "Colorado St"
+                },
+                {
+                  "id": "278",
+                  "location": "Fresno State",
+                  "displayName": "Fresno State Bulldogs",
+                  "shortDisplayName": "Fresno St"
+                },
+                {
+                  "id": "2250",
+                  "location": "Gonzaga",
+                  "displayName": "Gonzaga Bulldogs",
+                  "shortDisplayName": "Gonzaga"
+                },
+                {
+                  "id": "204",
+                  "location": "Oregon State",
+                  "displayName": "Oregon State Beavers",
+                  "shortDisplayName": "Oregon St"
+                },
+                {
+                  "id": "21",
+                  "location": "San Diego State",
+                  "displayName": "San Diego State Aztecs",
+                  "shortDisplayName": "San Diego St"
+                },
+                {
+                  "id": "326",
+                  "location": "Texas State",
+                  "displayName": "Texas State Bobcats",
+                  "shortDisplayName": "Texas St"
+                },
+                {
+                  "id": "328",
+                  "location": "Utah State",
+                  "displayName": "Utah State Aggies",
+                  "shortDisplayName": "Utah State"
+                },
+                {
+                  "id": "265",
+                  "location": "Washington State",
+                  "displayName": "Washington State Cougars",
+                  "shortDisplayName": "Washington St"
+                }
+              ]
+            },
+            {
+              "name": "Patriot League",
+              "teams": [
+                {
+                  "id": "44",
+                  "location": "American University",
+                  "displayName": "American University Eagles",
+                  "shortDisplayName": "American"
+                },
+                {
+                  "id": "349",
+                  "location": "Army",
+                  "displayName": "Army Black Knights",
+                  "shortDisplayName": "Army"
+                },
+                {
+                  "id": "104",
+                  "location": "Boston University",
+                  "displayName": "Boston University Terriers",
+                  "shortDisplayName": "Boston U"
+                },
+                {
+                  "id": "2083",
+                  "location": "Bucknell",
+                  "displayName": "Bucknell Bison",
+                  "shortDisplayName": "Bucknell"
+                },
+                {
+                  "id": "2142",
+                  "location": "Colgate",
+                  "displayName": "Colgate Raiders",
+                  "shortDisplayName": "Colgate"
+                },
+                {
+                  "id": "107",
+                  "location": "Holy Cross",
+                  "displayName": "Holy Cross Crusaders",
+                  "shortDisplayName": "Holy Cross"
+                },
+                {
+                  "id": "322",
+                  "location": "Lafayette",
+                  "displayName": "Lafayette Leopards",
+                  "shortDisplayName": "Lafayette"
+                },
+                {
+                  "id": "2329",
+                  "location": "Lehigh",
+                  "displayName": "Lehigh Mountain Hawks",
+                  "shortDisplayName": "Lehigh"
+                },
+                {
+                  "id": "2352",
+                  "location": "Loyola Maryland",
+                  "displayName": "Loyola Maryland Greyhounds",
+                  "shortDisplayName": "Loyola MD"
+                },
+                {
+                  "id": "2426",
+                  "location": "Navy",
+                  "displayName": "Navy Midshipmen",
+                  "shortDisplayName": "Navy"
+                }
+              ]
+            },
+            {
+              "name": "Southeastern Conference",
+              "teams": [
+                {
+                  "id": "333",
+                  "location": "Alabama",
+                  "displayName": "Alabama Crimson Tide",
+                  "shortDisplayName": "Alabama"
+                },
+                {
+                  "id": "8",
+                  "location": "Arkansas",
+                  "displayName": "Arkansas Razorbacks",
+                  "shortDisplayName": "Arkansas"
+                },
+                {
+                  "id": "2",
+                  "location": "Auburn",
+                  "displayName": "Auburn Tigers",
+                  "shortDisplayName": "Auburn"
+                },
+                {
+                  "id": "57",
+                  "location": "Florida",
+                  "displayName": "Florida Gators",
+                  "shortDisplayName": "Florida"
+                },
+                {
+                  "id": "61",
+                  "location": "Georgia",
+                  "displayName": "Georgia Bulldogs",
+                  "shortDisplayName": "Georgia"
+                },
+                {
+                  "id": "96",
+                  "location": "Kentucky",
+                  "displayName": "Kentucky Wildcats",
+                  "shortDisplayName": "Kentucky"
+                },
+                {
+                  "id": "99",
+                  "location": "LSU",
+                  "displayName": "LSU Tigers",
+                  "shortDisplayName": "LSU"
+                },
+                {
+                  "id": "344",
+                  "location": "Mississippi State",
+                  "displayName": "Mississippi State Bulldogs",
+                  "shortDisplayName": "Mississippi St"
+                },
+                {
+                  "id": "142",
+                  "location": "Missouri",
+                  "displayName": "Missouri Tigers",
+                  "shortDisplayName": "Missouri"
+                },
+                {
+                  "id": "201",
+                  "location": "Oklahoma",
+                  "displayName": "Oklahoma Sooners",
+                  "shortDisplayName": "Oklahoma"
+                },
+                {
+                  "id": "145",
+                  "location": "Ole Miss",
+                  "displayName": "Ole Miss Rebels",
+                  "shortDisplayName": "Ole Miss"
+                },
+                {
+                  "id": "2579",
+                  "location": "South Carolina",
+                  "displayName": "South Carolina Gamecocks",
+                  "shortDisplayName": "South Carolina"
+                },
+                {
+                  "id": "2633",
+                  "location": "Tennessee",
+                  "displayName": "Tennessee Volunteers",
+                  "shortDisplayName": "Tennessee"
+                },
+                {
+                  "id": "245",
+                  "location": "Texas A&M",
+                  "displayName": "Texas A&M Aggies",
+                  "shortDisplayName": "Texas A&M"
+                },
+                {
+                  "id": "251",
+                  "location": "Texas",
+                  "displayName": "Texas Longhorns",
+                  "shortDisplayName": "Texas"
+                },
+                {
+                  "id": "238",
+                  "location": "Vanderbilt",
+                  "displayName": "Vanderbilt Commodores",
+                  "shortDisplayName": "Vanderbilt"
+                }
+              ]
+            },
+            {
+              "name": "Southwestern Athletic Conference",
+              "teams": [
+                {
+                  "id": "2010",
+                  "location": "Alabama A&M",
+                  "displayName": "Alabama A&M Bulldogs",
+                  "shortDisplayName": "Alabama A&M"
+                },
+                {
+                  "id": "2011",
+                  "location": "Alabama State",
+                  "displayName": "Alabama State Hornets",
+                  "shortDisplayName": "Alabama St"
+                },
+                {
+                  "id": "2016",
+                  "location": "Alcorn State",
+                  "displayName": "Alcorn State Braves",
+                  "shortDisplayName": "Alcorn St"
+                },
+                {
+                  "id": "2029",
+                  "location": "Arkansas-Pine Bluff",
+                  "displayName": "Arkansas-Pine Bluff Golden Lions",
+                  "shortDisplayName": "AR-Pine Bluff"
+                },
+                {
+                  "id": "2065",
+                  "location": "Bethune-Cookman",
+                  "displayName": "Bethune-Cookman Wildcats",
+                  "shortDisplayName": "Bethune"
+                },
+                {
+                  "id": "50",
+                  "location": "Florida A&M",
+                  "displayName": "Florida A&M Rattlers",
+                  "shortDisplayName": "Florida A&M"
+                },
+                {
+                  "id": "2755",
+                  "location": "Grambling",
+                  "displayName": "Grambling Tigers",
+                  "shortDisplayName": "Grambling"
+                },
+                {
+                  "id": "2296",
+                  "location": "Jackson State",
+                  "displayName": "Jackson State Tigers",
+                  "shortDisplayName": "Jackson St"
+                },
+                {
+                  "id": "2400",
+                  "location": "Mississippi Valley State",
+                  "displayName": "Mississippi Valley State Delta Devils",
+                  "shortDisplayName": "Miss Valley St"
+                },
+                {
+                  "id": "2504",
+                  "location": "Prairie View A&M",
+                  "displayName": "Prairie View A&M Panthers",
+                  "shortDisplayName": "Prairie View"
+                },
+                {
+                  "id": "2582",
+                  "location": "Southern",
+                  "displayName": "Southern Jaguars",
+                  "shortDisplayName": "Southern"
+                },
+                {
+                  "id": "2640",
+                  "location": "Texas Southern",
+                  "displayName": "Texas Southern Tigers",
+                  "shortDisplayName": "Texas Southern"
+                }
+              ]
+            },
+            {
+              "name": "Southern Conference",
+              "teams": [
+                {
+                  "id": "236",
+                  "location": "Chattanooga",
+                  "displayName": "Chattanooga Mocs",
+                  "shortDisplayName": "Chattanooga"
+                },
+                {
+                  "id": "2193",
+                  "location": "East Tennessee State",
+                  "displayName": "East Tennessee State Buccaneers",
+                  "shortDisplayName": "ETSU"
+                },
+                {
+                  "id": "231",
+                  "location": "Furman",
+                  "displayName": "Furman Paladins",
+                  "shortDisplayName": "Furman"
+                },
+                {
+                  "id": "2382",
+                  "location": "Mercer",
+                  "displayName": "Mercer Bears",
+                  "shortDisplayName": "Mercer"
+                },
+                {
+                  "id": "2535",
+                  "location": "Samford",
+                  "displayName": "Samford Bulldogs",
+                  "shortDisplayName": "Samford"
+                },
+                {
+                  "id": "2635",
+                  "location": "Tennessee Tech",
+                  "displayName": "Tennessee Tech Golden Eagles",
+                  "shortDisplayName": "Tennessee Tech"
+                },
+                {
+                  "id": "2643",
+                  "location": "The Citadel",
+                  "displayName": "The Citadel Bulldogs",
+                  "shortDisplayName": "The Citadel"
+                },
+                {
+                  "id": "2430",
+                  "location": "UNC Greensboro",
+                  "displayName": "UNC Greensboro Spartans",
+                  "shortDisplayName": "UNC Greensboro"
+                },
+                {
+                  "id": "2678",
+                  "location": "VMI",
+                  "displayName": "VMI Keydets",
+                  "shortDisplayName": "VMI"
+                },
+                {
+                  "id": "2717",
+                  "location": "Western Carolina",
+                  "displayName": "Western Carolina Catamounts",
+                  "shortDisplayName": "W Carolina"
+                },
+                {
+                  "id": "2747",
+                  "location": "Wofford",
+                  "displayName": "Wofford Terriers",
+                  "shortDisplayName": "Wofford"
+                }
+              ]
+            },
+            {
+              "name": "Southland Conference",
+              "teams": [
+                {
+                  "id": "2837",
+                  "location": "East Texas A&M",
+                  "displayName": "East Texas A&M Lions",
+                  "shortDisplayName": "East Texas A&M"
+                },
+                {
+                  "id": "2277",
+                  "location": "Houston Christian",
+                  "displayName": "Houston Christian Huskies",
+                  "shortDisplayName": "Hou Christian"
+                },
+                {
+                  "id": "2916",
+                  "location": "Incarnate Word",
+                  "displayName": "Incarnate Word Cardinals",
+                  "shortDisplayName": "Incarnate Word"
+                },
+                {
+                  "id": "2443",
+                  "location": "LSU New Orleans",
+                  "displayName": "LSU New Orleans Privateers",
+                  "shortDisplayName": "LSU N Orleans"
+                },
+                {
+                  "id": "2320",
+                  "location": "Lamar",
+                  "displayName": "Lamar Cardinals",
+                  "shortDisplayName": "Lamar"
+                },
+                {
+                  "id": "2377",
+                  "location": "McNeese",
+                  "displayName": "McNeese Cowboys",
+                  "shortDisplayName": "McNeese"
+                },
+                {
+                  "id": "2447",
+                  "location": "Nicholls",
+                  "displayName": "Nicholls Colonels",
+                  "shortDisplayName": "Nicholls"
+                },
+                {
+                  "id": "2466",
+                  "location": "Northwestern State",
+                  "displayName": "Northwestern State Demons",
+                  "shortDisplayName": "N'Western St"
+                },
+                {
+                  "id": "2545",
+                  "location": "SE Louisiana",
+                  "displayName": "SE Louisiana Lions",
+                  "shortDisplayName": "SE Louisiana"
+                },
+                {
+                  "id": "2617",
+                  "location": "Stephen F. Austin",
+                  "displayName": "Stephen F. Austin Lumberjacks",
+                  "shortDisplayName": "SF Austin"
+                },
+                {
+                  "id": "357",
+                  "location": "Texas A&M-Corpus Christi",
+                  "displayName": "Texas A&M-Corpus Christi Islanders",
+                  "shortDisplayName": "Texas A&M-CC"
+                },
+                {
+                  "id": "292",
+                  "location": "UT Rio Grande Valley",
+                  "displayName": "UT Rio Grande Valley Vaqueros",
+                  "shortDisplayName": "UT Rio Grande"
+                }
+              ]
+            },
+            {
+              "name": "Summit League",
+              "teams": [
+                {
+                  "id": "140",
+                  "location": "Kansas City",
+                  "displayName": "Kansas City Roos",
+                  "shortDisplayName": "Kansas City"
+                },
+                {
+                  "id": "155",
+                  "location": "North Dakota",
+                  "displayName": "North Dakota Fighting Hawks",
+                  "shortDisplayName": "North Dakota"
+                },
+                {
+                  "id": "2449",
+                  "location": "North Dakota State",
+                  "displayName": "North Dakota State Bison",
+                  "shortDisplayName": "N Dakota St"
+                },
+                {
+                  "id": "2437",
+                  "location": "Omaha",
+                  "displayName": "Omaha Mavericks",
+                  "shortDisplayName": "Omaha"
+                },
+                {
+                  "id": "198",
+                  "location": "Oral Roberts",
+                  "displayName": "Oral Roberts Golden Eagles",
+                  "shortDisplayName": "Oral Roberts"
+                },
+                {
+                  "id": "233",
+                  "location": "South Dakota",
+                  "displayName": "South Dakota Coyotes",
+                  "shortDisplayName": "South Dakota"
+                },
+                {
+                  "id": "2571",
+                  "location": "South Dakota State",
+                  "displayName": "South Dakota State Jackrabbits",
+                  "shortDisplayName": "S Dakota St"
+                },
+                {
+                  "id": "2900",
+                  "location": "St. Thomas",
+                  "displayName": "St. Thomas Tommies",
+                  "shortDisplayName": "St Thomas"
+                }
+              ]
+            },
+            {
+              "name": "Sun Belt Conference",
+              "teams": [
+                {
+                  "id": "2026",
+                  "location": "App State",
+                  "displayName": "App State Mountaineers",
+                  "shortDisplayName": "App State"
+                },
+                {
+                  "id": "2032",
+                  "location": "Arkansas State",
+                  "displayName": "Arkansas State Red Wolves",
+                  "shortDisplayName": "Arkansas St"
+                },
+                {
+                  "id": "324",
+                  "location": "Coastal Carolina",
+                  "displayName": "Coastal Carolina Chanticleers",
+                  "shortDisplayName": "Coastal"
+                },
+                {
+                  "id": "290",
+                  "location": "Georgia Southern",
+                  "displayName": "Georgia Southern Eagles",
+                  "shortDisplayName": "GA Southern"
+                },
+                {
+                  "id": "2247",
+                  "location": "Georgia State",
+                  "displayName": "Georgia State Panthers",
+                  "shortDisplayName": "Georgia St"
+                },
+                {
+                  "id": "256",
+                  "location": "James Madison",
+                  "displayName": "James Madison Dukes",
+                  "shortDisplayName": "James Madison"
+                },
+                {
+                  "id": "309",
+                  "location": "Louisiana",
+                  "displayName": "Louisiana Ragin' Cajuns",
+                  "shortDisplayName": "Louisiana"
+                },
+                {
+                  "id": "2348",
+                  "location": "Louisiana Tech",
+                  "displayName": "Louisiana Tech Bulldogs",
+                  "shortDisplayName": "Louisiana Tech"
+                },
+                {
+                  "id": "276",
+                  "location": "Marshall",
+                  "displayName": "Marshall Thundering Herd",
+                  "shortDisplayName": "Marshall"
+                },
+                {
+                  "id": "295",
+                  "location": "Old Dominion",
+                  "displayName": "Old Dominion Monarchs",
+                  "shortDisplayName": "Old Dominion"
+                },
+                {
+                  "id": "6",
+                  "location": "South Alabama",
+                  "displayName": "South Alabama Jaguars",
+                  "shortDisplayName": "South Alabama"
+                },
+                {
+                  "id": "2572",
+                  "location": "Southern Miss",
+                  "displayName": "Southern Miss Golden Eagles",
+                  "shortDisplayName": "Southern Miss"
+                },
+                {
+                  "id": "2653",
+                  "location": "Troy",
+                  "displayName": "Troy Trojans",
+                  "shortDisplayName": "Troy"
+                },
+                {
+                  "id": "2433",
+                  "location": "UL Monroe",
+                  "displayName": "UL Monroe Warhawks",
+                  "shortDisplayName": "UL Monroe"
+                }
+              ]
+            },
+            {
+              "name": "United Athletic Conference",
+              "teams": [
+                {
+                  "id": "2000",
+                  "location": "Abilene Christian",
+                  "displayName": "Abilene Christian Wildcats",
+                  "shortDisplayName": "Abilene Chrstn"
+                },
+                {
+                  "id": "2046",
+                  "location": "Austin Peay",
+                  "displayName": "Austin Peay Governors",
+                  "shortDisplayName": "Austin Peay"
+                },
+                {
+                  "id": "2110",
+                  "location": "Central Arkansas",
+                  "displayName": "Central Arkansas Bears",
+                  "shortDisplayName": "C Arkansas"
+                },
+                {
+                  "id": "2198",
+                  "location": "Eastern Kentucky",
+                  "displayName": "Eastern Kentucky Colonels",
+                  "shortDisplayName": "E Kentucky"
+                },
+                {
+                  "id": "2031",
+                  "location": "Little Rock",
+                  "displayName": "Little Rock Trojans",
+                  "shortDisplayName": "Little Rock"
+                },
+                {
+                  "id": "2453",
+                  "location": "North Alabama",
+                  "displayName": "North Alabama Lions",
+                  "shortDisplayName": "North Alabama"
+                },
+                {
+                  "id": "2627",
+                  "location": "Tarleton State",
+                  "displayName": "Tarleton State Texans",
+                  "shortDisplayName": "Tarleton St"
+                },
+                {
+                  "id": "250",
+                  "location": "UT Arlington",
+                  "displayName": "UT Arlington Mavericks",
+                  "shortDisplayName": "UT Arlington"
+                },
+                {
+                  "id": "2698",
+                  "location": "West Georgia",
+                  "displayName": "West Georgia Wolves",
+                  "shortDisplayName": "West Georgia"
+                }
+              ]
+            },
+            {
+              "name": "West Coast Conference",
+              "teams": [
+                {
+                  "id": "2172",
+                  "location": "Denver",
+                  "displayName": "Denver Pioneers",
+                  "shortDisplayName": "Denver"
+                },
+                {
+                  "id": "2351",
+                  "location": "Loyola Marymount",
+                  "displayName": "Loyola Marymount Lions",
+                  "shortDisplayName": "LMU"
+                },
+                {
+                  "id": "279",
+                  "location": "Pacific",
+                  "displayName": "Pacific Tigers",
+                  "shortDisplayName": "Pacific"
+                },
+                {
+                  "id": "2492",
+                  "location": "Pepperdine",
+                  "displayName": "Pepperdine Waves",
+                  "shortDisplayName": "Pepperdine"
+                },
+                {
+                  "id": "2501",
+                  "location": "Portland",
+                  "displayName": "Portland Pilots",
+                  "shortDisplayName": "Portland"
+                },
+                {
+                  "id": "2608",
+                  "location": "Saint Mary's",
+                  "displayName": "Saint Mary's Gaels",
+                  "shortDisplayName": "Saint Mary's"
+                },
+                {
+                  "id": "301",
+                  "location": "San Diego",
+                  "displayName": "San Diego Toreros",
+                  "shortDisplayName": "San Diego"
+                },
+                {
+                  "id": "2539",
+                  "location": "San Francisco",
+                  "displayName": "San Francisco Dons",
+                  "shortDisplayName": "San Francisco"
+                },
+                {
+                  "id": "2541",
+                  "location": "Santa Clara",
+                  "displayName": "Santa Clara Broncos",
+                  "shortDisplayName": "Santa Clara"
+                },
+                {
+                  "id": "2547",
+                  "location": "Seattle U",
+                  "displayName": "Seattle U Redhawks",
+                  "shortDisplayName": "Seattle U"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

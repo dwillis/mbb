@@ -1,0 +1,16 @@
+[
+  {
+    "team_id": 539,
+    "team": "Penn State",
+    "players": 13,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "players": 16,
+    "status": "ok",
+    "error": null
+  }
+]

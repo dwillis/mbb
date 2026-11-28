@@ -1,0 +1,132 @@
+[
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 275,
+    "team": "Harvard",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 367,
+    "team": "Louisville",
+    "found": 6,
+    "saved": 6,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26496.json",
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26497.json",
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26498.json",
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26499.json",
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26315.json",
+      "/Users/dwillis/code/mbb-game-data/367-louisville/2026-27/26316.json"
+    ]
+  },
+  {
+    "team_id": 587,
+    "team": "Rutgers",
+    "found": 7,
+    "saved": 7,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16508.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16509.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16510.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16511.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16512.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16513.json",
+      "/Users/dwillis/code/mbb-game-data/587-rutgers/2026-27/16514.json"
+    ]
+  },
+  {
+    "team_id": 692,
+    "team": "Tennessee Tech",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "found": 7,
+    "saved": 7,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13473.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13600.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13474.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13476.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13477.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13479.json",
+      "/Users/dwillis/code/mbb-game-data/11504-queens-nc/2026-27/13480.json"
+    ]
+  },
+  {
+    "team_id": 352,
+    "team": "Lehigh",
+    "found": 8,
+    "saved": 8,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "playwright",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16297.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16298.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16299.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16300.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16301.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16302.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16303.json",
+      "/Users/dwillis/code/mbb-game-data/352-lehigh/2026-27/16304.json"
+    ]
+  }
+]

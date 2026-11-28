@@ -1,0 +1,25 @@
+{
+  "verified_local_date": "2026-11-27",
+  "directory_records": 1094,
+  "verified_institutions": 2,
+  "seasons": {
+    "2025-26": {
+      "roster_entries": 29,
+      "game_files": 68,
+      "invalid_game_files": [],
+      "unavailable_games": 0
+    },
+    "2026-27": {
+      "roster_entries": 30,
+      "game_files": 19,
+      "invalid_game_files": [],
+      "unavailable_games": 1
+    }
+  },
+  "ncaa_sync": {
+    "status": "blocked",
+    "http_status": 403,
+    "directory_preserved": true
+  },
+  "offline_tests": 16
+}
