@@ -218,3 +218,21 @@ MBB_BROWSER_TESTS=1 uv run pytest tests/test_chart_tooltips_browser.py
 `scripts/division1.py verify` checkpoints national URL verification. `scripts/espn_national.py` creates resumable source snapshots and game manifests. `scripts/parse_national_rosters.py` builds the national roster from verified page snapshots with ESPN fallback. These scripts preserve this collection's evidence under `ncaa/runs/2026-27`; use the CLI to refresh schedules and rosters on subsequent dates.
 
 The initial two-team, two-season pilot is documented in `ncaa/pilot/README.md`. Implementation provenance is in `PORTING.md`.
+
+### PrestoSports game recovery
+
+Some athletics sites, including Central Connecticut, use PrestoSports rather than Sidearm/WMT. Recover their completed box scores explicitly with:
+
+```bash
+uv run python -m mbb.presto --team 127 --season 2026-27 --as-of 2026-11-28 \
+  --schedule https://ccsubluedevils.com/sports/mbkb/2026-27/schedule \
+  --report-dir ncaa/runs/2026-27/ccsu-presto-recovery
+```
+
+This waits for the official schedule in Chromium, preserves source HTML and URLs, validates final scores against shooting and period totals, and saves an explicitly labeled PrestoSports export in the common box-score schema. Existing files are preserved. Team/player box scores and available play text are retained; no missing statistics are invented. The standard logs and scorecard commands consume these exports. This is an explicit recovery command; the default game downloader remains Sidearm/WMT.
+
+### Verified team baskets
+
+`mbb/data/verified_team_baskets.json` records source-verified team scoring that is absent from player shooting totals. Colgate–Washington on November 2 has two points credited to TEAM at 2:07 of the second half, corroborated by the official play-by-play and ESPN. Validation permits this precise, documented difference for either team's perspective; it does not generally tolerate score discrepancies. A record applies only while its date, participants, and reported shooting/score totals match. A subsequently corrected feed receives no extra allowance.
+
+Team points contribute to final scores and efficiencies and appear as a separate component in scoring-margin charts and downloads. They are never assigned to a player or added to field-goal makes/attempts. The 60-column game-log CSV format is preserved; internal log rows and scorecard diagnostics carry the verified-point annotation and public evidence URLs. Possessions remain estimates based on the reported attempts. Adding this support does not update existing logs, reports, snapshots, or the site; those change only when explicitly rebuilt.

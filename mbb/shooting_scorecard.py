@@ -1,4 +1,5 @@
 """Shooting distributions, exact scoring margins, and leave-one-game-out baselines."""
+from mbb import team_baskets
 import math
 from statistics import mean,median
 
@@ -60,14 +61,15 @@ def margin_breakdown(rows):
             g[side+'_three_points']=3*r[prefix+'3P']
             g[side+'_free_throw_points']=r[prefix+'FT']
             g[side+'_score']=r[prefix+'Score']
-        for component in ('two','three','free_throw'):
+            g[side+'_unassigned_points']=team_baskets.points(r,prefix)
+        for component in ('two','three','free_throw','unassigned'):
             g[component+'_margin']=g['team_'+component+'_points']-g['opponent_'+component+'_points']
         g['margin']=g['team_score']-g['opponent_score']
-        if g['margin']!=sum(g[k+'_margin'] for k in ('two','three','free_throw')):
+        if g['margin']!=sum(g[k+'_margin'] for k in ('two','three','free_throw','unassigned')):
             raise ValueError('Scoring components do not reconcile with the final margin')
         games.append(g)
     summaries={}
-    keys=['team_'+k+'_points' for k in ('two','three','free_throw')]+['opponent_'+k+'_points' for k in ('two','three','free_throw')]+['two_margin','three_margin','free_throw_margin','team_score','opponent_score','margin']
+    keys=['team_'+k+'_points' for k in ('two','three','free_throw','unassigned')]+['opponent_'+k+'_points' for k in ('two','three','free_throw','unassigned')]+['two_margin','three_margin','free_throw_margin','unassigned_margin','team_score','opponent_score','margin']
     for split in ('all','wins','losses'):
         chosen=[g for g in games if split=='all' or g['result']==('W' if split=='wins' else 'L')]
         summaries[split]=dict(split=split,games=len(chosen),**{k:sum(g[k] for g in chosen) for k in keys})

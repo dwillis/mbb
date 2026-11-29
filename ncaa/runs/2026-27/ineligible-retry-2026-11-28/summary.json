@@ -1,0 +1,228 @@
+{
+  "retried_teams": 25,
+  "saved_raw_files": 16,
+  "skipped_existing": 142,
+  "failed": 2,
+  "discovery_errors": [
+    {
+      "team_id": 127,
+      "team": "Central Connecticut",
+      "found": 0,
+      "saved": 0,
+      "skipped": 0,
+      "failed": 0,
+      "unavailable": 0,
+      "unavailable_refs": [],
+      "failed_refs": [],
+      "method": "",
+      "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded.",
+      "files": []
+    }
+  ],
+  "rows_before": 2958,
+  "rows_after": 2988,
+  "eligible_before": 340,
+  "eligible_after": 341,
+  "teams": [
+    {
+      "team": "Austin Peay",
+      "before_usable": "3",
+      "after_usable": "3",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Ball State",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Buffalo",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Cal State Fullerton",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Central Connecticut",
+      "before_usable": "0",
+      "after_usable": "0",
+      "before_missing": "5",
+      "after_missing": "5",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Colgate",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "1",
+      "after_missing": "1",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Dartmouth",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "1",
+      "after_missing": "1",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Eastern Kentucky",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Houston Christian",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Lamar",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Louisiana",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "McNeese State",
+      "before_usable": "3",
+      "after_usable": "3",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Missouri St.",
+      "before_usable": "2",
+      "after_usable": "3",
+      "before_missing": "1",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Montana",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "N.C. A&T",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "New Orleans",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "North Alabama",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "North Texas",
+      "before_usable": "4",
+      "after_usable": "5",
+      "before_missing": "1",
+      "after_missing": "0",
+      "eligible_after": "True"
+    },
+    {
+      "team": "Sacramento State",
+      "before_usable": "3",
+      "after_usable": "3",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Sacred Heart",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "1",
+      "after_missing": "1",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Stony Brook",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Tennessee St.",
+      "before_usable": "3",
+      "after_usable": "3",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "UC Irvine",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "UT-Rio Grande Valley",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "0",
+      "after_missing": "0",
+      "eligible_after": "False"
+    },
+    {
+      "team": "Western Carolina",
+      "before_usable": "4",
+      "after_usable": "4",
+      "before_missing": "1",
+      "after_missing": "1",
+      "eligible_after": "False"
+    }
+  ]
+}

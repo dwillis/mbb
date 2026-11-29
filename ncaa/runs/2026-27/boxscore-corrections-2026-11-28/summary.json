@@ -1,0 +1,30 @@
+{
+  "teams": {
+    "Colgate": {
+      "team_id": "153",
+      "team": "Colgate",
+      "conference": "Patriot League",
+      "usable_games": "4",
+      "known_completed_di_games": "5",
+      "coverage": "0.8",
+      "eligible": "False",
+      "reason": "fewer than 5 usable games",
+      "excluded_games": "4",
+      "missing_known_games": "1"
+    },
+    "Western Carolina": {
+      "team_id": "769",
+      "team": "Western Carolina",
+      "conference": "Southern Conference",
+      "usable_games": "5",
+      "known_completed_di_games": "5",
+      "coverage": "1.0",
+      "eligible": "True",
+      "reason": "",
+      "excluded_games": "2",
+      "missing_known_games": "0"
+    }
+  },
+  "eligible_teams": 345,
+  "log_rows": 3001
+}

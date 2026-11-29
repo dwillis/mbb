@@ -1,0 +1,69 @@
+{
+  "cutoff": "2026-11-28",
+  "eligible_teams": 355,
+  "selected_teams": {
+    "Central Connecticut": {
+      "team_id": "127",
+      "team": "Central Connecticut",
+      "conference": "Northeast Conference",
+      "usable_games": "6",
+      "known_completed_di_games": "6",
+      "coverage": "1.0",
+      "eligible": "True",
+      "reason": "",
+      "excluded_games": "1",
+      "missing_known_games": "0"
+    },
+    "Colgate": {
+      "team_id": "153",
+      "team": "Colgate",
+      "conference": "Patriot League",
+      "usable_games": "6",
+      "known_completed_di_games": "6",
+      "coverage": "1.0",
+      "eligible": "True",
+      "reason": "",
+      "excluded_games": "2",
+      "missing_known_games": "0"
+    },
+    "UC Irvine": {
+      "team_id": "109",
+      "team": "UC Irvine",
+      "conference": "Big West Conference",
+      "usable_games": "5",
+      "known_completed_di_games": "5",
+      "coverage": "1.0",
+      "eligible": "True",
+      "reason": "",
+      "excluded_games": "4",
+      "missing_known_games": "0"
+    },
+    "Western Carolina": {
+      "team_id": "769",
+      "team": "Western Carolina",
+      "conference": "Southern Conference",
+      "usable_games": "5",
+      "known_completed_di_games": "5",
+      "coverage": "1.0",
+      "eligible": "True",
+      "reason": "",
+      "excluded_games": "2",
+      "missing_known_games": "0"
+    }
+  },
+  "log_rows": 3001,
+  "maryland": {
+    "full": {
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "adj_net": 3.77626990915175
+    },
+    "without-alcorn": {
+      "games": 7,
+      "wins": 2,
+      "losses": 5,
+      "adj_net": 0.00400082045139627
+    }
+  }
+}

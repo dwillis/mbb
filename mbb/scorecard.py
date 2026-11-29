@@ -1,4 +1,5 @@
 """Team comparison scorecards from classified, deduplicated Division I game logs."""
+from mbb import team_baskets
 from collections import Counter, defaultdict
 from datetime import date
 import csv
@@ -39,7 +40,7 @@ def validate_box(row):
             return 'missing or invalid box-score totals'
         if not (vals['3P']<=vals['FG']<=vals['FGA'] and vals['3P']<=vals['3PA']<=vals['FGA'] and vals['FT']<=vals['FTA'] and vals['FG']-vals['3P']<=vals['FGA']-vals['3PA']):
             return 'inconsistent shooting totals'
-        if 2*vals['FG']+vals['3P']+vals['FT']!=vals['Score']:
+        if 2*vals['FG']+vals['3P']+vals['FT']+team_baskets.points(row,p)!=vals['Score']:
             return 'score does not match shooting totals'
     return None
 
@@ -59,7 +60,9 @@ def profile(rows):
         'losses':sum(r['TeamScore']<r['OpponentScore'] for r in rows),
         'possessions':poss,'offense':100*total('TeamScore')/poss,'defense':100*total('OpponentScore')/poss,
         'pace':40*poss/sum(r.get('_minutes',40) for r in rows),
-        'margin':(total('TeamScore')-total('OpponentScore'))/len(rows)}
+        'margin':(total('TeamScore')-total('OpponentScore'))/len(rows),
+        'team_unassigned_points':sum(team_baskets.points(r,'Team') for r in rows),
+        'opponent_unassigned_points':sum(team_baskets.points(r,'Opponent') for r in rows)}
     result['net']=result['offense']-result['defense']
     for p,prefix,other in [('Team','','Opponent'),('Opponent','opp_','Team')]:
         fg,fga,th,tha,ft,fta=[total(p+k) for k in ['FG','FGA','3P','3PA','FT','FTA']]
@@ -288,6 +291,8 @@ def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_cover
         diagnostics.append({'game':number,'date':row['Date'],'opponent_id':opp,'opponent':row['Opponent'],
             'venue':{'':'Home','@':'Away','N':'Neutral','?':'Unknown'}[row['HomeAway']],
             'result':row['W_L'],'team_score':row['TeamScore'],'opponent_score':row['OpponentScore'],
+            'team_unassigned_points':team_baskets.points(row,'Team'),
+            'opponent_unassigned_points':team_baskets.points(row,'Opponent'),
             'possessions':possessions(row),'offense':actual['offense'],'defense':actual['defense'],'net':actual['net'],
             'efg':actual['efg'],'opponent_efg':actual['opp_efg'],'efg_edge':efg_edge,
             'turnover_edge':turnover_edge,'offensive_rebound_edge':rebound_edge,'free_throw_rate_edge':ft_edge,
@@ -319,6 +324,8 @@ def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_cover
     if omitted_keys:
         warnings.append('Sensitivity view: selected games are removed from both teams before refitting the model and recomputing all comparisons. Coverage denominators omit intentionally excluded games. Raw archive files remain unchanged.')
     if not target_eligible:warnings.append('Team fails comparison eligibility; its ranks and percentiles are suppressed.')
+    if any(team_baskets.points(row) or team_baskets.points(row,'Opponent') for row in valid):
+        warnings.append('Source-verified team baskets count toward scores and efficiency and are shown separately in scoring margins. Player shooting totals and reported attempts are unchanged; possession estimates still use reported attempts.')
     if len(eligible)<len(division_ids):warnings.append(f'{len(division_ids)-len(eligible)} Division I teams are ineligible for rankings due to coverage, game count, or venue metadata.')
     rotation_expected={i:set(games) for i,games in expected.items()}
     for row in rows:

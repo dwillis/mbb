@@ -79,14 +79,14 @@ def distribution_section(r):
 <div class="downloads"><a href="shooting_teams.csv">Shooting distribution CSV</a><a href="shooting_comparisons.csv">Shooting ranks CSV</a></div></section>'''
 
 
-COMPONENTS=[('two','Two-pointers','#376caa'),('three','Three-pointers','#88529e'),('free_throw','Free throws','#b47b12')]
+COMPONENTS=[('two','Two-pointers','#376caa'),('three','Three-pointers','#88529e'),('free_throw','Free throws','#b47b12'),('unassigned','Verified team points','#008078')]
 
 
 def margin_chart(games,limit):
     if not games:return '<p>No games in this split.</p>'
     left,right,center=190,815,502.5;half=(right-left)/2;top=30;row_height=44;height=top+row_height*len(games)+48
     x=lambda v:center+v/limit*half
-    svg=[f'<svg class="shooting-tall-chart" viewBox="0 0 900 {height}" role="img" aria-label="Per-game scoring margins decomposed into two-point, three-point, and free-throw points. Black diamonds show the final margin.">']
+    svg=[f'<svg class="shooting-tall-chart" viewBox="0 0 900 {height}" role="img" aria-label="Per-game scoring margins decomposed into two-point, three-point, free-throw, and verified team points. Black diamonds show the final margin.">']
     for value in (-limit,-limit/2,0,limit/2,limit):
         svg.append(f'<line x1="{x(value)}" x2="{x(value)}" y1="{top-10}" y2="{height-40}" stroke="{"#677789" if value==0 else "#e1e5ea"}"/><text x="{x(value)}" y="{height-20}" text-anchor="middle">{value:+.0f}</text>')
     for index,g in enumerate(games):
@@ -94,7 +94,7 @@ def margin_chart(games,limit):
         svg.append(f'<text x="{left-12}" y="{y+14}" text-anchor="end">{esc(g["opponent"])}</text>')
         positive=negative=0
         for key,label,color in COMPONENTS:
-            v=g[key+'_margin'];start=positive if v>=0 else negative;end=start+v
+            v=g.get(key+'_margin',0);start=positive if v>=0 else negative;end=start+v
             if v>=0:positive=end
             else:negative=end
             svg.append(f'<rect x="{min(x(start),x(end)):.2f}" y="{y}" width="{abs(x(end)-x(start)):.2f}" height="22" fill="{color}"><title>{esc(g["opponent"])}: {label} {v:+}; {g["date"]}</title></rect>')
@@ -105,20 +105,20 @@ def margin_chart(games,limit):
 
 def margin_section(r):
     data=r['shooting_analysis']['scoring_margin'];all_games=data['games']
-    extent=max([sum(max(0,g[k+'_margin']) for k,_,_ in COMPONENTS) for g in all_games]+
-               [sum(max(0,-g[k+'_margin']) for k,_,_ in COMPONENTS) for g in all_games]+[1])
+    extent=max([sum(max(0,g.get(k+'_margin',0)) for k,_,_ in COMPONENTS) for g in all_games]+
+               [sum(max(0,-g.get(k+'_margin',0)) for k,_,_ in COMPONENTS) for g in all_games]+[1])
     limit=max(10,math.ceil(extent/10)*10);views=[]
     for key,label in [('all','All games'),('wins','Wins'),('losses','Losses')]:
         s=data['summaries'][key];games=[g for g in all_games if key=='all' or g['result']==('W' if key=='wins' else 'L')]
-        rows=[[name,count(s['team_'+c+'_points']),count(s['opponent_'+c+'_points']),f"{s[c+'_margin']:+}"] for c,name,_ in COMPONENTS]
+        rows=[[name,count(s.get('team_'+c+'_points',0)),count(s.get('opponent_'+c+'_points',0)),f"{s.get(c+'_margin',0):+}"] for c,name,_ in COMPONENTS]
         rows.append(['Total',count(s['team_score']),count(s['opponent_score']),f"<strong>{s['margin']:+}</strong>"])
         body=f'<p role="status">{label} · {s["games"]} games · total margin {s["margin"]:+} · {fmt(s["margin_per_game"],signed=True)} per game</p>'
         body+=table(['Scoring source',r['team'],'Opponents','Point difference'],rows)+plot(margin_chart(games,limit))
-        body+='<details><summary>Exact components by game</summary>'+table(['Date','Opponent','2P difference','3P difference','FT difference','Final margin'],[
-            [esc(g['date']),esc(g['opponent']),f"{g['two_margin']:+}",f"{g['three_margin']:+}",f"{g['free_throw_margin']:+}",f"{g['margin']:+}"] for g in games])+'</details>'
+        body+='<details><summary>Exact components by game</summary>'+table(['Date','Opponent','2P difference','3P difference','FT difference','Verified team points difference','Final margin'],[
+            [esc(g['date']),esc(g['opponent']),f"{g['two_margin']:+}",f"{g['three_margin']:+}",f"{g['free_throw_margin']:+}",f"{g.get('unassigned_margin',0):+}",f"{g['margin']:+}"] for g in games])+'</details>'
         views.append(panel('scoring-split',key,body,key=='all'))
     legend=' '.join(f'<span class="shooting-legend"><i style="background:{color}"></i>{label}</span>' for _,label,color in COMPONENTS)
-    return f'''<section id="scoring-margin"><h2>Scoring-margin breakdown</h2><p>The exact difference in points scored on twos, threes, and free throws. These components sum to the final margin. Rebounds and turnovers help generate scoring opportunities and are not added again as points.</p>
+    return f'''<section id="scoring-margin"><h2>Scoring-margin breakdown</h2><p class="muted">Verified team-credited points are separate from player shooting totals; reported shooting attempts and possession estimates remain unchanged.</p><p>The exact difference in points scored on twos, threes, free throws, and verified team-credited baskets. These components sum to the final margin. Rebounds and turnovers help generate scoring opportunities and are not added again as points.</p>
 {buttons('scoring-split',[('all','All games'),('wins','Wins'),('losses','Losses')])}
 <p>{legend} <span class="shooting-legend">◆ Final margin</span></p>{''.join(views)}
 <p class="muted">Positive components extend right; negative components extend left. Black diamonds mark the net result. The bar scale is fixed across splits; the table shows exact totals.</p>

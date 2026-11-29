@@ -1,0 +1,38 @@
+[
+  {
+    "file": "749-wake-forest/2026-27/14803.json",
+    "source": "https://godeacs.com/documents/download/2026/11/21/2880325.PDF",
+    "source_page": 1,
+    "changes": {
+      "Stats.VisitingTeam.Totals.Values.Fgam": {
+        "before": "20-62",
+        "after": "21-63"
+      },
+      "Stats.VisitingTeam.Totals.Values.ShootingPercentage": {
+        "before": "32.3%",
+        "after": "33.3%"
+      }
+    },
+    "original_sha256": "b5508d979f4d9872593fcf9d885b71b1a23c1b7a4131b804180b9d35b345e669",
+    "reason": "Official PDF team total and shooting-by-period total both report 21-63. Team/unassigned points and player rows remain as reported; no player receives an invented field goal.",
+    "corrected_sha256": "7cfd576e5361efb19d9bdf6e561443a0271de8b47b6fca826a304c631941e84d"
+  },
+  {
+    "file": "769-western-carolina/2026-27/16117.json",
+    "source": "https://godeacs.com/documents/download/2026/11/21/2880325.PDF",
+    "source_page": 1,
+    "changes": {
+      "Stats.VisitingTeam.Totals.Values.Fgam": {
+        "before": "20-62",
+        "after": "21-63"
+      },
+      "Stats.VisitingTeam.Totals.Values.ShootingPercentage": {
+        "before": "32.3%",
+        "after": "33.3%"
+      }
+    },
+    "original_sha256": "8b9e17b9827dd330bc23b76938422829e5c24ffedf243f039a1fae67b75766ed",
+    "reason": "Official PDF team total and shooting-by-period total both report 21-63. Team/unassigned points and player rows remain as reported; no player receives an invented field goal.",
+    "corrected_sha256": "690744d54f8d095423166171f4606c3551ea2473082e2c7a478eb9f8d1569003"
+  }
+]

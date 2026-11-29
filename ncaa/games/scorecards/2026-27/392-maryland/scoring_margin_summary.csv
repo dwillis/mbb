@@ -1,4 +1,4 @@
-split,games,team_two_points,team_three_points,team_free_throw_points,opponent_two_points,opponent_three_points,opponent_free_throw_points,two_margin,three_margin,free_throw_margin,team_score,opponent_score,margin,margin_per_game
-all,8,302,171,167,272,183,122,30,-12,45,640,577,63,7.875
-wins,3,134,81,60,72,57,40,62,24,20,275,169,106,35.333333333333336
-losses,5,168,90,107,200,126,82,-32,-36,25,365,408,-43,-8.6
+split,games,team_two_points,team_three_points,team_free_throw_points,team_unassigned_points,opponent_two_points,opponent_three_points,opponent_free_throw_points,opponent_unassigned_points,two_margin,three_margin,free_throw_margin,unassigned_margin,team_score,opponent_score,margin,margin_per_game
+all,8,302,171,167,0,272,183,122,0,30,-12,45,0,640,577,63,7.875
+wins,3,134,81,60,0,72,57,40,0,62,24,20,0,275,169,106,35.333333333333336
+losses,5,168,90,107,0,200,126,82,0,-32,-36,25,0,365,408,-43,-8.6

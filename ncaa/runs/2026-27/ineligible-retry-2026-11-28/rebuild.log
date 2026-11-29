@@ -1,0 +1,68 @@
+----------------------------------------------------------------
+Game logs complete: 2026-27 I
+  teams with games    364
+  games indexed       1,671
+  rows written        2,988
+  games incomplete    3
+  duplicates removed  1,200
+  exhibition rows     137
+  neutral-site rows   512
+  unclassified rows   470
+  unknown venue rows  470
+  elapsed             0m 09s
+  csv                 /Users/dwillis/code/mbb/ncaa/games/mbblogs27_i.csv
+  data dir            /Users/dwillis/code/mbb-game-data
+Report: /Users/dwillis/code/mbb/ncaa/games/scorecards/2026-27/392-maryland/report.html
+Maryland comparison scorecard · 2026-27 · through 2026-11-27
+Record 3–5 | 8 regular DI games | known-schedule coverage 8/8
+Eligible comparison teams: 341/365
+Adjusted offense 109.8 | defense 106.1 | net +3.7
+
+Effective FG%                     49.9%   DI peers    50.7%
+Opponent effective FG%            53.2%   DI peers    51.0%
+Turnover rate                     18.4%   DI peers    18.1%
+Offensive rebound share           41.9%   DI peers    31.9%
+Three-point shooting              29.7%   DI peers    32.9%
+
+Game diagnostics
+2026-11-02 Bucknell                Home    W 96-67  no large four-factor deficit
+2026-11-07 Georgetown              Away    L 74-86  shooting deficit
+2026-11-13 Virginia                Home    L 83-87  shooting deficit; offensive rebound deficit
+2026-11-16 Alcorn State            Home    W 117-57  no large four-factor deficit
+2026-11-20 Wagner                  Home    W 62-45  no large four-factor deficit
+2026-11-24 Tennessee               Neutral L 64-72  shooting deficit
+2026-11-26 San Diego State         Neutral L 71-75  free-throw opportunity deficit
+2026-11-27 Oregon                  Neutral L 73-88  shooting deficit; turnover deficit
+
+Player breakdown: 8/8 games with player data; all/wins/losses splits and game logs in HTML and player CSVs.
+Rotation continuity 83.4% | DI peers 82.2% (331 teams) | stability rank 147/332 | usable pairs 7/7
+
+Ranks describe eligible downloaded teams, not all Division I teams.
+Report: /Users/dwillis/code/mbb/ncaa/games/scorecards/2026-27/392-maryland/without-17-alcorn-state/report.html
+Maryland comparison scorecard · 2026-27 · through 2026-11-27
+Without Alcorn State · opponent/venue model refitted; intentional exclusions omitted from coverage denominators
+Record 2–5 | 7 regular DI games | known-schedule coverage 7/7
+Eligible comparison teams: 341/365
+Adjusted offense 107.2 | defense 107.2 | net -0.1
+
+Effective FG%                     46.1%   DI peers    50.7%
+Opponent effective FG%            57.3%   DI peers    51.0%
+Turnover rate                     19.4%   DI peers    18.1%
+Offensive rebound share           42.1%   DI peers    31.9%
+Three-point shooting              25.9%   DI peers    32.9%
+
+Game diagnostics
+2026-11-02 Bucknell                Home    W 96-67  no large four-factor deficit
+2026-11-07 Georgetown              Away    L 74-86  shooting deficit
+2026-11-13 Virginia                Home    L 83-87  shooting deficit; offensive rebound deficit
+2026-11-20 Wagner                  Home    W 62-45  no large four-factor deficit
+2026-11-24 Tennessee               Neutral L 64-72  shooting deficit
+2026-11-26 San Diego State         Neutral L 71-75  free-throw opportunity deficit
+2026-11-27 Oregon                  Neutral L 73-88  shooting deficit; turnover deficit
+
+Player breakdown: 7/7 games with player data; all/wins/losses splits and game logs in HTML and player CSVs.
+Rotation continuity 84.9% | DI peers 82.2% (331 teams) | stability rank 90/332 | usable pairs 5/5
+
+Ranks describe eligible downloaded teams, not all Division I teams.
+Publication snapshots: /Users/dwillis/code/mbb/site-data/2026-27
+Built 2 scorecards; checked 108 links; /Users/dwillis/code/mbb/_site/index.html

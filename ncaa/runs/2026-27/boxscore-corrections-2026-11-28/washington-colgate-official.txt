@@ -1,0 +1,589 @@
+                               Colgate (0-1,0-0 Patriot) -vs- Washington (1-0,0-0 Big Ten)
+                                     11/02/26 at Alaska Airlines Arena, Seattle, WA
+
+Date: 11/02/26                                                          Score By Period                                      1         2         Total
+Time: 7:00 PM                                                           Colgate                                             38        38           76
+Attendance: 4,351
+Site: Alaska Airlines Arena, Seattle, WA                                Washington                                          43        47           90
+Referees: King Whetstone, Luke Schumer, Verne Harris
+
+
+Colgate 76
+
+#    Player                                      GS       MIN     FG     3PT          FT    ORB-DRB     REB     PF      A        TO BLK    STL    PTS
+22   Alekseyenko,Andrew                           *        33    9-18     2-4        5-9      3-8        11      4      4         5   0      1     25
+10   Jones,Parker                                 *        32    6-11     3-7        2-4      0-3         3      2      2         1   1      1     17
+33   Wright,Sam                                   *        27     4-8     1-2        6-10     2-1         3      4      0         1   0      0     15
+04   Ahayere,Josh                                 *        22    3-10     0-4        0-1      1-1         2      5      1         1   0      0      6
+02   Forrest,Blake                                *        26     1-4     0-0        0-0      0-2         2      1      2         0   0      1      2
+03   McKoy,Kingston                                        22     2-5     1-3        0-0      1-2         3      2      3         0   0      0      5
+00   Brown,Ethan                                           11     1-1     0-0        0-2      2-2         4      2      0         0   1      1      2
+15   Odetoyinbo,Ayomi                                       9     1-2     0-0        0-0      0-2         2      2      0         1   0      0      2
+07   Skinn,Isaiah                                          14     0-3     0-2        0-0      0-2         2      1      3         1   0      0      0
+09   Brennan,Cameron                                        3     0-0     0-0        0-0      0-0         0      0      0         0   0      0      0
+05   Pugh,Charles                                           1     0-0     0-0        0-0      0-0         0      0      0         0   0      0      0
+TM   TEAM                                                   0     0-0     0-0        0-0      3-0         3      0      0         0   0      0      0
+     Totals                                          -    200   27-62    7-22       13-26    12-23       35     23     15        10   2      4     74
+
+Team Summary                                   FG                                       3PT                                 FT
+First Half                                13-33 39.39 %                            6-16 37.50 %                        6-12 50.00 %
+Second Half                               14-29 48.28 %                             1-6 16.67 %                        7-14 50.00 %
+Total                                     27-62 43.5 %                              7-22 31.8 %                        13-26 50.0 %
+
+Technical Fouls: none      Second Chance Points: 14      Scores Tied: 4 times(s)      Points in the Paint: 32        Fast Break Points: 4
+Lead Changed: 8 times(s)   Points off Turnovers: 7       Bench Points: 9              Largest Lead: 0 0
+
+
+Washington 90
+
+#    Player                                      GS       MIN    FG       3PT        FT     ORB-DRB     REB     PF      A        TO BLK    STL    PTS
+33   Dzepina,Nikola                               *        30   10-17     1-4        6-7      4-3         7      4      0         1   2      1     27
+08   Watts,LeJuan                                 *        31    3-6      2-4       14-16     0-3         3      2      3         1   0      1     22
+24   Sommerville,Lathan                           *        17    3-5      0-0        5-5      2-3         5      5      0         2   1      1     11
+00   Beasley,Ryan                                 *        36    2-7      2-6        2-2      0-5         5      2      4         1   0      2      8
+11   Venters,Steele                               *        14    1-5      1-5        0-0      0-4         4      1      0         1   0      0      3
+09   Yates III,Wesley                                      30    3-8      3-6        1-4      0-0         0      3      0         1   1      0     10
+12   Comer,Tayshawn                                        26    3-4      1-1        0-0      0-3         3      2      1         1   1      1      7
+05   Friedrichsen,Parker                                   12    0-2      0-2        2-2      0-1         1      1      2         0   0      0      2
+04   Rencher,Jasir                                          3    0-0      0-0        0-0      0-0         0      2      0         1   0      0      0
+15   Braga,Wini                                             1    0-0      0-0        0-0      0-0         0      2      0         0   0      0      0
+TM   TEAM                                                   0    0-0      0-0        0-0      4-2         6      0      0         1   0      0      0
+     Totals                                          -    200   25-54    10-28      30-36    10-24       34     24     10        10   5      6     90
+
+Team Summary                                   FG                                       3PT                                 FT
+First Half                                12-25 48.00 %                            7-16 43.75 %                       12-15 80.00 %
+Second Half                               13-29 44.83 %                            3-12 25.00 %                       18-21 85.71 %
+Total                                     25-54 46.3 %                             10-28 35.7 %                        30-36 83.3 %
+
+Technical Fouls: none      Second Chance Points: 7       Scores Tied: 4 times(s)      Points in the Paint: 26        Fast Break Points: 16
+Lead Changed: 8 times(s)   Points off Turnovers: 8       Bench Points: 19             Largest Lead: 0 0
+                                           1st Half Play By Play
+
+
+VISITORS: Colgate                           Time    Score Margin HOME TEAM: Washington
+                                            19:45                MISS 3PTR by VENTERS,STEELE
+REBOUND DEF by AHAYERE,JOSH                   --
+MISS 3PTR by ALEKSEYENKO,ANDREW             19:27
+                                              --                 REBOUND DEF by VENTERS,STEELE
+                                            19:13    0-2    H2   GOOD JUMPER by WATTS,LEJUAN(in the paint)
+GOOD 3PTR by WRIGHT,SAM                     18:52    3-2    V1
+ASSIST by ALEKSEYENKO,ANDREW                  --
+                                            18:26    3-4    H1   GOOD JUMPER by SOMMERVILLE,LATHAN(in the paint)
+MISS 3PTR by JONES,PARKER                   18:11
+REBOUND OFF by AHAYERE,JOSH                   --
+GOOD 3PTR by JONES,PARKER                   18:05    6-4    V2
+ASSIST by AHAYERE,JOSH                        --
+                                            17:37    6-7    H1   GOOD 3PTR by DZEPINA,NIKOLA
+                                              --                 ASSIST by WATTS,LEJUAN
+MISS 3PTR by JONES,PARKER                   17:25
+                                              --                 REBOUND DEF by BEASLEY,RYAN
+                                            16:52   6-10    H4   GOOD 3PTR by WATTS,LEJUAN
+                                              --                 ASSIST by BEASLEY,RYAN
+GOOD 3PTR by ALEKSEYENKO,ANDREW             16:39   9-10    H1
+FOUL by JONES,PARKER                        16:20
+                                            16:20   9-11    H2   GOOD FT by SOMMERVILLE,LATHAN
+                                            16:20                SUB OUT by VENTERS,STEELE
+                                            16:20                SUB IN by FRIEDRICHSEN,PARKER
+                                            16:20   9-12    H3   GOOD FT by SOMMERVILLE,LATHAN
+                                            16:20                SUB OUT by SOMMERVILLE,LATHAN
+                                            16:20                SUB IN by YATES III,WESLEY
+TURNOVER by WRIGHT,SAM                      15:53
+                                            15:53                STEAL by BEASLEY,RYAN
+FOUL by FORREST,BLAKE                       15:49
+TIMEOUT MEDIA by TEAM                       15:49
+SUB OUT by FORREST,BLAKE                    15:49
+SUB OUT by WRIGHT,SAM                       15:49
+SUB IN by SKINN,ISAIAH                      15:49
+SUB IN by ODETOYINBO,AYOMI                  15:49
+                                            15:49    9-13   H4   GOOD FT by FRIEDRICHSEN,PARKER(fastbreak)
+                                            15:49    9-14   H5   GOOD FT by FRIEDRICHSEN,PARKER(fastbreak)
+GOOD LAYUP by AHAYERE,JOSH(in the paint)    15:37   11-14   H3
+                                            15:37                FOUL by WATTS,LEJUAN
+                                            15:37                SUB OUT by BEASLEY,RYAN
+                                            15:37                SUB OUT by DZEPINA,NIKOLA
+                                            15:37                SUB IN by COMER,TAYSHAWN
+                                            15:37                SUB IN by SOMMERVILLE,LATHAN
+SUB OUT by ALEKSEYENKO,ANDREW               15:37
+SUB IN by BROWN,ETHAN                       15:37
+MISS FT by AHAYERE,JOSH                     15:37
+REBOUND OFF by BROWN,ETHAN                    --
+GOOD 3PTR by JONES,PARKER                   15:23   14-14
+ASSIST by SKINN,ISAIAH                        --
+                                            14:56   14-16   H2   GOOD LAYUP by SOMMERVILLE,LATHAN(in the paint)
+FOUL by ODETOYINBO,AYOMI                    14:56
+SUB OUT by AHAYERE,JOSH                     14:56
+SUB IN by MCKOY,KINGSTON                    14:56
+                                            14:56   14-17   H3   GOOD FT by SOMMERVILLE,LATHAN
+GOOD JUMPER by BROWN,ETHAN                  14:32   16-17   H1
+                                            14:22                MISS 3PTR by WATTS,LEJUAN
+REBOUND DEF by SKINN,ISAIAH                   --
+                                            14:16                FOUL by SOMMERVILLE,LATHAN
+GOOD 3PTR by MCKOY,KINGSTON                 14:02   19-17   V2
+ASSIST by SKINN,ISAIAH                            --
+                                                13:45              MISS LAYUP by YATES III,WESLEY(in the paint)
+BLOCK by BROWN,ETHAN                            13:45
+                                                  --               REBOUND OFF by SOMMERVILLE,LATHAN
+                                                13:39              MISS LAYUP by SOMMERVILLE,LATHAN(in the paint)
+REBOUND DEF by ODETOYINBO,AYOMI                   --
+MISS 3PTR by MCKOY,KINGSTON                     13:30
+                                                  --               REBOUND DEF by TEAM
+                                                13:12              MISS JUMPER by WATTS,LEJUAN(in the paint)
+REBOUND DEF by BROWN,ETHAN                        --
+MISS 3PTR by SKINN,ISAIAH                       12:45
+                                                  --               REBOUND DEF by SOMMERVILLE,LATHAN
+                                                12:27              SUB OUT by FRIEDRICHSEN,PARKER
+                                                12:27              SUB OUT by WATTS,LEJUAN
+                                                12:27              SUB OUT by SOMMERVILLE,LATHAN
+                                                12:27              SUB IN by BEASLEY,RYAN
+                                                12:27              SUB IN by RENCHER,JASIR
+                                                12:27              SUB IN by DZEPINA,NIKOLA
+FOUL by MCKOY,KINGSTON                          12:16
+                                                12:16              MISS FT by YATES III,WESLEY
+                                                  --               REBOUND DEADB by TEAM
+                                                12:16              MISS FT by YATES III,WESLEY
+REBOUND DEF by ODETOYINBO,AYOMI                   --
+MISS JUMPER by ODETOYINBO,AYOMI(in the paint)   12:01
+                                                  --               REBOUND DEADB by TEAM
+FOUL by BROWN,ETHAN                             11:59
+TIMEOUT MEDIA by TEAM                           11:59
+SUB OUT by JONES,PARKER                         11:59
+SUB IN by ALEKSEYENKO,ANDREW                    11:59
+                                                11:46              MISS 3PTR by BEASLEY,RYAN
+REBOUND DEF by MCKOY,KINGSTON                     --
+TURNOVER by ODETOYINBO,AYOMI                    11:21
+                                                11:21              STEAL by COMER,TAYSHAWN
+                                                11:02              MISS 3PTR by DZEPINA,NIKOLA
+REBOUND DEF by BROWN,ETHAN                        --
+MISS 3PTR by SKINN,ISAIAH                       10:36
+REBOUND DEADB by TEAM                             --
+                                                10:36              FOUL by RENCHER,JASIR
+                                                10:36              SUB OUT by COMER,TAYSHAWN
+                                                10:36              SUB IN by VENTERS,STEELE
+SUB OUT by ODETOYINBO,AYOMI                     10:36
+SUB IN by WRIGHT,SAM                            10:36
+TURNOVER by ALEKSEYENKO,ANDREW                  10:32
+SUB OUT by SKINN,ISAIAH                         10:32
+SUB IN by FORREST,BLAKE                         10:32
+                                                10:22              FOUL by RENCHER,JASIR
+                                                10:22              TURNOVER by RENCHER,JASIR
+SUB OUT by BROWN,ETHAN                          10:22
+SUB IN by AHAYERE,JOSH                          10:22
+                                                10:22              SUB OUT by RENCHER,JASIR
+                                                10:22              SUB IN by WATTS,LEJUAN
+MISS LAYUP by AHAYERE,JOSH(in the paint)        10:00
+                                                  --               REBOUND DEF by DZEPINA,NIKOLA
+                                                09:54 19-20   H1   GOOD 3PTR by VENTERS,STEELE(fastbreak)
+                                                  --               ASSIST by WATTS,LEJUAN
+                                                09:36              FOUL by DZEPINA,NIKOLA
+GOOD LAYUP by AHAYERE,JOSH(in the paint)        09:30 21-20   V1
+                                                09:16              MISS JUMPER by DZEPINA,NIKOLA(in the paint)
+REBOUND DEF by ALEKSEYENKO,ANDREW                 --
+GOOD JUMPER by MCKOY,KINGSTON(in the paint)     09:08 23-20   V3
+ASSIST by ALEKSEYENKO,ANDREW                      --
+                                                08:52              TURNOVER by VENTERS,STEELE
+                                                  08:52                SUB OUT by DZEPINA,NIKOLA
+                                                  08:52                SUB IN by SOMMERVILLE,LATHAN
+MISS JUMPER by ALEKSEYENKO,ANDREW(in the paint)   08:24
+                                                    --                 REBOUND DEF by VENTERS,STEELE
+                                                  08:07                MISS 3PTR by YATES III,WESLEY
+REBOUND DEF by MCKOY,KINGSTON                       --
+MISS JUMPER by ALEKSEYENKO,ANDREW(in the paint)   07:50
+                                                    --                 REBOUND DEF by VENTERS,STEELE
+FOUL by AHAYERE,JOSH                              07:44
+TIMEOUT MEDIA by TEAM                             07:44
+                                                  07:44                SUB OUT by YATES III,WESLEY
+                                                  07:44                SUB IN by COMER,TAYSHAWN
+SUB OUT by MCKOY,KINGSTON                         07:44
+SUB IN by JONES,PARKER                            07:44
+                                                  07:44   23-21   V2   GOOD FT by WATTS,LEJUAN(fastbreak)
+                                                  07:43                MISS FT by WATTS,LEJUAN(fastbreak)
+REBOUND DEF by ALEKSEYENKO,ANDREW                   --
+MISS 3PTR by AHAYERE,JOSH                         07:21
+                                                    --                 REBOUND DEF by SOMMERVILLE,LATHAN
+                                                  07:07                TURNOVER by WATTS,LEJUAN
+STEAL by FORREST,BLAKE                            07:07
+                                                  06:52                FOUL by VENTERS,STEELE
+GOOD FT by WRIGHT,SAM                             06:52   24-21   V3
+MISS FT by WRIGHT,SAM                             06:51
+                                                    --                 REBOUND DEF by VENTERS,STEELE
+                                                  06:27   24-23   V1   GOOD JUMPER by SOMMERVILLE,LATHAN
+                                                    --                 ASSIST by WATTS,LEJUAN
+MISS 3PTR by WRIGHT,SAM                           06:18
+REBOUND OFF by ALEKSEYENKO,ANDREW                   --
+MISS LAYUP by ALEKSEYENKO,ANDREW(in the paint)    06:06
+REBOUND OFF by ALEKSEYENKO,ANDREW                   --
+MISS TIPIN by ALEKSEYENKO,ANDREW(in the paint)    06:05
+REBOUND OFF by ALEKSEYENKO,ANDREW                   --
+                                                  06:05                FOUL by SOMMERVILLE,LATHAN
+GOOD FT by ALEKSEYENKO,ANDREW                     06:05   25-23   V2
+                                                  06:05                SUB OUT by WATTS,LEJUAN
+                                                  06:05                SUB OUT by VENTERS,STEELE
+                                                  06:05                SUB IN by FRIEDRICHSEN,PARKER
+                                                  06:05                SUB IN by DZEPINA,NIKOLA
+                                                  06:05                SUB OUT by SOMMERVILLE,LATHAN
+                                                  06:05                SUB IN by BRAGA,WINI
+MISS FT by ALEKSEYENKO,ANDREW                     06:04
+REBOUND OFF by WRIGHT,SAM                           --
+                                                  06:04                FOUL by BRAGA,WINI
+MISS FT by WRIGHT,SAM                             06:04
+REBOUND DEADB by TEAM                               --
+GOOD FT by WRIGHT,SAM                             06:04   26-23   V3
+FOUL by AHAYERE,JOSH                              05:46
+SUB OUT by AHAYERE,JOSH                           05:46
+SUB IN by MCKOY,KINGSTON                          05:46
+                                                  05:46   26-24   V2   GOOD FT by DZEPINA,NIKOLA
+                                                  05:46   26-25   V1   GOOD FT by DZEPINA,NIKOLA
+TURNOVER by ALEKSEYENKO,ANDREW                    05:33
+                                                  05:33                STEAL by BEASLEY,RYAN
+                                                  05:26                TURNOVER by BEASLEY,RYAN
+GOOD DUNK by ALEKSEYENKO,ANDREW(in the paint)     05:10   28-25   V3
+ASSIST by JONES,PARKER                              --
+                                                  04:57   28-28        GOOD 3PTR by BEASLEY,RYAN
+MISS 3PTR by JONES,PARKER                         04:49
+REBOUND OFF by MCKOY,KINGSTON                       --
+GOOD LAYUP by WRIGHT,SAM(in the paint)            04:45   30-28   V2
+ASSIST by MCKOY,KINGSTON                            --
+                                            04:45                FOUL by BRAGA,WINI
+                                            04:45                SUB OUT by BRAGA,WINI
+                                            04:45                SUB IN by YATES III,WESLEY
+SUB OUT by FORREST,BLAKE                    04:45
+SUB IN by SKINN,ISAIAH                      04:45
+GOOD FT by WRIGHT,SAM                       04:45   31-28   V3
+SUB OUT by WRIGHT,SAM                       04:45
+SUB IN by BRENNAN,CAMERON                   04:45
+                                            04:33                MISS 3PTR by FRIEDRICHSEN,PARKER
+REBOUND DEF by ALEKSEYENKO,ANDREW             --
+MISS JUMPER by ALEKSEYENKO,ANDREW           04:22
+                                            04:22                BLOCK by DZEPINA,NIKOLA
+REBOUND OFF by TEAM                           --
+GOOD JUMPER by JONES,PARKER(in the paint)   04:16   33-28   V5
+                                            03:51                MISS 3PTR by DZEPINA,NIKOLA
+REBOUND DEF by SKINN,ISAIAH                   --
+MISS JUMPER by MCKOY,KINGSTON               03:34
+                                              --                 REBOUND DEF by BEASLEY,RYAN
+                                            03:26   33-31   V2   GOOD 3PTR by BEASLEY,RYAN
+TIMEOUT MEDIA by TEAM                       03:11
+                                            03:11                SUB OUT by FRIEDRICHSEN,PARKER
+                                            03:11                SUB IN by WATTS,LEJUAN
+MISS 3PTR by MCKOY,KINGSTON                 03:03
+                                              --                 REBOUND DEF by COMER,TAYSHAWN
+                                            02:46   33-34   H1   GOOD 3PTR by YATES III,WESLEY
+                                              --                 ASSIST by COMER,TAYSHAWN
+                                            02:21                FOUL by COMER,TAYSHAWN
+MISS FT by ALEKSEYENKO,ANDREW               02:21
+REBOUND DEADB by TEAM                         --
+GOOD FT by ALEKSEYENKO,ANDREW               02:21   34-34
+FOUL by SKINN,ISAIAH                        02:08
+SUB OUT by SKINN,ISAIAH                     02:08
+SUB OUT by BRENNAN,CAMERON                  02:08
+SUB IN by FORREST,BLAKE                     02:08
+SUB IN by WRIGHT,SAM                        02:08
+                                            02:08   34-35   H1   GOOD FT by WATTS,LEJUAN
+SUB OUT by MCKOY,KINGSTON                   02:08
+SUB IN by AHAYERE,JOSH                      02:08
+                                            02:08   34-36   H2   GOOD FT by WATTS,LEJUAN
+                                            01:54                FOUL by YATES III,WESLEY
+MISS FT by ALEKSEYENKO,ANDREW               01:54
+REBOUND DEADB by TEAM                         --
+SUB OUT by AHAYERE,JOSH                     01:54
+SUB IN by MCKOY,KINGSTON                    01:54
+GOOD FT by ALEKSEYENKO,ANDREW               01:54   35-36   H1
+                                            01:31                MISS 3PTR by DZEPINA,NIKOLA
+REBOUND DEF by JONES,PARKER                   --
+SUB OUT by MCKOY,KINGSTON                   01:27
+SUB IN by AHAYERE,JOSH                      01:27
+TURNOVER by JONES,PARKER                    01:27
+                                            01:27                STEAL by WATTS,LEJUAN
+SUB OUT by AHAYERE,JOSH                     01:27
+SUB IN by MCKOY,KINGSTON                    01:27
+                                            01:21                MISS 3PTR by BEASLEY,RYAN
+REBOUND DEF by FORREST,BLAKE                  --
+MISS JUMPER by FORREST,BLAKE                01:06
+                                              --                 REBOUND DEF by WATTS,LEJUAN
+                                            00:55   35-38   H3   GOOD JUMPER by DZEPINA,NIKOLA
+GOOD 3PTR by JONES,PARKER                   00:44   38-38
+ASSIST by FORREST,BLAKE                       --
+TIMEOUT 30SEC by TEAM                       00:42
+SUB OUT by WRIGHT,SAM                       00:42
+SUB IN by ODETOYINBO,AYOMI                         00:42
+FOUL by MCKOY,KINGSTON                             00:38
+SUB OUT by MCKOY,KINGSTON                          00:38
+SUB OUT by ODETOYINBO,AYOMI                        00:38
+SUB IN by AHAYERE,JOSH                             00:38
+SUB IN by WRIGHT,SAM                               00:38
+                                                   00:38 38-39     H1   GOOD FT by WATTS,LEJUAN(fastbreak)
+                                                   00:38 38-40     H2   GOOD FT by WATTS,LEJUAN(fastbreak)
+                                                   00:38                SUB OUT by WATTS,LEJUAN
+                                                   00:38                SUB IN by RENCHER,JASIR
+MISS JUMPER by FORREST,BLAKE                       00:17
+                                                     --                 REBOUND DEF by DZEPINA,NIKOLA
+                                                   00:02 38-43     H5   GOOD 3PTR by YATES III,WESLEY
+
+
+
+                                                  2nd Half Play By Play
+
+
+VISITORS: Colgate                                  Time    Score Margin HOME TEAM: Washington
+                                                   20:00                SUB OUT by RENCHER,JASIR
+                                                   20:00                SUB OUT by YATES III,WESLEY
+                                                   20:00                SUB OUT by COMER,TAYSHAWN
+                                                   20:00                SUB IN by WATTS,LEJUAN
+                                                   20:00                SUB IN by VENTERS,STEELE
+                                                   20:00                SUB IN by SOMMERVILLE,LATHAN
+TURNOVER by ALEKSEYENKO,ANDREW                     20:00
+                                                   20:00                STEAL by SOMMERVILLE,LATHAN
+                                                                        GOOD JUMPER by DZEPINA,NIKOLA(fastbreak)(in the
+                                                   20:00   38-45   H7   paint)
+                                                     --                 ASSIST by BEASLEY,RYAN
+FOUL by ALEKSEYENKO,ANDREW                         19:39
+                                                   19:36                MISS FT by DZEPINA,NIKOLA(fastbreak)
+REBOUND DEF by ALEKSEYENKO,ANDREW                    --
+GOOD LAYUP by JONES,PARKER(in the paint)           19:27   40-45   H5
+ASSIST by ALEKSEYENKO,ANDREW                         --
+                                                   19:06   40-47   H7   GOOD LAYUP by DZEPINA,NIKOLA(in the paint)
+FOUL by AHAYERE,JOSH                               19:06
+SUB OUT by AHAYERE,JOSH                            19:06
+SUB IN by MCKOY,KINGSTON                           19:06
+                                                   19:06   40-48   H8   GOOD FT by DZEPINA,NIKOLA
+                                                   18:51                FOUL by DZEPINA,NIKOLA
+GOOD JUMPER by ALEKSEYENKO,ANDREW(in the paint)    18:39   42-48   H6
+ASSIST by MCKOY,KINGSTON                             --
+FOUL by WRIGHT,SAM                                 18:27
+                                                   18:23                MISS DUNK by DZEPINA,NIKOLA(in the paint)
+                                                     --                 REBOUND OFF by TEAM
+                                                   18:20                MISS 3PTR by VENTERS,STEELE
+                                                     --                 REBOUND OFF by SOMMERVILLE,LATHAN
+                                                   18:11                MISS JUMPER by SOMMERVILLE,LATHAN
+REBOUND DEF by JONES,PARKER                          --
+MISS 3PTR by JONES,PARKER                          18:01
+                                                     --                 REBOUND DEF by TEAM
+                                                   17:34                TURNOVER by SOMMERVILLE,LATHAN
+GOOD LAYUP by WRIGHT,SAM(in the paint)             17:24   44-48   H4
+                                                   17:02   44-50   H6   GOOD JUMPER by DZEPINA,NIKOLA(in the paint)
+GOOD LAYUP by FORREST,BLAKE(in the paint)          16:44   46-50   H4
+FOUL by WRIGHT,SAM                                 16:34
+                                                   16:34   46-51   H5   GOOD FT by SOMMERVILLE,LATHAN
+                                                   16:34                SUB OUT by VENTERS,STEELE
+                                                   16:34                SUB OUT by DZEPINA,NIKOLA
+                                                   16:34                SUB IN by FRIEDRICHSEN,PARKER
+                                                   16:34                SUB IN by YATES III,WESLEY
+                                                   16:33   46-52   H6   GOOD FT by SOMMERVILLE,LATHAN
+GOOD JUMPER by ALEKSEYENKO,ANDREW          16:22   48-52   H4
+ASSIST by MCKOY,KINGSTON                     --
+                                           16:03                  MISS LAYUP by BEASLEY,RYAN(in the paint)
+REBOUND DEF by ALEKSEYENKO,ANDREW            --
+                                           15:56                  FOUL by SOMMERVILLE,LATHAN
+TIMEOUT MEDIA by TEAM                      15:56
+GOOD JUMPER by JONES,PARKER                15:37   50-52   H2
+                                           15:15   50-55   H5     GOOD 3PTR by YATES III,WESLEY
+                                             --                   ASSIST by FRIEDRICHSEN,PARKER
+TURNOVER by ALEKSEYENKO,ANDREW             15:03
+                                           15:03                  SUB OUT by BEASLEY,RYAN
+                                           15:03                  SUB OUT by SOMMERVILLE,LATHAN
+                                           15:03                  SUB IN by COMER,TAYSHAWN
+                                           15:03                  SUB IN by DZEPINA,NIKOLA
+SUB OUT by FORREST,BLAKE                   15:03
+SUB OUT by WRIGHT,SAM                      15:03
+SUB IN by PUGH,CHARLES                     15:03
+SUB IN by SKINN,ISAIAH                     15:03
+                                           14:44   50-57   H7     GOOD JUMPER by DZEPINA,NIKOLA(in the paint)
+MISS 3PTR by ALEKSEYENKO,ANDREW            14:23
+                                             --                   REBOUND DEF by COMER,TAYSHAWN
+                                           14:19                  TURNOVER by COMER,TAYSHAWN
+STEAL by JONES,PARKER                      14:19
+SUB OUT by MCKOY,KINGSTON                  14:18
+SUB OUT by ALEKSEYENKO,ANDREW              14:18
+SUB IN by BROWN,ETHAN                      14:18
+SUB IN by AHAYERE,JOSH                     14:18
+TURNOVER by AHAYERE,JOSH                   14:10
+                                           14:10                  SUB OUT by WATTS,LEJUAN
+                                           14:10                  SUB IN by BEASLEY,RYAN
+                                           14:01                  MISS 3PTR by FRIEDRICHSEN,PARKER
+BLOCK by JONES,PARKER                      14:01
+                                             --                   REBOUND OFF by TEAM
+SUB OUT by PUGH,CHARLES                    14:01
+SUB IN by ODETOYINBO,AYOMI                 14:01
+                                           13:51                  MISS 3PTR by BEASLEY,RYAN
+                                             --                   REBOUND OFF by TEAM
+FOUL by BROWN,ETHAN                        13:49
+                                           13:35   50-59   H9     GOOD LAYUP by DZEPINA,NIKOLA(in the paint)
+                                             --                   ASSIST by FRIEDRICHSEN,PARKER
+MISS 3PTR by AHAYERE,JOSH                  13:12
+                                             --                   REBOUND DEF by FRIEDRICHSEN,PARKER
+                                           12:47                  MISS 3PTR by YATES III,WESLEY
+                                             --                   REBOUND OFF by DZEPINA,NIKOLA
+                                           12:47   50-61   H 11   GOOD TIPIN by DZEPINA,NIKOLA(in the paint)
+FOUL by ODETOYINBO,AYOMI                   12:47
+TIMEOUT 30SEC by TEAM                      12:47
+                                           12:47   50-62   H 12   GOOD FT by DZEPINA,NIKOLA
+MISS LAYUP by SKINN,ISAIAH(in the paint)   12:17
+                                           12:17                  BLOCK by COMER,TAYSHAWN
+REBOUND OFF by TEAM                          --
+                                           12:03                  FOUL by BEASLEY,RYAN
+                                           11:50                  FOUL by FRIEDRICHSEN,PARKER
+TIMEOUT MEDIA by TEAM                      11:50
+GOOD FT by JONES,PARKER                    11:50   51-62   H 11
+MISS FT by JONES,PARKER                    11:49
+                                             --                   REBOUND DEF by COMER,TAYSHAWN
+                                           11:21                  MISS JUMPER by DZEPINA,NIKOLA
+                                             --                   REBOUND DEADB by TEAM
+SUB OUT by JONES,PARKER                    11:20
+SUB IN by ALEKSEYENKO,ANDREW               11:20
+                                           11:20                  SUB OUT by FRIEDRICHSEN,PARKER
+                                                 11:20                  SUB IN by WATTS,LEJUAN
+                                                 11:20                  TURNOVER by TEAM
+MISS JUMPER by AHAYERE,JOSH                      10:56
+                                                   --                   REBOUND DEF by BEASLEY,RYAN
+                                                 10:48                  MISS LAYUP by YATES III,WESLEY(in the paint)
+                                                   --                   REBOUND OFF by DZEPINA,NIKOLA
+                                                 10:44   51-64   H 13   GOOD TIPIN by DZEPINA,NIKOLA(in the paint)
+GOOD JUMPER by ODETOYINBO,AYOMI(in the paint)    10:31   53-64   H 11
+ASSIST by SKINN,ISAIAH                             --
+                                                 10:03   53-66   H 13   GOOD LAYUP by DZEPINA,NIKOLA(in the paint)
+TURNOVER by SKINN,ISAIAH                         09:49
+                                                 09:49                  SUB OUT by DZEPINA,NIKOLA
+                                                 09:49                  SUB IN by SOMMERVILLE,LATHAN
+SUB OUT by ODETOYINBO,AYOMI                      09:49
+SUB IN by WRIGHT,SAM                             09:49
+                                                 09:38                  TURNOVER by YATES III,WESLEY
+STEAL by BROWN,ETHAN                             09:38
+MISS LAYUP by ALEKSEYENKO,ANDREW(in the paint)   09:32
+REBOUND OFF by WRIGHT,SAM                          --
+MISS TIPIN by WRIGHT,SAM(in the paint)           09:32
+REBOUND OFF by BROWN,ETHAN                         --
+                                                 09:32                  FOUL by COMER,TAYSHAWN
+MISS FT by BROWN,ETHAN(fastbreak)                09:32
+REBOUND DEADB by TEAM                              --
+SUB OUT by SKINN,ISAIAH                          09:32
+SUB IN by FORREST,BLAKE                          09:32
+MISS FT by BROWN,ETHAN(fastbreak)                09:31
+REBOUND DEADB by TEAM                              --
+                                                 09:31                  FOUL by SOMMERVILLE,LATHAN
+MISS JUMPER by AHAYERE,JOSH(in the paint)        09:23
+                                                   --                   REBOUND DEF by SOMMERVILLE,LATHAN
+                                                 09:23                  BLOCK by SOMMERVILLE,LATHAN
+                                                 09:11   53-68   H 15   GOOD LAYUP by COMER,TAYSHAWN(in the paint)
+GOOD JUMPER by AHAYERE,JOSH                      08:59   55-68   H 13
+ASSIST by ALEKSEYENKO,ANDREW                       --
+                                                 08:46   55-71   H 16   GOOD 3PTR by COMER,TAYSHAWN
+                                                   --                   ASSIST by BEASLEY,RYAN
+GOOD LAYUP by ALEKSEYENKO,ANDREW(in the paint)   08:24   57-71   H 14
+FOUL by ALEKSEYENKO,ANDREW                       08:16
+                                                 08:16   57-72   H 15   GOOD FT by YATES III,WESLEY(fastbreak)
+                                                 08:16                  SUB OUT by COMER,TAYSHAWN
+                                                 08:16                  SUB IN by VENTERS,STEELE
+SUB OUT by BROWN,ETHAN                           08:16
+SUB IN by MCKOY,KINGSTON                         08:16
+                                                 08:15                  MISS FT by YATES III,WESLEY(fastbreak)
+                                                   --                   REBOUND OFF by TEAM
+                                                 08:14                  FOUL by SOMMERVILLE,LATHAN
+                                                 08:14                  TURNOVER by SOMMERVILLE,LATHAN
+                                                 08:14                  SUB OUT by SOMMERVILLE,LATHAN
+                                                 08:14                  SUB IN by DZEPINA,NIKOLA
+GOOD LAYUP by ALEKSEYENKO,ANDREW(in the paint)   08:06   59-72   H 13
+ASSIST by FORREST,BLAKE                            --
+FOUL by AHAYERE,JOSH                             07:48
+TIMEOUT MEDIA by TEAM                            07:48
+SUB OUT by AHAYERE,JOSH                          07:48
+SUB IN by JONES,PARKER                           07:48
+                                                 07:48   59-73   H 14   GOOD FT by WATTS,LEJUAN
+                                                 07:48   59-74   H 15   GOOD FT by WATTS,LEJUAN
+MISS LAYUP by ALEKSEYENKO,ANDREW(in the paint)   07:39
+                                                   --                   REBOUND DEF by BEASLEY,RYAN
+                                                 07:39                  BLOCK by YATES III,WESLEY
+                                                 07:08                  MISS 3PTR by VENTERS,STEELE
+                                                   --                   REBOUND OFF by DZEPINA,NIKOLA
+                                                 07:04                  MISS TIPIN by DZEPINA,NIKOLA(in the paint)
+REBOUND DEF by ALEKSEYENKO,ANDREW                  --
+GOOD 3PTR by ALEKSEYENKO,ANDREW                  06:56   62-74   H 12
+ASSIST by JONES,PARKER                             --
+                                                 06:36                  MISS 3PTR by VENTERS,STEELE
+REBOUND DEF by ALEKSEYENKO,ANDREW                  --
+                                                 06:16                  FOUL by YATES III,WESLEY
+MISS FT by WRIGHT,SAM                            06:16
+REBOUND DEADB by TEAM                              --
+GOOD FT by WRIGHT,SAM                            06:16   63-74   H 11
+FOUL by WRIGHT,SAM                               05:56
+                                                 05:56   63-75   H 12   GOOD FT by DZEPINA,NIKOLA
+                                                 05:56                  SUB OUT by VENTERS,STEELE
+                                                 05:56                  SUB IN by COMER,TAYSHAWN
+                                                 05:56   63-76   H 13   GOOD FT by DZEPINA,NIKOLA
+                                                 05:39                  FOUL by DZEPINA,NIKOLA
+GOOD FT by WRIGHT,SAM                            05:39   64-76   H 12
+GOOD FT by WRIGHT,SAM                            05:39   65-76   H 11
+                                                 05:09                  MISS 3PTR by WATTS,LEJUAN
+                                                   --                   REBOUND OFF by DZEPINA,NIKOLA
+                                                 04:53                  MISS 3PTR by BEASLEY,RYAN
+REBOUND DEF by JONES,PARKER                        --
+MISS LAYUP by WRIGHT,SAM(in the paint)           04:35
+                                                 04:35                  BLOCK by DZEPINA,NIKOLA
+                                                   --                   REBOUND DEF by DZEPINA,NIKOLA
+                                                 04:35                  TIMEOUT 30SEC by TEAM
+                                                 04:18   65-79   H 14   GOOD 3PTR by WATTS,LEJUAN
+                                                   --                   ASSIST by BEASLEY,RYAN
+GOOD LAYUP by WRIGHT,SAM(in the paint)           04:06   67-79   H 12
+                                                 04:06                  FOUL by DZEPINA,NIKOLA
+MISS FT by WRIGHT,SAM                            04:06
+                                                   --                   REBOUND DEADB by TEAM
+FOUL by ALEKSEYENKO,ANDREW                       04:05
+                                                 04:05   67-80   H 13   GOOD FT by WATTS,LEJUAN(fastbreak)
+SUB OUT by MCKOY,KINGSTON                        04:05
+SUB IN by AHAYERE,JOSH                           04:05
+                                                 04:05                  MISS FT by WATTS,LEJUAN(fastbreak)
+REBOUND DEF by ALEKSEYENKO,ANDREW                  --
+                                                 03:41                  FOUL by BEASLEY,RYAN
+TIMEOUT MEDIA by TEAM                            03:41
+MISS FT by ALEKSEYENKO,ANDREW                    03:41
+REBOUND DEADB by TEAM                              --
+GOOD FT by ALEKSEYENKO,ANDREW                    03:41   68-80   H 12
+FOUL by JONES,PARKER                             03:20
+                                                 03:20   68-81   H 13   GOOD FT by WATTS,LEJUAN
+                                                 03:20   68-82   H 14   GOOD FT by WATTS,LEJUAN
+GOOD LAYUP by ALEKSEYENKO,ANDREW(in the paint)   02:59   70-82   H 12
+                                                 02:30                  MISS JUMPER by COMER,TAYSHAWN
+REBOUND DEF by WRIGHT,SAM                          --
+TURNOVER by ALEKSEYENKO,ANDREW                   02:13
+                                                 02:13                  STEAL by DZEPINA,NIKOLA
+                                                 02:10                  TURNOVER by DZEPINA,NIKOLA
+STEAL by ALEKSEYENKO,ANDREW                      02:10
+MISS JUMPER by WRIGHT,SAM(in the paint)          02:08
+                                                 02:07   72-82   H 10   GOOD JUMPER by TEAM(in the paint)
+TIMEOUT 30SEC by TEAM                            02:07
+REBOUND DEADB by TEAM                              --
+                                                 01:42   72-84   H 12   GOOD LAYUP by COMER,TAYSHAWN(in the paint)
+                                                 01:33                  FOUL by WATTS,LEJUAN
+MISS FT by JONES,PARKER                          01:33
+REBOUND DEADB by TEAM                              --
+SUB OUT by AHAYERE,JOSH                          01:33
+SUB IN by MCKOY,KINGSTON                         01:33
+GOOD FT by JONES,PARKER                          01:33   73-84   H 11
+                                                 01:13                  MISS 3PTR by YATES III,WESLEY
+REBOUND DEF by FORREST,BLAKE                       --
+MISS LAYUP by FORREST,BLAKE(in the paint)        01:06
+REBOUND OFF by TEAM                                --
+SUB OUT by MCKOY,KINGSTON                        01:05
+SUB IN by AHAYERE,JOSH                           01:05
+MISS 3PTR by AHAYERE,JOSH                        00:52
+                                                   --                   REBOUND DEF by WATTS,LEJUAN
+FOUL by ALEKSEYENKO,ANDREW                       00:49
+                                                 00:49   73-85   H 12   GOOD FT by WATTS,LEJUAN(fastbreak)
+                                                 00:49   73-86   H 13   GOOD FT by WATTS,LEJUAN(fastbreak)
+MISS 3PTR by AHAYERE,JOSH                        00:41
+                                                   --                   REBOUND DEF by BEASLEY,RYAN
+FOUL by WRIGHT,SAM                               00:39
+                                                 00:39   73-87   H 14   GOOD FT by BEASLEY,RYAN(fastbreak)
+                                                 00:39                  SUB OUT by DZEPINA,NIKOLA
+                                                 00:39                  SUB IN by VENTERS,STEELE
+                                                 00:39   73-88   H 15   GOOD FT by BEASLEY,RYAN(fastbreak)
+GOOD LAYUP by ALEKSEYENKO,ANDREW(in the paint)   00:28   75-88   H 13
+                                                 00:28                  FOUL by YATES III,WESLEY
+GOOD FT by ALEKSEYENKO,ANDREW                    00:28   76-88   H 12
+FOUL by AHAYERE,JOSH                             00:17
+SUB OUT by AHAYERE,JOSH                          00:17
+SUB IN by MCKOY,KINGSTON                         00:17
+                                                 00:17   76-89   H 13   GOOD FT by WATTS,LEJUAN
+                                                 00:17   76-90   H 14   GOOD FT by WATTS,LEJUAN
+MISS JUMPER by JONES,PARKER                      00:04
+                                                   --                   REBOUND DEF by WATTS,LEJUAN
+

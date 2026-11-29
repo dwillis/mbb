@@ -1,0 +1,17 @@
+{
+  "central_connecticut": {
+    "team_id": "127",
+    "team": "Central Connecticut",
+    "conference": "Northeast Conference",
+    "usable_games": "5",
+    "known_completed_di_games": "5",
+    "coverage": "1.0",
+    "eligible": "True",
+    "reason": "",
+    "excluded_games": "2",
+    "missing_known_games": "0"
+  },
+  "eligible_teams": 344,
+  "rows_before": 2988,
+  "rows_after": 3001
+}

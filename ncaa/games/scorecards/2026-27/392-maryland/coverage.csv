@@ -18,14 +18,14 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 2678,Arkansas-Pine Bluff,Southwestern Athletic Conference,8,8,1.0,True,,1,0
 725,Army,Patriot League,7,7,1.0,True,,1,0
 37,Auburn,Southeastern Conference,7,7,1.0,True,,3,0
-43,Austin Peay,United Athletic Conference,3,3,1.0,False,fewer than 5 usable games,3,0
-47,Ball State,Mid-American Conference,4,4,1.0,False,fewer than 5 usable games,4,0
+43,Austin Peay,United Athletic Conference,4,4,1.0,False,fewer than 5 usable games,3,0
+47,Ball State,Mid-American Conference,5,5,1.0,True,,4,0
 51,Baylor,Big 12 Conference,8,8,1.0,True,,2,0
 52,Bellarmine,Atlantic Sun Conference,9,9,1.0,True,,2,0
 14927,Belmont,Missouri Valley Conference,6,6,1.0,True,,3,0
 61,Bethune-Cookman,Southwestern Athletic Conference,6,6,1.0,True,,1,0
 62,Binghamton,America East Conference,7,7,1.0,True,,1,0
-66,Boise State,Pac-12 Conference,6,6,1.0,True,,4,0
+66,Boise State,Pac-12 Conference,7,7,1.0,True,,4,0
 68,Boston,Patriot League,7,7,1.0,True,,1,0
 67,Boston College,Atlantic Coast Conference,8,8,1.0,True,,1,0
 71,Bowling Green,Mid-American Conference,7,7,1.0,True,,1,0
@@ -34,18 +34,18 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 80,Brown,Ivy League,7,7,1.0,True,,1,0
 81,Bryant,America East Conference,7,7,1.0,True,,1,0
 83,Bucknell,Patriot League,8,8,1.0,True,,1,0
-86,Buffalo,Mid-American Conference,4,4,1.0,False,fewer than 5 usable games,3,0
+86,Buffalo,Mid-American Conference,5,5,1.0,True,,3,0
 87,Butler,Big East Conference,8,8,1.0,True,,2,0
 101,CSUN,Big West Conference,5,5,1.0,True,,1,0
 90,Cal Poly,Big West Conference,5,5,1.0,True,,2,0
 94,Cal State Bakersfield,Big West Conference,5,5,1.0,True,,1,0
-97,Cal State Fullerton,Big West Conference,4,4,1.0,False,fewer than 5 usable games,2,0
+97,Cal State Fullerton,Big West Conference,5,5,1.0,True,,2,0
 107,California,Atlantic Coast Conference,6,6,1.0,True,,2,0
 30135,California Baptist,Big West Conference,7,7,1.0,True,,2,0
 115,Campbell,Coastal Athletic Association,7,7,1.0,True,,1,0
 116,Canisius,Metro Conference,7,7,1.0,True,,1,0
 1004,Central Arkansas,United Athletic Conference,6,6,1.0,True,,1,0
-127,Central Connecticut,Northeast Conference,0,5,0.0,False,fewer than 5 usable games; insufficient coverage of known completed DI schedule,0,5
+127,Central Connecticut,Northeast Conference,6,6,1.0,True,,1,0
 128,Central Florida,Big 12 Conference,8,8,1.0,True,,3,0
 129,Central Michigan,Mid-American Conference,6,6,1.0,True,,1,0
 48,Charleston Southern,Big South Conference,7,7,1.0,True,,1,0
@@ -56,7 +56,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 147,Clemson,Atlantic Coast Conference,8,9,0.8888888888888888,True,,2,1
 148,Cleveland State,Horizon League,6,6,1.0,True,,2,0
 149,Coastal Carolina,Sun Belt Conference,6,6,1.0,True,,1,0
-153,Colgate,Patriot League,4,5,0.8,False,fewer than 5 usable games,3,1
+153,Colgate,Patriot League,6,6,1.0,True,,2,0
 1014,College of Charleston,Coastal Athletic Association,5,5,1.0,True,,2,0
 157,Colorado,Big 12 Conference,7,8,0.875,True,,1,1
 156,Colorado St.,Pac-12 Conference,8,9,0.8888888888888888,True,,1,1
@@ -64,12 +64,12 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 165,Coppin State,Mid-Eastern Athletic Conference,7,7,1.0,True,,1,0
 167,Cornell,Ivy League,6,6,1.0,True,,1,0
 169,Creighton,Big East Conference,7,7,1.0,True,,2,0
-172,Dartmouth,Ivy League,4,5,0.8,False,fewer than 5 usable games,3,1
+172,Dartmouth,Ivy League,5,5,1.0,True,,3,0
 173,Davidson,Atlantic 10 Conference,7,7,1.0,True,,0,0
 175,Dayton,Atlantic 10 Conference,7,7,1.0,True,,1,0
 176,DePaul,Big East Conference,7,7,1.0,True,,2,0
-180,Delaware,Conference USA,5,5,1.0,True,,2,0
-178,Delaware State,Mid-Eastern Athletic Conference,5,5,1.0,True,,2,0
+180,Delaware,Conference USA,6,6,1.0,True,,2,0
+178,Delaware State,Mid-Eastern Athletic Conference,6,6,1.0,True,,2,0
 183,Denver,West Coast Conference,5,5,1.0,True,,1,0
 184,Detroit Mercy,Horizon League,7,7,1.0,True,,0,0
 189,Drake,Missouri Valley Conference,6,6,1.0,True,,1,0
@@ -79,7 +79,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 196,East Carolina,American Conference,7,7,1.0,True,,1,0
 198,East Tennessee State,Southern Conference,6,6,1.0,True,,1,0
 201,Eastern Illinois,Ohio Valley Conference,6,6,1.0,True,,2,0
-202,Eastern Kentucky,United Athletic Conference,4,4,1.0,False,fewer than 5 usable games,4,0
+202,Eastern Kentucky,United Athletic Conference,5,5,1.0,True,,4,0
 204,Eastern Michigan,Mid-American Conference,6,6,1.0,True,,2,0
 207,Eastern Washington,Big Sky Conference,6,6,1.0,True,,3,0
 1068,Elon,Coastal Athletic Association,7,7,1.0,True,,0,0
@@ -94,7 +94,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 234,Florida St,Atlantic Coast Conference,7,7,1.0,True,,2,0
 236,Fordham,Atlantic 10 Conference,7,7,1.0,True,,1,0
 96,Fresno State,Pac-12 Conference,6,6,1.0,True,,1,0
-244,Furman,Southern Conference,6,6,1.0,True,,3,0
+244,Furman,Southern Conference,7,7,1.0,True,,3,0
 1092,Gardner-Webb,Big South Conference,6,6,1.0,True,,1,0
 248,George Mason,Atlantic 10 Conference,7,7,1.0,True,,0,0
 249,George Washington,Atlantic 10 Conference,7,7,1.0,True,,2,0
@@ -150,7 +150,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 99,Long Beach State,Big West Conference,7,7,1.0,True,,1,0
 361,Long Island,Northeast Conference,8,8,1.0,True,,0,0
 363,Longwood,Big South Conference,6,6,1.0,True,,2,0
-671,Louisiana,Sun Belt Conference,4,4,1.0,False,fewer than 5 usable games,2,0
+671,Louisiana,Sun Belt Conference,5,5,1.0,True,,2,0
 498,Louisiana Monroe,Sun Belt Conference,7,7,1.0,True,,2,0
 366,Louisiana Tech,Sun Belt Conference,7,7,1.0,True,,1,0
 367,Louisville,Atlantic Coast Conference,7,7,1.0,True,,1,0
@@ -165,7 +165,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 392,Maryland,Big Ten Conference,8,8,1.0,True,,2,0
 393,Maryland-Eastern Shore,Mid-Eastern Athletic Conference,7,7,1.0,True,,2,0
 400,Massachusetts,Mid-American Conference,5,5,1.0,True,,0,0
-402,McNeese State,Southland Conference,3,3,1.0,False,fewer than 5 usable games,1,0
+402,McNeese State,Southland Conference,4,4,1.0,False,fewer than 5 usable games,1,0
 404,Memphis,American Conference,7,7,1.0,True,,2,0
 406,Mercer,Southern Conference,7,7,1.0,True,,1,0
 408,Mercyhurst,Northeast Conference,7,7,1.0,True,,3,0
@@ -181,7 +181,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 430,Mississippi State,Southeastern Conference,8,8,1.0,True,,2,0
 432,Mississippi Valley State,Southwestern Athletic Conference,6,6,1.0,True,,0,0
 434,Missouri,Southeastern Conference,8,8,1.0,True,,2,0
-669,Missouri St.,Conference USA,2,3,0.6666666666666666,False,fewer than 5 usable games; insufficient coverage of known completed DI schedule,3,1
+669,Missouri St.,Conference USA,3,3,1.0,False,fewer than 5 usable games,3,0
 439,Monmouth,Coastal Athletic Association,6,6,1.0,True,,1,0
 441,Montana,Big Sky Conference,4,4,1.0,False,fewer than 5 usable games,2,0
 440,Montana State,Big Sky Conference,6,6,1.0,True,,1,0
@@ -189,9 +189,9 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 446,Morgan St.,Mid-Eastern Athletic Conference,6,6,1.0,True,,2,0
 450,Mount St. Mary's,Metro Conference,6,6,1.0,True,,0,0
 454,Murray State,Missouri Valley Conference,7,7,1.0,True,,2,0
-488,N.C. A&T,Coastal Athletic Association,4,4,1.0,False,fewer than 5 usable games,2,0
+488,N.C. A&T,Coastal Athletic Association,5,5,1.0,True,,2,0
 490,NC State,Atlantic Coast Conference,7,7,1.0,True,,2,0
-726,Navy,Patriot League,7,7,1.0,True,,2,0
+726,Navy,Patriot League,8,8,1.0,True,,2,0
 463,Nebraska,Big Ten Conference,7,7,1.0,True,,3,0
 466,Nevada,Mountain West Conference,7,7,1.0,True,,1,0
 469,New Hampshire,America East Conference,7,7,1.0,True,,1,0
@@ -207,9 +207,9 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 457,North Carolina,Atlantic Coast Conference,7,7,1.0,True,,3,0
 489,North Carolina Central,Mid-Eastern Athletic Conference,5,5,1.0,True,,2,0
 494,North Dakota,Summit League,7,7,1.0,True,,1,0
-493,North Dakota State,Summit League,6,7,0.8571428571428571,True,,3,1
+493,North Dakota State,Summit League,7,7,1.0,True,,3,0
 2711,North Florida,Atlantic Sun Conference,6,6,1.0,True,,3,0
-497,North Texas,American Conference,4,5,0.8,False,fewer than 5 usable games,3,1
+497,North Texas,American Conference,6,6,1.0,True,,3,0
 500,Northeastern,Coastal Athletic Association,8,8,1.0,True,,0,0
 501,Northern Arizona,Big Sky Conference,5,5,1.0,True,,1,0
 502,Northern Colorado,Big Sky Conference,5,5,1.0,True,,3,0
@@ -226,7 +226,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 521,Oklahoma State,Big 12 Conference,7,7,1.0,True,,3,0
 523,Old Dominion,Sun Belt Conference,7,7,1.0,True,,3,0
 464,Omaha,Summit League,6,6,1.0,True,,3,0
-527,Oral Roberts,Summit League,5,6,0.8333333333333334,True,,2,1
+527,Oral Roberts,Summit League,6,6,1.0,True,,2,0
 529,Oregon,Big Ten Conference,7,7,1.0,True,,3,0
 528,Oregon State,Pac-12 Conference,8,8,1.0,True,,1,0
 534,Pacific,West Coast Conference,7,7,1.0,True,,2,0
@@ -237,13 +237,13 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 551,Portland,West Coast Conference,6,6,1.0,True,,2,0
 550,Portland State,Big Sky Conference,6,6,1.0,True,,2,0
 553,Prairie View A&M,Southwestern Athletic Conference,5,5,1.0,True,,2,0
-1320,Presbyterian College,Big South Conference,5,5,1.0,True,,2,0
+1320,Presbyterian College,Big South Conference,6,6,1.0,True,,2,0
 554,Princeton,Ivy League,7,7,1.0,True,,1,0
 556,Providence,Big East Conference,8,8,1.0,True,,2,0
 559,Purdue,Big Ten Conference,8,8,1.0,True,,3,0
 308,Purdue-Fort Wayne,Horizon League,5,5,1.0,True,,4,0
 11504,Queens (NC),Atlantic Sun Conference,6,7,0.8571428571428571,True,,2,1
-562,Quinnipiac,Metro Conference,5,6,0.8333333333333334,True,,2,1
+562,Quinnipiac,Metro Conference,6,6,1.0,True,,2,0
 563,Radford,Big South Conference,6,6,1.0,True,,1,0
 572,Rhode Island,Atlantic 10 Conference,7,7,1.0,True,,1,0
 574,Rice,American Conference,7,7,1.0,True,,1,0
@@ -252,8 +252,8 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 579,Robert Morris,Horizon League,6,6,1.0,True,,1,0
 587,Rutgers,Big Ten Conference,7,7,1.0,True,,1,0
 660,SIUE,Ohio Valley Conference,5,5,1.0,True,,3,0
-102,Sacramento State,Big West Conference,3,3,1.0,False,fewer than 5 usable games,1,0
-590,Sacred Heart,Metro Conference,4,5,0.8,False,fewer than 5 usable games,2,1
+102,Sacramento State,Big West Conference,4,4,1.0,False,fewer than 5 usable games,1,0
+590,Sacred Heart,Metro Conference,5,5,1.0,True,,2,0
 606,Saint Joseph's (PA),Atlantic 10 Conference,6,6,1.0,True,,1,0
 609,Saint Louis,Atlantic 10 Conference,7,8,0.875,True,,1,1
 610,Saint Mary's (CA),West Coast Conference,8,8,1.0,True,,2,0
@@ -265,7 +265,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 629,San Francisco,West Coast Conference,7,7,1.0,True,,1,0
 630,San Jose State,Mountain West Conference,7,7,1.0,True,,2,0
 631,Santa Clara,West Coast Conference,8,8,1.0,True,,1,0
-1356,Seattle,West Coast Conference,7,7,1.0,True,,1,0
+1356,Seattle,West Coast Conference,8,8,1.0,True,,1,0
 635,Seton Hall,Big East Conference,7,7,1.0,True,,1,0
 639,Siena,Metro Conference,7,7,1.0,True,,1,0
 646,South Alabama,Sun Belt Conference,9,9,1.0,True,,2,0
@@ -279,7 +279,7 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 665,Southern,Southwestern Athletic Conference,7,7,1.0,True,,1,0
 657,Southern Cal,Big Ten Conference,8,8,1.0,True,,3,0
 659,Southern Ill.,Missouri Valley Conference,6,6,1.0,True,,3,0
-661,Southern Ind.,Ohio Valley Conference,6,6,1.0,True,,2,0
+661,Southern Ind.,Ohio Valley Conference,7,7,1.0,True,,2,0
 663,Southern Methodist,Atlantic Coast Conference,8,8,1.0,True,,1,0
 664,Southern Miss,Sun Belt Conference,7,7,1.0,True,,2,0
 667,Southern Utah,Big Sky Conference,6,6,1.0,True,,3,0
@@ -290,13 +290,13 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 676,Stephen F. Austin,Southland Conference,5,5,1.0,True,,2,0
 678,Stetson,Atlantic Sun Conference,6,6,1.0,True,,2,0
 682,Stonehill,Northeast Conference,5,5,1.0,True,,2,0
-683,Stony Brook,Coastal Athletic Association,4,4,1.0,False,fewer than 5 usable games,2,0
-688,Syracuse,Atlantic Coast Conference,6,7,0.8571428571428571,True,,4,1
+683,Stony Brook,Coastal Athletic Association,5,5,1.0,True,,2,0
+688,Syracuse,Atlantic Coast Conference,7,7,1.0,True,,4,0
 1395,Tarleton St.,United Athletic Conference,5,5,1.0,True,,2,0
-690,Temple,American Conference,6,7,0.8571428571428571,True,,1,1
+690,Temple,American Conference,7,7,1.0,True,,1,0
 694,Tennessee,Southeastern Conference,8,8,1.0,True,,2,0
 691,Tennessee St.,Ohio Valley Conference,3,3,1.0,False,fewer than 5 usable games,2,0
-692,Tennessee Tech,Southern Conference,6,6,1.0,True,,1,0
+692,Tennessee Tech,Southern Conference,7,7,1.0,True,,1,0
 199,Tex. A&M-Commerce,Southland Conference,6,6,1.0,True,,1,0
 703,Texas,Southeastern Conference,8,8,1.0,True,,1,0
 697,Texas A&M,Southeastern Conference,8,8,1.0,True,,1,0
@@ -308,13 +308,13 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 704,Texas-El Paso,Mountain West Conference,7,7,1.0,True,,0,0
 141,The Citadel,Southern Conference,5,5,1.0,True,,2,0
 709,Toledo,Mid-American Conference,6,6,1.0,True,,0,0
-711,Towson,Coastal Athletic Association,8,8,1.0,True,,0,0
+711,Towson,Coastal Athletic Association,9,9,1.0,True,,0,0
 716,Troy,Sun Belt Conference,7,7,1.0,True,,1,0
 718,Tulane,American Conference,7,7,1.0,True,,1,0
 719,Tulsa,American Conference,6,6,1.0,True,,2,0
 9,UAB,American Conference,7,7,1.0,True,,2,0
 108,UC Davis,Mountain West Conference,7,7,1.0,True,,1,0
-109,UC Irvine,Big West Conference,4,4,1.0,False,fewer than 5 usable games,4,0
+109,UC Irvine,Big West Conference,5,5,1.0,True,,4,0
 111,UC Riverside,Big West Conference,5,5,1.0,True,,1,0
 112,UC San Diego,Big West Conference,5,5,1.0,True,,2,0
 104,UC Santa Barbara,Big West Conference,5,5,1.0,True,,3,0
@@ -325,10 +325,10 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 456,UNC Asheville,Big South Conference,7,7,1.0,True,,1,0
 459,UNC Greensboro,Southern Conference,6,6,1.0,True,,2,0
 460,UNCW,Coastal Athletic Association,6,6,1.0,True,,2,0
-465,UNLV,Mountain West Conference,7,7,1.0,True,,3,0
+465,UNLV,Mountain West Conference,8,8,1.0,True,,3,0
 10411,USC Upstate,Big South Conference,7,7,1.0,True,,2,0
 695,UT Martin,Ohio Valley Conference,6,6,1.0,True,,2,0
-536,UT-Rio Grande Valley,Southland Conference,4,4,1.0,False,fewer than 5 usable games,2,0
+536,UT-Rio Grande Valley,Southland Conference,5,5,1.0,True,,2,0
 706,UT-San Antonio,American Conference,7,7,1.0,True,,1,0
 732,Utah,Big 12 Conference,6,6,1.0,True,,3,0
 731,Utah St.,Pac-12 Conference,7,7,1.0,True,,1,0
@@ -337,20 +337,20 @@ team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,
 741,VMI,Southern Conference,6,6,1.0,True,,2,0
 735,Valparaiso,Missouri Valley Conference,5,5,1.0,True,,1,0
 736,Vanderbilt,Southeastern Conference,8,8,1.0,True,,1,0
-738,Vermont,America East Conference,7,7,1.0,True,,1,0
+738,Vermont,America East Conference,8,8,1.0,True,,1,0
 739,Villanova,Big East Conference,8,8,1.0,True,,1,0
 746,Virginia,Atlantic Coast Conference,9,9,1.0,True,,1,0
 740,Virginia Commonwealth,Atlantic 10 Conference,7,7,1.0,True,,1,0
 742,Virginia Tech,Atlantic Coast Conference,8,8,1.0,True,,0,0
 748,Wagner,Northeast Conference,5,5,1.0,True,,3,0
-749,Wake Forest,Atlantic Coast Conference,7,8,0.875,True,,3,1
-756,Washington,Big Ten Conference,5,6,0.8333333333333334,True,,4,1
+749,Wake Forest,Atlantic Coast Conference,8,8,1.0,True,,2,0
+756,Washington,Big Ten Conference,6,6,1.0,True,,3,0
 754,Washington State,Pac-12 Conference,7,7,1.0,True,,3,0
-758,Weber State,Big Sky Conference,6,6,1.0,True,,4,0
+758,Weber State,Big Sky Conference,7,7,1.0,True,,4,0
 11740,West Florida,Atlantic Sun Conference,6,6,1.0,True,,2,0
 766,West Georgia,United Athletic Conference,5,5,1.0,True,,2,0
 768,West Virginia,Big 12 Conference,7,7,1.0,True,,3,0
-769,Western Carolina,Southern Conference,4,5,0.8,False,fewer than 5 usable games,3,1
+769,Western Carolina,Southern Conference,5,5,1.0,True,,2,0
 771,Western Illinois,Ohio Valley Conference,7,7,1.0,True,,1,0
 772,Western Ky.,Conference USA,6,6,1.0,True,,4,0
 774,Western Michigan,Mid-American Conference,5,5,1.0,True,,2,0

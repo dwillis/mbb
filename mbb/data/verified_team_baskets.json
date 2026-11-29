@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-11-02",
+    "team_id": 153,
+    "opponent_id": 756,
+    "points": 2,
+    "period": 2,
+    "clock": "2:07",
+    "actor": "TEAM",
+    "description": "Verified two-point basket credited to Colgate TEAM, with no player attribution.",
+    "expected": {
+      "Score": 76,
+      "FG": 27,
+      "FGA": 62,
+      "3P": 7,
+      "3PA": 22,
+      "FT": 13,
+      "FTA": 26
+    },
+    "sources": [
+      "https://gohuskies.com/sports/mens-basketball/stats/2026/colgate/boxscore/25433",
+      "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/summary?event=401920769"
+    ],
+    "espn_play_id": "401920769120627076"
+  }
+]

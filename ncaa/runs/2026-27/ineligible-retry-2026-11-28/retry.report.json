@@ -1,0 +1,386 @@
+[
+  {
+    "team_id": 172,
+    "team": "Dartmouth",
+    "found": 7,
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 97,
+    "team": "Cal State Fullerton",
+    "found": 6,
+    "saved": 1,
+    "skipped": 5,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/97-cal-state-fullerton/2026-27/7925.json"
+    ]
+  },
+  {
+    "team_id": 346,
+    "team": "Lamar",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 691,
+    "team": "Tennessee St.",
+    "found": 7,
+    "saved": 0,
+    "skipped": 5,
+    "failed": 2,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [
+      "6301",
+      "6298"
+    ],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 497,
+    "team": "North Texas",
+    "found": 7,
+    "saved": 2,
+    "skipped": 5,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/497-north-texas/2026-27/7410.json",
+      "/Users/dwillis/code/mbb-game-data/497-north-texas/2026-27/7411.json"
+    ]
+  },
+  {
+    "team_id": 488,
+    "team": "N.C. A&T",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/488-nc-a&t/2026-27/6499.json"
+    ]
+  },
+  {
+    "team_id": 153,
+    "team": "Colgate",
+    "found": 8,
+    "saved": 1,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/153-colgate/2026-27/18507.json"
+    ]
+  },
+  {
+    "team_id": 102,
+    "team": "Sacramento State",
+    "found": 5,
+    "saved": 1,
+    "skipped": 4,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/102-sacramento-state/2026-27/16734.json"
+    ]
+  },
+  {
+    "team_id": 43,
+    "team": "Austin Peay",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/43-austin-peay/2026-27/14466.json"
+    ]
+  },
+  {
+    "team_id": 402,
+    "team": "McNeese State",
+    "found": 5,
+    "saved": 1,
+    "skipped": 4,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/402-mcneese-state/2026-27/13747.json"
+    ]
+  },
+  {
+    "team_id": 683,
+    "team": "Stony Brook",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/683-stony-brook/2026-27/12732.json"
+    ]
+  },
+  {
+    "team_id": 86,
+    "team": "Buffalo",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/86-buffalo/2026-27/8421.json"
+    ]
+  },
+  {
+    "team_id": 487,
+    "team": "North Alabama",
+    "found": 7,
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 287,
+    "team": "Houston Christian",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 109,
+    "team": "UC Irvine",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/109-uc-irvine/2026-27/14792.json"
+    ]
+  },
+  {
+    "team_id": 47,
+    "team": "Ball State",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/47-ball-state/2026-27/14630.json"
+    ]
+  },
+  {
+    "team_id": 590,
+    "team": "Sacred Heart",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 669,
+    "team": "Missouri St.",
+    "found": 6,
+    "saved": 1,
+    "skipped": 5,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/669-missouri-st/2026-27/8044.json"
+    ]
+  },
+  {
+    "team_id": 474,
+    "team": "New Orleans",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 536,
+    "team": "UT-Rio Grande Valley",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/536-ut-rio-grande-valley/2026-27/29755.json"
+    ]
+  },
+  {
+    "team_id": 202,
+    "team": "Eastern Kentucky",
+    "found": 9,
+    "saved": 1,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/202-eastern-kentucky/2026-27/9912.json"
+    ]
+  },
+  {
+    "team_id": 671,
+    "team": "Louisiana",
+    "found": 7,
+    "saved": 1,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "/Users/dwillis/code/mbb-game-data/671-louisiana/2026-27/15532.json"
+    ]
+  },
+  {
+    "team_id": 441,
+    "team": "Montana",
+    "found": 6,
+    "saved": 0,
+    "skipped": 6,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 769,
+    "team": "Western Carolina",
+    "found": 7,
+    "saved": 0,
+    "skipped": 7,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 127,
+    "team": "Central Connecticut",
+    "found": 0,
+    "saved": 0,
+    "skipped": 0,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "",
+    "error": "Browser discovery timed out: Page.click: Timeout 30000ms exceeded.",
+    "files": []
+  }
+]

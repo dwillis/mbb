@@ -13,7 +13,7 @@ from pathlib import Path
 from mbb.games import resolve_game_data_dir, validate_season
 from mbb.config import TEAMS_FILE
 from mbb.membership import normalize
-from mbb import metadata as game_metadata
+from mbb import metadata as game_metadata, team_baskets
 from datetime import datetime
 
 MANIFEST_PATH = "data/teams.json"
@@ -418,6 +418,11 @@ def _row(entry, team_id, parsed, manifest, season, game_no,
                _minutes=40+5*max(0,(my_periods or 2)-2))
     row.update(_stat_fields(my_stats, 'Team'))
     row.update(_stat_fields(opp_stats, 'Opponent'))
+    row['_verified_team_points']=team_baskets.points(row,'Team')
+    row['_verified_opponent_points']=team_baskets.points(row,'Opponent')
+    for prefix in ('Team','Opponent'):
+        record=team_baskets.match(row,prefix)
+        if record:row['_metadata_sources']=sorted(set(row['_metadata_sources']+record['sources']))
     return row
 
 
