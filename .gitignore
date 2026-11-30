@@ -7,3 +7,4 @@ ncaa/pilot/games/
 ncaa/cache/
 ncaa/runs/*/games/
 _site/
+.DS_Store
