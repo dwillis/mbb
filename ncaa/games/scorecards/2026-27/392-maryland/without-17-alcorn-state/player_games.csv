@@ -79,3 +79,12 @@ game,date,opponent,result,raw_file,jersey,name,minutes,fg,fga,three_made,three_a
 7,2026-11-27,Oregon,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json,14,Adama Tambedou,3.0,1,1,0,0,0,1,392:14:adamatambedou,1,1,0,1.0,0,
 7,2026-11-27,Oregon,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json,18,Guillermo Del Pino,3.0,0,0,0,0,0,0,392:18:guillermodelpino,0,0,0,,0,
 7,2026-11-27,Oregon,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json,21,Pharrel Payne,24.0,2,5,0,0,0,3,392:21:pharrelpayne,2,5,3,0.4,0,
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,2,DJ Wagner,34.0,5,7,1,2,0,2,392:2:djwagner,4,5,1,0.8,1,0.5
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,8,Kaden House,24.0,4,8,0,1,3,2,392:8:kadenhouse,4,7,3,0.5714285714285714,1,0.0
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,20,"Mike McNair, Jr.",31.0,3,7,3,6,2,1,392:20:mikemcnairjr,0,1,1,0.0,3,0.5
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,21,Pharrel Payne,34.0,7,10,0,0,2,4,392:21:pharrelpayne,7,10,3,0.7,0,
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,23,Tomislav Buljan,19.0,1,3,0,0,0,3,392:23:tomislavbuljan,1,3,2,0.3333333333333333,0,
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,7,Andre Mills,24.0,9,18,2,9,2,2,392:7:andremills,7,9,2,0.7777777777777778,7,0.2222222222222222
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,10,Baba Oladotun,19.0,3,6,0,1,0,1,392:10:babaoladotun,3,5,2,0.6,1,0.0
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,12,Bishop Boswell,12.0,0,1,0,0,0,0,392:12:bishopboswell,0,1,1,0.0,0,
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,25,Robert Jennings II,3.0,0,0,0,0,0,0,392:25:robertjenningsii,0,0,0,,0,

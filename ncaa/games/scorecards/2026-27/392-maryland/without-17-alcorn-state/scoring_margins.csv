@@ -6,3 +6,4 @@ game,date,opponent,result,raw_file,team_two_points,team_three_points,team_free_t
 5,2026-11-24,Tennessee,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22403.json,34,9,21,64,0,34,27,11,72,0,0,-18,10,0,-8
 6,2026-11-26,San Diego State,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22404.json,18,36,17,71,0,32,18,25,75,0,-14,18,-8,0,-4
 7,2026-11-27,Oregon,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json,30,24,19,73,0,52,24,12,88,0,-22,0,7,0,-15
+8,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,52,18,19,89,0,36,33,12,81,0,16,-15,7,0,8

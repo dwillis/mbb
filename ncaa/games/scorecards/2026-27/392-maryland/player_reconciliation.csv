@@ -7,3 +7,4 @@ game,date,opponent,result,raw_file,player_rows,team_two_made,team_two_attempted,
 6,2026-11-24,Tennessee,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22403.json,11,17,37,20,3,27,24,13,21,17,0,True,37,0,True,20,0,True,3,0,True,27,0,True,24,0,True,13,0,True,21,0,True
 7,2026-11-26,San Diego State,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22404.json,10,9,31,22,12,29,17,14,20,9,0,True,31,0,True,22,0,True,12,0,True,29,0,True,17,0,True,14,0,True,20,0,True
 8,2026-11-27,Oregon,L,file:///Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json,13,15,31,16,8,19,11,15,15,15,0,True,31,0,True,16,0,True,8,0,True,19,0,True,11,0,True,14,1,False,15,0,True
+9,2026-12-02,American,W,file:///Users/dwillis/code/mbb-game-data/23-american/2026-27/6073.json,9,26,41,15,6,19,13,9,15,26,0,True,41,0,True,15,0,True,6,0,True,19,0,True,13,0,True,9,0,True,15,0,True

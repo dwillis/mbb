@@ -1,366 +1,366 @@
 team_id,team,conference,usable_games,known_completed_di_games,coverage,eligible,reason,excluded_games,missing_known_games,known_completed_di_games_before_exclusions,analysis_excluded_games
-26172,A&M-Corpus Christi,Southland Conference,6,6,1.0,True,,1,0,6,0
-2,Abilene Christian,United Athletic Conference,5,5,1.0,True,,2,0,5,0
-721,Air Force,Mountain West Conference,6,6,1.0,True,,1,0,6,0
-5,Akron,Mid-American Conference,6,6,1.0,True,,3,0,6,0
-8,Alabama,Southeastern Conference,8,8,1.0,True,,3,0,8,0
-6,Alabama A&M,Southwestern Athletic Conference,5,5,1.0,True,,3,0,5,0
-7,Alabama State,Southwestern Athletic Conference,5,5,1.0,True,,2,0,5,0
-14,Albany,America East Conference,8,8,1.0,True,,1,0,8,0
-17,Alcorn State,Southwestern Athletic Conference,7,7,1.0,True,,1,0,8,1
-23,American,Patriot League,6,6,1.0,True,,1,0,6,0
-27,Appalachian State,Sun Belt Conference,7,7,1.0,True,,1,0,7,0
-29,Arizona,Big 12 Conference,8,8,1.0,True,,3,0,8,0
-28,Arizona State,Big 12 Conference,7,7,1.0,True,,1,0,7,0
-31,Arkansas,Southeastern Conference,7,7,1.0,True,,2,0,7,0
-30,Arkansas St.,Sun Belt Conference,7,7,1.0,True,,1,0,7,0
-32,Arkansas-Little Rock,United Athletic Conference,6,6,1.0,True,,4,0,6,0
-2678,Arkansas-Pine Bluff,Southwestern Athletic Conference,8,8,1.0,True,,1,0,8,0
-725,Army,Patriot League,7,7,1.0,True,,1,0,7,0
-37,Auburn,Southeastern Conference,7,7,1.0,True,,3,0,7,0
-43,Austin Peay,United Athletic Conference,4,4,1.0,False,fewer than 5 usable games,3,0,4,0
-47,Ball State,Mid-American Conference,5,5,1.0,True,,4,0,5,0
+26172,A&M-Corpus Christi,Southland Conference,6,6,1.0,True,,2,0,6,0
+2,Abilene Christian,United Athletic Conference,6,6,1.0,True,,3,0,6,0
+721,Air Force,Mountain West Conference,8,8,1.0,True,,1,0,8,0
+5,Akron,Mid-American Conference,7,7,1.0,True,,3,0,7,0
+8,Alabama,Southeastern Conference,9,9,1.0,True,,3,0,9,0
+6,Alabama A&M,Southwestern Athletic Conference,6,6,1.0,True,,3,0,6,0
+7,Alabama State,Southwestern Athletic Conference,5,5,1.0,True,,3,0,5,0
+14,Albany,America East Conference,9,9,1.0,True,,1,0,9,0
+17,Alcorn State,Southwestern Athletic Conference,9,9,1.0,True,,1,0,10,1
+23,American,Patriot League,9,9,1.0,True,,1,0,9,0
+27,Appalachian State,Sun Belt Conference,8,8,1.0,True,,2,0,8,0
+29,Arizona,Big 12 Conference,9,9,1.0,True,,3,0,9,0
+28,Arizona State,Big 12 Conference,8,8,1.0,True,,1,0,8,0
+31,Arkansas,Southeastern Conference,8,8,1.0,True,,2,0,8,0
+30,Arkansas St.,Sun Belt Conference,8,8,1.0,True,,1,0,8,0
+32,Arkansas-Little Rock,United Athletic Conference,7,7,1.0,True,,4,0,7,0
+2678,Arkansas-Pine Bluff,Southwestern Athletic Conference,9,9,1.0,True,,1,0,9,0
+725,Army,Patriot League,9,9,1.0,True,,1,0,9,0
+37,Auburn,Southeastern Conference,8,8,1.0,True,,3,0,8,0
+43,Austin Peay,United Athletic Conference,5,5,1.0,True,,3,0,5,0
+47,Ball State,Mid-American Conference,6,6,1.0,True,,4,0,6,0
 51,Baylor,Big 12 Conference,8,8,1.0,True,,2,0,8,0
-52,Bellarmine,Atlantic Sun Conference,9,9,1.0,True,,2,0,9,0
-14927,Belmont,Missouri Valley Conference,6,6,1.0,True,,3,0,6,0
-61,Bethune-Cookman,Southwestern Athletic Conference,6,6,1.0,True,,1,0,6,0
-62,Binghamton,America East Conference,7,7,1.0,True,,1,0,7,0
-66,Boise State,Pac-12 Conference,7,7,1.0,True,,4,0,7,0
-68,Boston,Patriot League,7,7,1.0,True,,1,0,7,0
-67,Boston College,Atlantic Coast Conference,8,8,1.0,True,,1,0,8,0
-71,Bowling Green,Mid-American Conference,7,7,1.0,True,,1,0,7,0
-72,Bradley,Missouri Valley Conference,6,6,1.0,True,,1,0,6,0
+52,Bellarmine,Atlantic Sun Conference,10,10,1.0,True,,2,0,10,0
+14927,Belmont,Missouri Valley Conference,7,7,1.0,True,,3,0,7,0
+61,Bethune-Cookman,Southwestern Athletic Conference,7,7,1.0,True,,1,0,7,0
+62,Binghamton,America East Conference,8,8,1.0,True,,1,0,8,0
+66,Boise State,Pac-12 Conference,8,8,1.0,True,,4,0,8,0
+68,Boston,Patriot League,8,8,1.0,True,,1,0,8,0
+67,Boston College,Atlantic Coast Conference,9,9,1.0,True,,1,0,9,0
+71,Bowling Green,Mid-American Conference,8,8,1.0,True,,1,0,8,0
+72,Bradley,Missouri Valley Conference,7,7,1.0,True,,2,0,7,0
 77,Brigham Young,Big 12 Conference,8,8,1.0,True,,2,0,8,0
-80,Brown,Ivy League,7,7,1.0,True,,1,0,7,0
-81,Bryant,America East Conference,7,7,1.0,True,,1,0,7,0
-83,Bucknell,Patriot League,8,8,1.0,True,,1,0,8,0
-86,Buffalo,Mid-American Conference,5,5,1.0,True,,3,0,5,0
-87,Butler,Big East Conference,8,8,1.0,True,,2,0,8,0
+80,Brown,Ivy League,9,9,1.0,True,,1,0,9,0
+81,Bryant,America East Conference,8,8,1.0,True,,2,0,8,0
+83,Bucknell,Patriot League,10,10,1.0,True,,1,0,10,0
+86,Buffalo,Mid-American Conference,6,6,1.0,True,,3,0,6,0
+87,Butler,Big East Conference,9,9,1.0,True,,2,0,9,0
 101,CSUN,Big West Conference,5,5,1.0,True,,1,0,5,0
 90,Cal Poly,Big West Conference,5,5,1.0,True,,2,0,5,0
-94,Cal State Bakersfield,Big West Conference,5,5,1.0,True,,1,0,5,0
+94,Cal State Bakersfield,Big West Conference,6,6,1.0,True,,1,0,6,0
 97,Cal State Fullerton,Big West Conference,5,5,1.0,True,,2,0,5,0
-107,California,Atlantic Coast Conference,6,6,1.0,True,,2,0,6,0
+107,California,Atlantic Coast Conference,8,8,1.0,True,,2,0,8,0
 30135,California Baptist,Big West Conference,7,7,1.0,True,,2,0,7,0
-115,Campbell,Coastal Athletic Association,7,7,1.0,True,,1,0,7,0
-116,Canisius,Metro Conference,7,7,1.0,True,,1,0,7,0
-1004,Central Arkansas,United Athletic Conference,6,6,1.0,True,,1,0,6,0
+115,Campbell,Coastal Athletic Association,8,8,1.0,True,,1,0,8,0
+116,Canisius,Metro Conference,8,8,1.0,True,,1,0,8,0
+1004,Central Arkansas,United Athletic Conference,7,7,1.0,True,,2,0,7,0
 127,Central Connecticut,Northeast Conference,6,6,1.0,True,,1,0,6,0
-128,Central Florida,Big 12 Conference,8,8,1.0,True,,3,0,8,0
-129,Central Michigan,Mid-American Conference,6,6,1.0,True,,1,0,6,0
-48,Charleston Southern,Big South Conference,7,7,1.0,True,,1,0,7,0
-458,Charlotte,American Conference,7,7,1.0,True,,2,0,7,0
-693,Chattanooga,Southern Conference,6,6,1.0,True,,1,0,6,0
-136,Chicago State,Northeast Conference,8,8,1.0,True,,1,0,8,0
-140,Cincinnati,Big 12 Conference,8,8,1.0,True,,2,0,8,0
-147,Clemson,Atlantic Coast Conference,8,9,0.8888888888888888,True,,2,1,9,0
-148,Cleveland State,Horizon League,6,6,1.0,True,,2,0,6,0
-149,Coastal Carolina,Sun Belt Conference,6,6,1.0,True,,1,0,6,0
-153,Colgate,Patriot League,6,6,1.0,True,,2,0,6,0
-1014,College of Charleston,Coastal Athletic Association,5,5,1.0,True,,2,0,5,0
-157,Colorado,Big 12 Conference,7,8,0.875,True,,1,1,8,0
-156,Colorado St.,Pac-12 Conference,8,9,0.8888888888888888,True,,1,1,9,0
-158,Columbia,Ivy League,6,6,1.0,True,,1,0,6,0
-165,Coppin State,Mid-Eastern Athletic Conference,7,7,1.0,True,,1,0,7,0
-167,Cornell,Ivy League,6,6,1.0,True,,1,0,6,0
-169,Creighton,Big East Conference,7,7,1.0,True,,2,0,7,0
-172,Dartmouth,Ivy League,5,5,1.0,True,,3,0,5,0
-173,Davidson,Atlantic 10 Conference,7,7,1.0,True,,0,0,7,0
-175,Dayton,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-176,DePaul,Big East Conference,7,7,1.0,True,,2,0,7,0
-180,Delaware,Conference USA,6,6,1.0,True,,2,0,6,0
-178,Delaware State,Mid-Eastern Athletic Conference,6,6,1.0,True,,2,0,6,0
-183,Denver,West Coast Conference,5,5,1.0,True,,1,0,5,0
-184,Detroit Mercy,Horizon League,7,7,1.0,True,,0,0,7,0
-189,Drake,Missouri Valley Conference,6,6,1.0,True,,1,0,6,0
-191,Drexel,Coastal Athletic Association,6,6,1.0,True,,3,0,6,0
-193,Duke,Atlantic Coast Conference,7,7,1.0,True,,3,0,7,0
-194,Duquesne,Atlantic 10 Conference,6,6,1.0,True,,1,0,6,0
-196,East Carolina,American Conference,7,7,1.0,True,,1,0,7,0
-198,East Tennessee State,Southern Conference,6,6,1.0,True,,1,0,6,0
-201,Eastern Illinois,Ohio Valley Conference,6,6,1.0,True,,2,0,6,0
-202,Eastern Kentucky,United Athletic Conference,5,5,1.0,True,,4,0,5,0
-204,Eastern Michigan,Mid-American Conference,6,6,1.0,True,,2,0,6,0
-207,Eastern Washington,Big Sky Conference,6,6,1.0,True,,3,0,6,0
-1068,Elon,Coastal Athletic Association,7,7,1.0,True,,0,0,7,0
-219,Evansville,Missouri Valley Conference,6,6,1.0,True,,0,0,6,0
-231,FIU,Conference USA,6,6,1.0,True,,2,0,6,0
-220,Fairfield,Metro Conference,6,6,1.0,True,,1,0,6,0
-222,Fairleigh Dickinson,Northeast Conference,6,6,1.0,True,,2,0,6,0
-235,Florida,Southeastern Conference,8,8,1.0,True,,2,0,8,0
-228,Florida A&M,Southwestern Athletic Conference,6,6,1.0,True,,1,0,6,0
-229,Florida Atlantic,American Conference,5,5,1.0,True,,1,0,5,0
-28755,Florida Gulf Coast,Atlantic Sun Conference,6,6,1.0,True,,2,0,6,0
-234,Florida St,Atlantic Coast Conference,7,7,1.0,True,,2,0,7,0
-236,Fordham,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-96,Fresno State,Pac-12 Conference,6,6,1.0,True,,1,0,6,0
-244,Furman,Southern Conference,7,7,1.0,True,,3,0,7,0
-1092,Gardner-Webb,Big South Conference,6,6,1.0,True,,1,0,6,0
-248,George Mason,Atlantic 10 Conference,7,7,1.0,True,,0,0,7,0
-249,George Washington,Atlantic 10 Conference,7,7,1.0,True,,2,0,7,0
-251,Georgetown,Big East Conference,8,8,1.0,True,,2,0,8,0
-257,Georgia,Southeastern Conference,8,8,1.0,True,,3,0,8,0
-253,Georgia Southern,Sun Belt Conference,8,8,1.0,True,,0,0,8,0
-254,Georgia State,Sun Belt Conference,7,7,1.0,True,,2,0,7,0
-255,Georgia Tech,Atlantic Coast Conference,7,7,1.0,True,,2,0,7,0
-260,Gonzaga,Pac-12 Conference,5,6,0.8333333333333334,True,,2,1,6,0
-261,Grambling,Southwestern Athletic Conference,5,5,1.0,True,,1,0,5,0
-1104,Grand Canyon,Mountain West Conference,6,6,1.0,True,,1,0,6,0
-794,Green Bay,Horizon League,6,6,1.0,True,,3,0,6,0
-270,Hampton,Coastal Athletic Association,5,5,1.0,True,,1,0,5,0
-275,Harvard,Ivy League,6,6,1.0,True,,0,0,6,0
-277,Hawaii,Mountain West Conference,5,5,1.0,True,,1,0,5,0
-19651,High Point,Big South Conference,6,7,0.8571428571428571,True,,1,1,7,0
-283,Hofstra,Coastal Athletic Association,5,5,1.0,True,,1,0,5,0
-285,Holy Cross,Patriot League,7,7,1.0,True,,0,0,7,0
-288,Houston,Big 12 Conference,7,7,1.0,True,,2,0,7,0
-287,Houston Christian,Southland Conference,4,4,1.0,False,fewer than 5 usable games,3,0,4,0
-290,Howard,Mid-Eastern Athletic Conference,6,6,1.0,True,,1,0,6,0
-2699,IUPUI,Horizon League,6,6,1.0,True,,1,0,6,0
+128,Central Florida,Big 12 Conference,9,9,1.0,True,,3,0,9,0
+129,Central Michigan,Mid-American Conference,7,7,1.0,True,,1,0,7,0
+48,Charleston Southern,Big South Conference,9,9,1.0,True,,1,0,9,0
+458,Charlotte,American Conference,9,9,1.0,True,,2,0,9,0
+693,Chattanooga,Southern Conference,8,8,1.0,True,,1,0,8,0
+136,Chicago State,Northeast Conference,11,11,1.0,True,,1,0,11,0
+140,Cincinnati,Big 12 Conference,9,9,1.0,True,,2,0,9,0
+147,Clemson,Atlantic Coast Conference,9,10,0.9,True,,2,1,10,0
+148,Cleveland State,Horizon League,7,7,1.0,True,,2,0,7,0
+149,Coastal Carolina,Sun Belt Conference,8,8,1.0,True,,1,0,8,0
+153,Colgate,Patriot League,7,7,1.0,True,,2,0,7,0
+1014,College of Charleston,Coastal Athletic Association,7,7,1.0,True,,2,0,7,0
+157,Colorado,Big 12 Conference,8,9,0.8888888888888888,True,,1,1,9,0
+156,Colorado St.,Pac-12 Conference,9,10,0.9,True,,1,1,10,0
+158,Columbia,Ivy League,8,8,1.0,True,,1,0,8,0
+165,Coppin State,Mid-Eastern Athletic Conference,7,7,1.0,True,,2,0,7,0
+167,Cornell,Ivy League,7,7,1.0,True,,2,0,7,0
+169,Creighton,Big East Conference,8,8,1.0,True,,3,0,8,0
+172,Dartmouth,Ivy League,7,7,1.0,True,,3,0,7,0
+173,Davidson,Atlantic 10 Conference,9,9,1.0,True,,0,0,9,0
+175,Dayton,Atlantic 10 Conference,9,9,1.0,True,,1,0,9,0
+176,DePaul,Big East Conference,8,8,1.0,True,,2,0,8,0
+180,Delaware,Conference USA,7,7,1.0,True,,2,0,7,0
+178,Delaware State,Mid-Eastern Athletic Conference,7,7,1.0,True,,2,0,7,0
+183,Denver,West Coast Conference,7,7,1.0,True,,1,0,7,0
+184,Detroit Mercy,Horizon League,8,8,1.0,True,,0,0,8,0
+189,Drake,Missouri Valley Conference,8,8,1.0,True,,1,0,8,0
+191,Drexel,Coastal Athletic Association,8,8,1.0,True,,3,0,8,0
+193,Duke,Atlantic Coast Conference,8,8,1.0,True,,3,0,8,0
+194,Duquesne,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
+196,East Carolina,American Conference,8,8,1.0,True,,1,0,8,0
+198,East Tennessee State,Southern Conference,7,7,1.0,True,,2,0,7,0
+201,Eastern Illinois,Ohio Valley Conference,8,8,1.0,True,,2,0,8,0
+202,Eastern Kentucky,United Athletic Conference,6,6,1.0,True,,4,0,6,0
+204,Eastern Michigan,Mid-American Conference,7,7,1.0,True,,2,0,7,0
+207,Eastern Washington,Big Sky Conference,7,7,1.0,True,,3,0,7,0
+1068,Elon,Coastal Athletic Association,8,8,1.0,True,,0,0,8,0
+219,Evansville,Missouri Valley Conference,7,7,1.0,True,,0,0,7,0
+231,FIU,Conference USA,7,7,1.0,True,,2,0,7,0
+220,Fairfield,Metro Conference,6,6,1.0,True,,2,0,6,0
+222,Fairleigh Dickinson,Northeast Conference,7,7,1.0,True,,2,0,7,0
+235,Florida,Southeastern Conference,9,9,1.0,True,,2,0,9,0
+228,Florida A&M,Southwestern Athletic Conference,7,7,1.0,True,,1,0,7,0
+229,Florida Atlantic,American Conference,7,7,1.0,True,,1,0,7,0
+28755,Florida Gulf Coast,Atlantic Sun Conference,7,7,1.0,True,,2,0,7,0
+234,Florida St,Atlantic Coast Conference,9,9,1.0,True,,2,0,9,0
+236,Fordham,Atlantic 10 Conference,9,9,1.0,True,,1,0,9,0
+96,Fresno State,Pac-12 Conference,8,8,1.0,True,,1,0,8,0
+244,Furman,Southern Conference,8,8,1.0,True,,3,0,8,0
+1092,Gardner-Webb,Big South Conference,7,7,1.0,True,,2,0,7,0
+248,George Mason,Atlantic 10 Conference,9,9,1.0,True,,0,0,9,0
+249,George Washington,Atlantic 10 Conference,8,8,1.0,True,,2,0,8,0
+251,Georgetown,Big East Conference,9,9,1.0,True,,2,0,9,0
+257,Georgia,Southeastern Conference,9,9,1.0,True,,3,0,9,0
+253,Georgia Southern,Sun Belt Conference,10,10,1.0,True,,0,0,10,0
+254,Georgia State,Sun Belt Conference,8,8,1.0,True,,2,0,8,0
+255,Georgia Tech,Atlantic Coast Conference,9,9,1.0,True,,2,0,9,0
+260,Gonzaga,Pac-12 Conference,6,7,0.8571428571428571,True,,3,1,7,0
+261,Grambling,Southwestern Athletic Conference,6,6,1.0,True,,1,0,6,0
+1104,Grand Canyon,Mountain West Conference,8,8,1.0,True,,1,0,8,0
+794,Green Bay,Horizon League,7,7,1.0,True,,3,0,7,0
+270,Hampton,Coastal Athletic Association,7,7,1.0,True,,1,0,7,0
+275,Harvard,Ivy League,8,8,1.0,True,,0,0,8,0
+277,Hawaii,Mountain West Conference,6,6,1.0,True,,1,0,6,0
+19651,High Point,Big South Conference,8,9,0.8888888888888888,True,,1,1,9,0
+283,Hofstra,Coastal Athletic Association,8,8,1.0,True,,1,0,8,0
+285,Holy Cross,Patriot League,9,9,1.0,True,,0,0,9,0
+288,Houston,Big 12 Conference,9,9,1.0,True,,2,0,9,0
+287,Houston Christian,Southland Conference,6,6,1.0,True,,3,0,6,0
+290,Howard,Mid-Eastern Athletic Conference,7,7,1.0,True,,1,0,7,0
+2699,IUPUI,Horizon League,8,8,1.0,True,,1,0,8,0
 295,Idaho,Big Sky Conference,5,5,1.0,True,,4,0,5,0
-294,Idaho St.,Big Sky Conference,6,6,1.0,True,,0,0,6,0
+294,Idaho St.,Big Sky Conference,6,6,1.0,True,,1,0,6,0
 301,Illinois,Big Ten Conference,8,8,1.0,True,,3,0,8,0
-299,Illinois State,Missouri Valley Conference,6,6,1.0,True,,3,0,6,0
-302,Illinois-Chicago,Missouri Valley Conference,6,6,1.0,True,,2,0,6,0
-2743,Incarnate Word,Southland Conference,6,6,1.0,True,,3,0,6,0
-306,Indiana,Big Ten Conference,8,8,1.0,True,,3,0,8,0
-305,Indiana State,Missouri Valley Conference,6,6,1.0,True,,1,0,6,0
-310,Iona,Metro Conference,8,8,1.0,True,,0,0,8,0
-312,Iowa,Big Ten Conference,6,6,1.0,True,,1,0,6,0
-311,Iowa State,Big 12 Conference,7,7,1.0,True,,2,0,7,0
-314,Jackson St.,Southwestern Athletic Conference,7,7,1.0,True,,0,0,7,0
-316,Jacksonville,Atlantic Sun Conference,6,6,1.0,True,,1,0,6,0
-315,Jacksonville St.,Conference USA,7,7,1.0,True,,2,0,7,0
-317,James Madison,Sun Belt Conference,6,6,1.0,True,,1,0,6,0
-328,Kansas,Big 12 Conference,8,8,1.0,True,,3,0,8,0
-2707,Kansas City,Summit League,7,7,1.0,True,,1,0,7,0
+299,Illinois State,Missouri Valley Conference,7,7,1.0,True,,3,0,7,0
+302,Illinois-Chicago,Missouri Valley Conference,8,8,1.0,True,,2,0,8,0
+2743,Incarnate Word,Southland Conference,7,7,1.0,True,,3,0,7,0
+306,Indiana,Big Ten Conference,9,9,1.0,True,,3,0,9,0
+305,Indiana State,Missouri Valley Conference,7,7,1.0,True,,2,0,7,0
+310,Iona,Metro Conference,9,9,1.0,True,,0,0,9,0
+312,Iowa,Big Ten Conference,8,8,1.0,True,,1,0,8,0
+311,Iowa State,Big 12 Conference,8,8,1.0,True,,2,0,8,0
+314,Jackson St.,Southwestern Athletic Conference,8,8,1.0,True,,0,0,8,0
+316,Jacksonville,Atlantic Sun Conference,7,7,1.0,True,,2,0,7,0
+315,Jacksonville St.,Conference USA,9,9,1.0,True,,2,0,9,0
+317,James Madison,Sun Belt Conference,7,7,1.0,True,,1,0,7,0
+328,Kansas,Big 12 Conference,9,9,1.0,True,,3,0,9,0
+2707,Kansas City,Summit League,8,8,1.0,True,,2,0,8,0
 327,Kansas State,Big 12 Conference,7,8,0.875,True,,3,1,8,0
-1157,Kennesaw State,Conference USA,6,6,1.0,True,,2,0,6,0
-331,Kent State,Mid-American Conference,5,5,1.0,True,,2,0,5,0
-334,Kentucky,Southeastern Conference,7,7,1.0,True,,3,0,7,0
-365,LSU,Southeastern Conference,8,8,1.0,True,,2,0,8,0
-340,LaSalle,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-342,Lafayette,Patriot League,6,6,1.0,True,,3,0,6,0
-346,Lamar,Southland Conference,4,4,1.0,False,fewer than 5 usable games,2,0,4,0
-349,Le Moyne,Northeast Conference,6,6,1.0,True,,2,0,6,0
-352,Lehigh,Patriot League,7,7,1.0,True,,1,0,7,0
-355,Liberty,Conference USA,6,7,0.8571428571428571,True,,2,1,7,0
-30136,Lindenwood (MO),Ohio Valley Conference,6,6,1.0,True,,3,0,6,0
-28600,Lipscomb,Atlantic Sun Conference,8,8,1.0,True,,1,0,8,0
+1157,Kennesaw State,Conference USA,7,7,1.0,True,,2,0,7,0
+331,Kent State,Mid-American Conference,6,6,1.0,True,,3,0,6,0
+334,Kentucky,Southeastern Conference,8,8,1.0,True,,3,0,8,0
+365,LSU,Southeastern Conference,9,9,1.0,True,,2,0,9,0
+340,LaSalle,Atlantic 10 Conference,8,8,1.0,True,,1,0,8,0
+342,Lafayette,Patriot League,8,8,1.0,True,,3,0,8,0
+346,Lamar,Southland Conference,5,5,1.0,True,,2,0,5,0
+349,Le Moyne,Northeast Conference,8,8,1.0,True,,2,0,8,0
+352,Lehigh,Patriot League,8,8,1.0,True,,2,0,8,0
+355,Liberty,Conference USA,7,8,0.875,True,,2,1,8,0
+30136,Lindenwood (MO),Ohio Valley Conference,7,7,1.0,True,,3,0,7,0
+28600,Lipscomb,Atlantic Sun Conference,10,10,1.0,True,,1,0,10,0
 99,Long Beach State,Big West Conference,7,7,1.0,True,,1,0,7,0
-361,Long Island,Northeast Conference,8,8,1.0,True,,0,0,8,0
-363,Longwood,Big South Conference,6,6,1.0,True,,2,0,6,0
-671,Louisiana,Sun Belt Conference,5,5,1.0,True,,2,0,5,0
-498,Louisiana Monroe,Sun Belt Conference,7,7,1.0,True,,2,0,7,0
-366,Louisiana Tech,Sun Belt Conference,7,7,1.0,True,,1,0,7,0
-367,Louisville,Atlantic Coast Conference,7,7,1.0,True,,1,0,7,0
-370,Loyola Marymount,West Coast Conference,7,7,1.0,True,,3,0,7,0
-371,Loyola-Chicago,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-369,Loyola-Maryland,Patriot League,6,6,1.0,True,,1,0,6,0
-380,Maine,America East Conference,8,8,1.0,True,,0,0,8,0
-381,Manhattan,Metro Conference,7,7,1.0,True,,1,0,7,0
-386,Marist,Metro Conference,6,6,1.0,True,,0,0,6,0
-387,Marquette,Big East Conference,8,8,1.0,True,,1,0,8,0
-388,Marshall,Sun Belt Conference,7,7,1.0,True,,0,0,7,0
-392,Maryland,Big Ten Conference,7,7,1.0,True,,3,0,8,1
-393,Maryland-Eastern Shore,Mid-Eastern Athletic Conference,7,7,1.0,True,,2,0,7,0
-400,Massachusetts,Mid-American Conference,5,5,1.0,True,,0,0,5,0
-402,McNeese State,Southland Conference,4,4,1.0,False,fewer than 5 usable games,1,0,4,0
-404,Memphis,American Conference,7,7,1.0,True,,2,0,7,0
-406,Mercer,Southern Conference,7,7,1.0,True,,1,0,7,0
-408,Mercyhurst,Northeast Conference,7,7,1.0,True,,3,0,7,0
-410,Merrimack,Metro Conference,6,6,1.0,True,,0,0,6,0
-415,Miami,Atlantic Coast Conference,9,9,1.0,True,,1,0,9,0
-414,Miami Ohio,Mid-American Conference,5,5,1.0,True,,1,0,5,0
-418,Michigan,Big Ten Conference,8,8,1.0,True,,4,0,8,0
-416,Michigan State,Big Ten Conference,7,7,1.0,True,,3,0,7,0
-419,Middle Tennessee,Conference USA,7,7,1.0,True,,1,0,7,0
-797,Milwaukee,Horizon League,6,6,1.0,True,,1,0,6,0
-428,Minnesota,Big Ten Conference,7,7,1.0,True,,2,0,7,0
-433,Mississippi,Southeastern Conference,7,7,1.0,True,,2,0,7,0
-430,Mississippi State,Southeastern Conference,8,8,1.0,True,,2,0,8,0
-432,Mississippi Valley State,Southwestern Athletic Conference,6,6,1.0,True,,0,0,6,0
-434,Missouri,Southeastern Conference,8,8,1.0,True,,2,0,8,0
-669,Missouri St.,Conference USA,3,3,1.0,False,fewer than 5 usable games,3,0,3,0
-439,Monmouth,Coastal Athletic Association,6,6,1.0,True,,1,0,6,0
-441,Montana,Big Sky Conference,4,4,1.0,False,fewer than 5 usable games,2,0,4,0
-440,Montana State,Big Sky Conference,6,6,1.0,True,,1,0,6,0
-444,Morehead State,Ohio Valley Conference,5,5,1.0,True,,2,0,5,0
-446,Morgan St.,Mid-Eastern Athletic Conference,6,6,1.0,True,,2,0,6,0
-450,Mount St. Mary's,Metro Conference,6,6,1.0,True,,0,0,6,0
-454,Murray State,Missouri Valley Conference,7,7,1.0,True,,2,0,7,0
-488,N.C. A&T,Coastal Athletic Association,5,5,1.0,True,,2,0,5,0
-490,NC State,Atlantic Coast Conference,7,7,1.0,True,,2,0,7,0
-726,Navy,Patriot League,8,8,1.0,True,,2,0,8,0
-463,Nebraska,Big Ten Conference,7,7,1.0,True,,3,0,7,0
-466,Nevada,Mountain West Conference,7,7,1.0,True,,1,0,7,0
-469,New Hampshire,America East Conference,7,7,1.0,True,,1,0,7,0
-470,New Haven,Northeast Conference,6,6,1.0,True,,1,0,6,0
-471,New Jersey Institute of Technology,America East Conference,9,9,1.0,True,,0,0,9,0
-473,New Mexico,Mountain West Conference,6,6,1.0,True,,3,0,6,0
-472,New Mexico State,Conference USA,6,6,1.0,True,,1,0,6,0
-474,New Orleans,Southland Conference,4,4,1.0,False,fewer than 5 usable games,2,0,4,0
-482,Niagara,Metro Conference,6,6,1.0,True,,1,0,6,0
-483,Nicholls State,Southland Conference,6,6,1.0,True,,1,0,6,0
-485,Norfolk State,Mid-Eastern Athletic Conference,6,6,1.0,True,,2,0,6,0
-487,North Alabama,United Athletic Conference,4,4,1.0,False,fewer than 5 usable games,4,0,4,0
-457,North Carolina,Atlantic Coast Conference,7,7,1.0,True,,3,0,7,0
-489,North Carolina Central,Mid-Eastern Athletic Conference,5,5,1.0,True,,2,0,5,0
-494,North Dakota,Summit League,7,7,1.0,True,,1,0,7,0
-493,North Dakota State,Summit League,7,7,1.0,True,,3,0,7,0
-2711,North Florida,Atlantic Sun Conference,6,6,1.0,True,,3,0,6,0
-497,North Texas,American Conference,6,6,1.0,True,,3,0,6,0
-500,Northeastern,Coastal Athletic Association,8,8,1.0,True,,0,0,8,0
-501,Northern Arizona,Big Sky Conference,5,5,1.0,True,,1,0,5,0
-502,Northern Colorado,Big Sky Conference,5,5,1.0,True,,3,0,5,0
-503,Northern Illinois,Horizon League,7,7,1.0,True,,1,0,7,0
-504,Northern Iowa,Missouri Valley Conference,7,7,1.0,True,,1,0,7,0
-505,Northern Kentucky,Horizon League,7,7,1.0,True,,1,0,7,0
-509,Northwestern,Big Ten Conference,8,8,1.0,True,,2,0,8,0
-508,Northwestern State,Southland Conference,6,6,1.0,True,,2,0,6,0
-513,Notre Dame,Atlantic Coast Conference,8,8,1.0,True,,2,0,8,0
-514,Oakland,Horizon League,9,9,1.0,True,,1,0,9,0
-519,Ohio,Mid-American Conference,6,6,1.0,True,,0,0,6,0
-518,Ohio State,Big Ten Conference,7,7,1.0,True,,1,0,7,0
-522,Oklahoma,Southeastern Conference,7,7,1.0,True,,0,0,7,0
-521,Oklahoma State,Big 12 Conference,7,7,1.0,True,,3,0,7,0
-523,Old Dominion,Sun Belt Conference,7,7,1.0,True,,3,0,7,0
-464,Omaha,Summit League,6,6,1.0,True,,3,0,6,0
+361,Long Island,Northeast Conference,9,9,1.0,True,,0,0,9,0
+363,Longwood,Big South Conference,8,8,1.0,True,,2,0,8,0
+671,Louisiana,Sun Belt Conference,6,6,1.0,True,,2,0,6,0
+498,Louisiana Monroe,Sun Belt Conference,9,9,1.0,True,,2,0,9,0
+366,Louisiana Tech,Sun Belt Conference,8,8,1.0,True,,1,0,8,0
+367,Louisville,Atlantic Coast Conference,8,8,1.0,True,,2,0,8,0
+370,Loyola Marymount,West Coast Conference,8,8,1.0,True,,3,0,8,0
+371,Loyola-Chicago,Atlantic 10 Conference,8,8,1.0,True,,1,0,8,0
+369,Loyola-Maryland,Patriot League,7,7,1.0,True,,2,0,7,0
+380,Maine,America East Conference,10,10,1.0,True,,1,0,10,0
+381,Manhattan,Metro Conference,9,9,1.0,True,,1,0,9,0
+386,Marist,Metro Conference,7,7,1.0,True,,0,0,7,0
+387,Marquette,Big East Conference,9,9,1.0,True,,1,0,9,0
+388,Marshall,Sun Belt Conference,9,9,1.0,True,,0,0,9,0
+392,Maryland,Big Ten Conference,8,8,1.0,True,,3,0,9,1
+393,Maryland-Eastern Shore,Mid-Eastern Athletic Conference,9,9,1.0,True,,2,0,9,0
+400,Massachusetts,Mid-American Conference,7,7,1.0,True,,0,0,7,0
+402,McNeese State,Southland Conference,4,4,1.0,False,fewer than 5 usable games,2,0,4,0
+404,Memphis,American Conference,9,9,1.0,True,,2,0,9,0
+406,Mercer,Southern Conference,8,8,1.0,True,,2,0,8,0
+408,Mercyhurst,Northeast Conference,8,8,1.0,True,,3,0,8,0
+410,Merrimack,Metro Conference,8,8,1.0,True,,0,0,8,0
+415,Miami,Atlantic Coast Conference,10,10,1.0,True,,1,0,10,0
+414,Miami Ohio,Mid-American Conference,6,6,1.0,True,,1,0,6,0
+418,Michigan,Big Ten Conference,9,9,1.0,True,,4,0,9,0
+416,Michigan State,Big Ten Conference,8,8,1.0,True,,3,0,8,0
+419,Middle Tennessee,Conference USA,8,8,1.0,True,,2,0,8,0
+797,Milwaukee,Horizon League,7,7,1.0,True,,1,0,7,0
+428,Minnesota,Big Ten Conference,9,9,1.0,True,,2,0,9,0
+433,Mississippi,Southeastern Conference,8,8,1.0,True,,2,0,8,0
+430,Mississippi State,Southeastern Conference,9,9,1.0,True,,2,0,9,0
+432,Mississippi Valley State,Southwestern Athletic Conference,7,7,1.0,True,,0,0,7,0
+434,Missouri,Southeastern Conference,9,9,1.0,True,,2,0,9,0
+669,Missouri St.,Conference USA,4,4,1.0,False,fewer than 5 usable games,3,0,4,0
+439,Monmouth,Coastal Athletic Association,8,8,1.0,True,,1,0,8,0
+441,Montana,Big Sky Conference,5,5,1.0,True,,2,0,5,0
+440,Montana State,Big Sky Conference,7,7,1.0,True,,1,0,7,0
+444,Morehead State,Ohio Valley Conference,8,8,1.0,True,,2,0,8,0
+446,Morgan St.,Mid-Eastern Athletic Conference,7,7,1.0,True,,2,0,7,0
+450,Mount St. Mary's,Metro Conference,7,7,1.0,True,,0,0,7,0
+454,Murray State,Missouri Valley Conference,9,9,1.0,True,,2,0,9,0
+488,N.C. A&T,Coastal Athletic Association,5,5,1.0,True,,3,0,5,0
+490,NC State,Atlantic Coast Conference,9,9,1.0,True,,2,0,9,0
+726,Navy,Patriot League,9,9,1.0,True,,3,0,9,0
+463,Nebraska,Big Ten Conference,8,8,1.0,True,,3,0,8,0
+466,Nevada,Mountain West Conference,8,8,1.0,True,,2,0,8,0
+469,New Hampshire,America East Conference,9,9,1.0,True,,1,0,9,0
+470,New Haven,Northeast Conference,7,7,1.0,True,,2,0,7,0
+471,New Jersey Institute of Technology,America East Conference,11,11,1.0,True,,0,0,11,0
+473,New Mexico,Mountain West Conference,7,7,1.0,True,,3,0,7,0
+472,New Mexico State,Conference USA,7,7,1.0,True,,1,0,7,0
+474,New Orleans,Southland Conference,6,6,1.0,True,,2,0,6,0
+482,Niagara,Metro Conference,8,8,1.0,True,,1,0,8,0
+483,Nicholls State,Southland Conference,7,7,1.0,True,,1,0,7,0
+485,Norfolk State,Mid-Eastern Athletic Conference,8,8,1.0,True,,2,0,8,0
+487,North Alabama,United Athletic Conference,5,5,1.0,True,,4,0,5,0
+457,North Carolina,Atlantic Coast Conference,8,8,1.0,True,,3,0,8,0
+489,North Carolina Central,Mid-Eastern Athletic Conference,6,6,1.0,True,,3,0,6,0
+494,North Dakota,Summit League,8,8,1.0,True,,2,0,8,0
+493,North Dakota State,Summit League,9,9,1.0,True,,3,0,9,0
+2711,North Florida,Atlantic Sun Conference,7,7,1.0,True,,3,0,7,0
+497,North Texas,American Conference,7,7,1.0,True,,3,0,7,0
+500,Northeastern,Coastal Athletic Association,9,9,1.0,True,,0,0,9,0
+501,Northern Arizona,Big Sky Conference,6,6,1.0,True,,1,0,6,0
+502,Northern Colorado,Big Sky Conference,6,6,1.0,True,,3,0,6,0
+503,Northern Illinois,Horizon League,8,8,1.0,True,,1,0,8,0
+504,Northern Iowa,Missouri Valley Conference,9,9,1.0,True,,1,0,9,0
+505,Northern Kentucky,Horizon League,8,8,1.0,True,,1,0,8,0
+509,Northwestern,Big Ten Conference,9,9,1.0,True,,2,0,9,0
+508,Northwestern State,Southland Conference,6,6,1.0,True,,3,0,6,0
+513,Notre Dame,Atlantic Coast Conference,10,10,1.0,True,,2,0,10,0
+514,Oakland,Horizon League,10,10,1.0,True,,1,0,10,0
+519,Ohio,Mid-American Conference,7,7,1.0,True,,0,0,7,0
+518,Ohio State,Big Ten Conference,9,9,1.0,True,,1,0,9,0
+522,Oklahoma,Southeastern Conference,8,8,1.0,True,,0,0,8,0
+521,Oklahoma State,Big 12 Conference,9,9,1.0,True,,3,0,9,0
+523,Old Dominion,Sun Belt Conference,8,8,1.0,True,,3,0,8,0
+464,Omaha,Summit League,7,7,1.0,True,,4,0,7,0
 527,Oral Roberts,Summit League,6,6,1.0,True,,2,0,6,0
-529,Oregon,Big Ten Conference,7,7,1.0,True,,3,0,7,0
-528,Oregon State,Pac-12 Conference,8,8,1.0,True,,1,0,8,0
-534,Pacific,West Coast Conference,7,7,1.0,True,,2,0,7,0
-539,Penn State,Big Ten Conference,8,8,1.0,True,,2,0,8,0
-540,Pennsylvania,Ivy League,7,7,1.0,True,,1,0,7,0
-541,Pepperdine,West Coast Conference,5,5,1.0,True,,3,0,5,0
-545,Pittsburgh,Atlantic Coast Conference,8,8,1.0,True,,1,0,8,0
-551,Portland,West Coast Conference,6,6,1.0,True,,2,0,6,0
-550,Portland State,Big Sky Conference,6,6,1.0,True,,2,0,6,0
-553,Prairie View A&M,Southwestern Athletic Conference,5,5,1.0,True,,2,0,5,0
-1320,Presbyterian College,Big South Conference,6,6,1.0,True,,2,0,6,0
-554,Princeton,Ivy League,7,7,1.0,True,,1,0,7,0
-556,Providence,Big East Conference,8,8,1.0,True,,2,0,8,0
-559,Purdue,Big Ten Conference,8,8,1.0,True,,3,0,8,0
-308,Purdue-Fort Wayne,Horizon League,5,5,1.0,True,,4,0,5,0
-11504,Queens (NC),Atlantic Sun Conference,6,7,0.8571428571428571,True,,2,1,7,0
-562,Quinnipiac,Metro Conference,6,6,1.0,True,,2,0,6,0
-563,Radford,Big South Conference,6,6,1.0,True,,1,0,6,0
-572,Rhode Island,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-574,Rice,American Conference,7,7,1.0,True,,1,0,7,0
-575,Richmond,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-576,Rider,Metro Conference,7,7,1.0,True,,2,0,7,0
-579,Robert Morris,Horizon League,6,6,1.0,True,,1,0,6,0
-587,Rutgers,Big Ten Conference,7,7,1.0,True,,1,0,7,0
-660,SIUE,Ohio Valley Conference,5,5,1.0,True,,3,0,5,0
+529,Oregon,Big Ten Conference,8,8,1.0,True,,3,0,8,0
+528,Oregon State,Pac-12 Conference,9,9,1.0,True,,1,0,9,0
+534,Pacific,West Coast Conference,8,8,1.0,True,,2,0,8,0
+539,Penn State,Big Ten Conference,9,9,1.0,True,,2,0,9,0
+540,Pennsylvania,Ivy League,8,8,1.0,True,,2,0,8,0
+541,Pepperdine,West Coast Conference,7,7,1.0,True,,3,0,7,0
+545,Pittsburgh,Atlantic Coast Conference,9,9,1.0,True,,1,0,9,0
+551,Portland,West Coast Conference,8,8,1.0,True,,2,0,8,0
+550,Portland State,Big Sky Conference,7,7,1.0,True,,2,0,7,0
+553,Prairie View A&M,Southwestern Athletic Conference,6,6,1.0,True,,2,0,6,0
+1320,Presbyterian College,Big South Conference,7,7,1.0,True,,2,0,7,0
+554,Princeton,Ivy League,8,8,1.0,True,,1,0,8,0
+556,Providence,Big East Conference,9,9,1.0,True,,2,0,9,0
+559,Purdue,Big Ten Conference,9,9,1.0,True,,3,0,9,0
+308,Purdue-Fort Wayne,Horizon League,7,7,1.0,True,,4,0,7,0
+11504,Queens (NC),Atlantic Sun Conference,8,9,0.8888888888888888,True,,2,1,9,0
+562,Quinnipiac,Metro Conference,7,7,1.0,True,,2,0,7,0
+563,Radford,Big South Conference,8,8,1.0,True,,1,0,8,0
+572,Rhode Island,Atlantic 10 Conference,8,8,1.0,True,,1,0,8,0
+574,Rice,American Conference,8,8,1.0,True,,1,0,8,0
+575,Richmond,Atlantic 10 Conference,9,9,1.0,True,,1,0,9,0
+576,Rider,Metro Conference,9,9,1.0,True,,2,0,9,0
+579,Robert Morris,Horizon League,8,8,1.0,True,,1,0,8,0
+587,Rutgers,Big Ten Conference,8,8,1.0,True,,1,0,8,0
+660,SIUE,Ohio Valley Conference,7,7,1.0,True,,3,0,7,0
 102,Sacramento State,Big West Conference,4,4,1.0,False,fewer than 5 usable games,1,0,4,0
-590,Sacred Heart,Metro Conference,5,5,1.0,True,,2,0,5,0
-606,Saint Joseph's (PA),Atlantic 10 Conference,6,6,1.0,True,,1,0,6,0
-609,Saint Louis,Atlantic 10 Conference,7,8,0.875,True,,1,1,8,0
-610,Saint Mary's (CA),West Coast Conference,8,8,1.0,True,,2,0,8,0
-617,Saint Peter's,Metro Conference,7,7,1.0,True,,0,0,7,0
-624,Sam Houston State,Conference USA,6,6,1.0,True,,1,0,6,0
-625,Samford,Southern Conference,5,5,1.0,True,,4,0,5,0
-627,San Diego,West Coast Conference,6,6,1.0,True,,3,0,6,0
-626,San Diego State,Pac-12 Conference,7,7,1.0,True,,3,0,7,0
-629,San Francisco,West Coast Conference,7,7,1.0,True,,1,0,7,0
-630,San Jose State,Mountain West Conference,7,7,1.0,True,,2,0,7,0
-631,Santa Clara,West Coast Conference,8,8,1.0,True,,1,0,8,0
-1356,Seattle,West Coast Conference,8,8,1.0,True,,1,0,8,0
-635,Seton Hall,Big East Conference,7,7,1.0,True,,1,0,7,0
-639,Siena,Metro Conference,7,7,1.0,True,,1,0,7,0
-646,South Alabama,Sun Belt Conference,9,9,1.0,True,,2,0,9,0
-648,South Carolina,Southeastern Conference,7,7,1.0,True,,2,0,7,0
-647,South Carolina St.,Mid-Eastern Athletic Conference,6,6,1.0,True,,1,0,6,0
-650,South Dakota,Summit League,7,7,1.0,True,,3,0,7,0
-649,South Dakota State,Summit League,5,5,1.0,True,,2,0,5,0
-651,South Florida,American Conference,7,7,1.0,True,,1,0,7,0
-654,Southeast Missouri State,Ohio Valley Conference,5,5,1.0,True,,2,0,5,0
-655,Southeastern Louisiana,Southland Conference,7,7,1.0,True,,0,0,7,0
-665,Southern,Southwestern Athletic Conference,7,7,1.0,True,,1,0,7,0
-657,Southern Cal,Big Ten Conference,8,8,1.0,True,,3,0,8,0
-659,Southern Ill.,Missouri Valley Conference,6,6,1.0,True,,3,0,6,0
-661,Southern Ind.,Ohio Valley Conference,7,7,1.0,True,,2,0,7,0
-663,Southern Methodist,Atlantic Coast Conference,8,8,1.0,True,,1,0,8,0
-664,Southern Miss,Sun Belt Conference,7,7,1.0,True,,2,0,7,0
+590,Sacred Heart,Metro Conference,6,6,1.0,True,,2,0,6,0
+606,Saint Joseph's (PA),Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
+609,Saint Louis,Atlantic 10 Conference,9,10,0.9,True,,1,1,10,0
+610,Saint Mary's (CA),West Coast Conference,9,9,1.0,True,,2,0,9,0
+617,Saint Peter's,Metro Conference,8,8,1.0,True,,0,0,8,0
+624,Sam Houston State,Conference USA,6,6,1.0,True,,2,0,6,0
+625,Samford,Southern Conference,6,6,1.0,True,,5,0,6,0
+627,San Diego,West Coast Conference,8,8,1.0,True,,3,0,8,0
+626,San Diego State,Pac-12 Conference,8,8,1.0,True,,3,0,8,0
+629,San Francisco,West Coast Conference,9,9,1.0,True,,1,0,9,0
+630,San Jose State,Mountain West Conference,8,8,1.0,True,,2,0,8,0
+631,Santa Clara,West Coast Conference,10,10,1.0,True,,1,0,10,0
+1356,Seattle,West Coast Conference,9,9,1.0,True,,1,0,9,0
+635,Seton Hall,Big East Conference,8,8,1.0,True,,1,0,8,0
+639,Siena,Metro Conference,8,8,1.0,True,,1,0,8,0
+646,South Alabama,Sun Belt Conference,10,10,1.0,True,,2,0,10,0
+648,South Carolina,Southeastern Conference,8,8,1.0,True,,2,0,8,0
+647,South Carolina St.,Mid-Eastern Athletic Conference,8,8,1.0,True,,1,0,8,0
+650,South Dakota,Summit League,8,8,1.0,True,,3,0,8,0
+649,South Dakota State,Summit League,7,7,1.0,True,,2,0,7,0
+651,South Florida,American Conference,9,9,1.0,True,,1,0,9,0
+654,Southeast Missouri State,Ohio Valley Conference,7,7,1.0,True,,2,0,7,0
+655,Southeastern Louisiana,Southland Conference,8,8,1.0,True,,0,0,8,0
+665,Southern,Southwestern Athletic Conference,7,7,1.0,True,,2,0,7,0
+657,Southern Cal,Big Ten Conference,9,9,1.0,True,,3,0,9,0
+659,Southern Ill.,Missouri Valley Conference,7,7,1.0,True,,3,0,7,0
+661,Southern Ind.,Ohio Valley Conference,8,8,1.0,True,,2,0,8,0
+663,Southern Methodist,Atlantic Coast Conference,9,9,1.0,True,,1,0,9,0
+664,Southern Miss,Sun Belt Conference,9,9,1.0,True,,2,0,9,0
 667,Southern Utah,Big Sky Conference,6,6,1.0,True,,3,0,6,0
 596,St. Bonaventure,Atlantic 10 Conference,8,8,1.0,True,,1,0,8,0
-603,St. John's,Big East Conference,8,8,1.0,True,,3,0,8,0
-620,St. Thomas (MN),Summit League,9,9,1.0,True,,1,0,9,0
-674,Stanford,Atlantic Coast Conference,8,10,0.8,True,,2,2,10,0
-676,Stephen F. Austin,Southland Conference,5,5,1.0,True,,2,0,5,0
-678,Stetson,Atlantic Sun Conference,6,6,1.0,True,,2,0,6,0
-682,Stonehill,Northeast Conference,5,5,1.0,True,,2,0,5,0
-683,Stony Brook,Coastal Athletic Association,5,5,1.0,True,,2,0,5,0
-688,Syracuse,Atlantic Coast Conference,7,7,1.0,True,,4,0,7,0
-1395,Tarleton St.,United Athletic Conference,5,5,1.0,True,,2,0,5,0
-690,Temple,American Conference,7,7,1.0,True,,1,0,7,0
-694,Tennessee,Southeastern Conference,8,8,1.0,True,,2,0,8,0
-691,Tennessee St.,Ohio Valley Conference,3,3,1.0,False,fewer than 5 usable games,2,0,3,0
-692,Tennessee Tech,Southern Conference,7,7,1.0,True,,1,0,7,0
-199,Tex. A&M-Commerce,Southland Conference,6,6,1.0,True,,1,0,6,0
-703,Texas,Southeastern Conference,8,8,1.0,True,,1,0,8,0
-697,Texas A&M,Southeastern Conference,8,8,1.0,True,,1,0,8,0
+603,St. John's,Big East Conference,9,9,1.0,True,,3,0,9,0
+620,St. Thomas (MN),Summit League,10,10,1.0,True,,1,0,10,0
+674,Stanford,Atlantic Coast Conference,10,12,0.8333333333333334,True,,2,2,12,0
+676,Stephen F. Austin,Southland Conference,6,6,1.0,True,,2,0,6,0
+678,Stetson,Atlantic Sun Conference,6,6,1.0,True,,4,0,6,0
+682,Stonehill,Northeast Conference,7,7,1.0,True,,2,0,7,0
+683,Stony Brook,Coastal Athletic Association,6,6,1.0,True,,2,0,6,0
+688,Syracuse,Atlantic Coast Conference,8,8,1.0,True,,4,0,8,0
+1395,Tarleton St.,United Athletic Conference,6,6,1.0,True,,3,0,6,0
+690,Temple,American Conference,8,8,1.0,True,,1,0,8,0
+694,Tennessee,Southeastern Conference,9,9,1.0,True,,2,0,9,0
+691,Tennessee St.,Ohio Valley Conference,4,4,1.0,False,fewer than 5 usable games,2,0,4,0
+692,Tennessee Tech,Southern Conference,8,8,1.0,True,,1,0,8,0
+199,Tex. A&M-Commerce,Southland Conference,7,7,1.0,True,,1,0,7,0
+703,Texas,Southeastern Conference,9,9,1.0,True,,1,0,9,0
+697,Texas A&M,Southeastern Conference,9,9,1.0,True,,1,0,9,0
 698,Texas Christian,Big 12 Conference,8,8,1.0,True,,2,0,8,0
-699,Texas Southern,Southwestern Athletic Conference,6,6,1.0,True,,1,0,6,0
-670,Texas State,Pac-12 Conference,8,8,1.0,True,,1,0,8,0
-700,Texas Tech,Big 12 Conference,7,7,1.0,True,,1,0,7,0
-702,Texas-Arlington,United Athletic Conference,6,6,1.0,True,,2,0,6,0
-704,Texas-El Paso,Mountain West Conference,7,7,1.0,True,,0,0,7,0
-141,The Citadel,Southern Conference,5,5,1.0,True,,2,0,5,0
-709,Toledo,Mid-American Conference,6,6,1.0,True,,0,0,6,0
-711,Towson,Coastal Athletic Association,9,9,1.0,True,,0,0,9,0
-716,Troy,Sun Belt Conference,7,7,1.0,True,,1,0,7,0
-718,Tulane,American Conference,7,7,1.0,True,,1,0,7,0
-719,Tulsa,American Conference,6,6,1.0,True,,2,0,6,0
-9,UAB,American Conference,7,7,1.0,True,,2,0,7,0
-108,UC Davis,Mountain West Conference,7,7,1.0,True,,1,0,7,0
+699,Texas Southern,Southwestern Athletic Conference,8,8,1.0,True,,1,0,8,0
+670,Texas State,Pac-12 Conference,10,10,1.0,True,,1,0,10,0
+700,Texas Tech,Big 12 Conference,8,8,1.0,True,,1,0,8,0
+702,Texas-Arlington,United Athletic Conference,7,7,1.0,True,,2,0,7,0
+704,Texas-El Paso,Mountain West Conference,8,8,1.0,True,,0,0,8,0
+141,The Citadel,Southern Conference,7,7,1.0,True,,2,0,7,0
+709,Toledo,Mid-American Conference,8,8,1.0,True,,0,0,8,0
+711,Towson,Coastal Athletic Association,9,9,1.0,True,,1,0,9,0
+716,Troy,Sun Belt Conference,9,9,1.0,True,,1,0,9,0
+718,Tulane,American Conference,9,9,1.0,True,,1,0,9,0
+719,Tulsa,American Conference,7,7,1.0,True,,3,0,7,0
+9,UAB,American Conference,8,8,1.0,True,,2,0,8,0
+108,UC Davis,Mountain West Conference,8,8,1.0,True,,1,0,8,0
 109,UC Irvine,Big West Conference,5,5,1.0,True,,4,0,5,0
-111,UC Riverside,Big West Conference,5,5,1.0,True,,1,0,5,0
-112,UC San Diego,Big West Conference,5,5,1.0,True,,2,0,5,0
+111,UC Riverside,Big West Conference,5,5,1.0,True,,2,0,5,0
+112,UC San Diego,Big West Conference,6,6,1.0,True,,3,0,6,0
 104,UC Santa Barbara,Big West Conference,5,5,1.0,True,,3,0,5,0
-110,UCLA,Big Ten Conference,8,8,1.0,True,,2,0,8,0
-164,UConn,Big East Conference,6,6,1.0,True,,3,0,6,0
-391,UMBC,America East Conference,8,8,1.0,True,,2,0,8,0
-368,UMass Lowell,America East Conference,6,6,1.0,True,,1,0,6,0
-456,UNC Asheville,Big South Conference,7,7,1.0,True,,1,0,7,0
-459,UNC Greensboro,Southern Conference,6,6,1.0,True,,2,0,6,0
-460,UNCW,Coastal Athletic Association,6,6,1.0,True,,2,0,6,0
-465,UNLV,Mountain West Conference,8,8,1.0,True,,3,0,8,0
-10411,USC Upstate,Big South Conference,7,7,1.0,True,,2,0,7,0
-695,UT Martin,Ohio Valley Conference,6,6,1.0,True,,2,0,6,0
+110,UCLA,Big Ten Conference,9,9,1.0,True,,2,0,9,0
+164,UConn,Big East Conference,7,7,1.0,True,,3,0,7,0
+391,UMBC,America East Conference,9,9,1.0,True,,2,0,9,0
+368,UMass Lowell,America East Conference,9,9,1.0,True,,1,0,9,0
+456,UNC Asheville,Big South Conference,9,9,1.0,True,,1,0,9,0
+459,UNC Greensboro,Southern Conference,7,7,1.0,True,,2,0,7,0
+460,UNCW,Coastal Athletic Association,8,8,1.0,True,,2,0,8,0
+465,UNLV,Mountain West Conference,9,9,1.0,True,,3,0,9,0
+10411,USC Upstate,Big South Conference,9,9,1.0,True,,2,0,9,0
+695,UT Martin,Ohio Valley Conference,7,7,1.0,True,,3,0,7,0
 536,UT-Rio Grande Valley,Southland Conference,5,5,1.0,True,,2,0,5,0
-706,UT-San Antonio,American Conference,7,7,1.0,True,,1,0,7,0
-732,Utah,Big 12 Conference,6,6,1.0,True,,3,0,6,0
-731,Utah St.,Pac-12 Conference,7,7,1.0,True,,1,0,7,0
-30095,Utah Tech,Big Sky Conference,5,5,1.0,True,,2,0,5,0
-30024,Utah Valley,Big West Conference,5,5,1.0,True,,1,0,5,0
-741,VMI,Southern Conference,6,6,1.0,True,,2,0,6,0
-735,Valparaiso,Missouri Valley Conference,5,5,1.0,True,,1,0,5,0
-736,Vanderbilt,Southeastern Conference,8,8,1.0,True,,1,0,8,0
-738,Vermont,America East Conference,8,8,1.0,True,,1,0,8,0
-739,Villanova,Big East Conference,8,8,1.0,True,,1,0,8,0
-746,Virginia,Atlantic Coast Conference,9,9,1.0,True,,1,0,9,0
+706,UT-San Antonio,American Conference,8,8,1.0,True,,1,0,8,0
+732,Utah,Big 12 Conference,7,7,1.0,True,,3,0,7,0
+731,Utah St.,Pac-12 Conference,8,8,1.0,True,,1,0,8,0
+30095,Utah Tech,Big Sky Conference,6,6,1.0,True,,2,0,6,0
+30024,Utah Valley,Big West Conference,6,6,1.0,True,,1,0,6,0
+741,VMI,Southern Conference,8,8,1.0,True,,2,0,8,0
+735,Valparaiso,Missouri Valley Conference,7,7,1.0,True,,1,0,7,0
+736,Vanderbilt,Southeastern Conference,9,9,1.0,True,,1,0,9,0
+738,Vermont,America East Conference,9,9,1.0,True,,1,0,9,0
+739,Villanova,Big East Conference,9,9,1.0,True,,1,0,9,0
+746,Virginia,Atlantic Coast Conference,10,10,1.0,True,,1,0,10,0
 740,Virginia Commonwealth,Atlantic 10 Conference,7,7,1.0,True,,1,0,7,0
-742,Virginia Tech,Atlantic Coast Conference,8,8,1.0,True,,0,0,8,0
-748,Wagner,Northeast Conference,5,5,1.0,True,,3,0,5,0
-749,Wake Forest,Atlantic Coast Conference,8,8,1.0,True,,2,0,8,0
-756,Washington,Big Ten Conference,6,6,1.0,True,,3,0,6,0
-754,Washington State,Pac-12 Conference,7,7,1.0,True,,3,0,7,0
+742,Virginia Tech,Atlantic Coast Conference,9,9,1.0,True,,0,0,9,0
+748,Wagner,Northeast Conference,6,6,1.0,True,,3,0,6,0
+749,Wake Forest,Atlantic Coast Conference,9,9,1.0,True,,2,0,9,0
+756,Washington,Big Ten Conference,8,8,1.0,True,,3,0,8,0
+754,Washington State,Pac-12 Conference,8,8,1.0,True,,3,0,8,0
 758,Weber State,Big Sky Conference,7,7,1.0,True,,4,0,7,0
-11740,West Florida,Atlantic Sun Conference,6,6,1.0,True,,2,0,6,0
-766,West Georgia,United Athletic Conference,5,5,1.0,True,,2,0,5,0
-768,West Virginia,Big 12 Conference,7,7,1.0,True,,3,0,7,0
-769,Western Carolina,Southern Conference,5,5,1.0,True,,2,0,5,0
-771,Western Illinois,Ohio Valley Conference,7,7,1.0,True,,1,0,7,0
-772,Western Ky.,Conference USA,6,6,1.0,True,,4,0,6,0
-774,Western Michigan,Mid-American Conference,5,5,1.0,True,,2,0,5,0
-782,Wichita State,American Conference,7,7,1.0,True,,2,0,7,0
-786,William & Mary,Coastal Athletic Association,6,6,1.0,True,,2,0,6,0
-792,Winthrop,Big South Conference,7,7,1.0,True,,0,0,7,0
-796,Wisconsin,Big Ten Conference,7,7,1.0,True,,3,0,7,0
-2915,Wofford,Southern Conference,5,6,0.8333333333333334,True,,3,1,6,0
+11740,West Florida,Atlantic Sun Conference,8,8,1.0,True,,2,0,8,0
+766,West Georgia,United Athletic Conference,7,7,1.0,True,,2,0,7,0
+768,West Virginia,Big 12 Conference,8,8,1.0,True,,3,0,8,0
+769,Western Carolina,Southern Conference,6,6,1.0,True,,3,0,6,0
+771,Western Illinois,Ohio Valley Conference,9,9,1.0,True,,1,0,9,0
+772,Western Ky.,Conference USA,7,7,1.0,True,,4,0,7,0
+774,Western Michigan,Mid-American Conference,6,6,1.0,True,,2,0,6,0
+782,Wichita State,American Conference,8,8,1.0,True,,2,0,8,0
+786,William & Mary,Coastal Athletic Association,7,7,1.0,True,,3,0,7,0
+792,Winthrop,Big South Conference,8,8,1.0,True,,1,0,8,0
+796,Wisconsin,Big Ten Conference,8,8,1.0,True,,3,0,8,0
+2915,Wofford,Southern Conference,7,8,0.875,True,,3,1,8,0
 810,Wright St.,Horizon League,7,7,1.0,True,,2,0,7,0
-811,Wyoming,Mountain West Conference,6,6,1.0,True,,2,0,6,0
-812,Xavier,Big East Conference,8,8,1.0,True,,2,0,8,0
-813,Yale,Ivy League,8,8,1.0,True,,1,0,8,0
-817,Youngstown St.,Horizon League,7,7,1.0,True,,2,0,7,0
+811,Wyoming,Mountain West Conference,8,8,1.0,True,,2,0,8,0
+812,Xavier,Big East Conference,9,9,1.0,True,,2,0,9,0
+813,Yale,Ivy League,9,9,1.0,True,,1,0,9,0
+817,Youngstown St.,Horizon League,8,8,1.0,True,,2,0,8,0
