@@ -1,14 +1,13 @@
-Report: /Users/dwillis/code/mbb/ncaa/games/scorecards/2026-27/392-maryland/report.html
-Maryland comparison scorecard · 2026-27 · through 2026-11-28
-Record 3–5 | 8 regular DI games | known-schedule coverage 8/8
-Eligible comparison teams: 355/365
-Adjusted offense 109.8 | defense 106.0 | net +3.8
+Maryland comparison scorecard · 2026-27 · through 2026-12-09
+Record 5–5 | 10 regular DI games | known-schedule coverage 10/10
+Eligible comparison teams: 364/365
+Adjusted offense 111.3 | defense 106.0 | net +5.2
 
-Effective FG%                     49.9%   DI peers    50.6%
-Opponent effective FG%            53.2%   DI peers    50.9%
-Turnover rate                     18.4%   DI peers    18.0%
-Offensive rebound share           41.9%   DI peers    31.9%
-Three-point shooting              29.7%   DI peers    32.8%
+Effective FG%                     51.1%   DI peers    50.7%
+Opponent effective FG%            52.9%   DI peers    50.9%
+Turnover rate                     17.7%   DI peers    17.9%
+Offensive rebound share           41.2%   DI peers    31.8%
+Three-point shooting              30.6%   DI peers    32.9%
 
 Game diagnostics
 2026-11-02 Bucknell                Home    W 96-67  no large four-factor deficit
@@ -19,8 +18,10 @@ Game diagnostics
 2026-11-24 Tennessee               Neutral L 64-72  shooting deficit
 2026-11-26 San Diego State         Neutral L 71-75  free-throw opportunity deficit
 2026-11-27 Oregon                  Neutral L 73-88  shooting deficit; turnover deficit
+2026-12-02 American                Home    W 89-81  no large four-factor deficit
+2026-12-06 Ohio State              Away    W 66-65  free-throw opportunity deficit
 
-Player breakdown: 8/8 games with player data; all/wins/losses splits and game logs in HTML and player CSVs.
-Rotation continuity 83.4% | DI peers 82.1% (348 teams) | stability rank 153/349 | usable pairs 7/7
+Player breakdown: 10/10 games with player data; all/wins/losses splits and game logs in HTML and player CSVs.
+Rotation continuity 81.7% | DI peers 82.1% (355 teams) | stability rank 214/356 | usable pairs 9/9
 
 Ranks describe eligible downloaded teams, not all Division I teams.

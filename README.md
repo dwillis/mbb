@@ -16,16 +16,21 @@ The first release includes a searchable home page, Maryland's full and without-A
 
 The site is built from small, publication-ready report snapshots committed in `site-data/`. GitHub does not need the separate game archive or browser scraping to rebuild it. `_site/` is generated and ignored.
 
+### Republish Maryland's scorecards
+
+Generate both reports for team `392` with the same `--as-of` date and `--data-dir` pointing to the full Division I Sidearm/WMT archive. A Maryland-only archive leaves the national and conference comparisons without peers. Check the eligible team count in both scorecard summaries before publishing.
+
+From the repository root, after regenerating the reports:
+
 ```bash
-# After regenerating the local scorecards, update the publication snapshots.
-uv run mbb site snapshot --season 2026-27
-
-# Build every page and download, and validate all internal links.
-uv run mbb site build --season 2026-27
-
-# Preview at http://localhost:8000 (stop the server with Ctrl-C).
-python -m http.server 8000 --directory _site
+uv run mbb site snapshot --season 2026-27 &&
+uv run mbb site build --season 2026-27 &&
+git add site-data/2026-27/ &&
+git commit -m "Refresh Maryland scorecards on Pages" &&
+git push origin main
 ```
+
+A push with changes under `site-data/` starts **Publish MBB scorecards** in GitHub Actions. A push that only changes `ncaa/games/scorecards/` skips that workflow. Running it manually deploys the snapshots already committed on `main`. To preview the local build, run `python -m http.server 8000 --directory _site` and open `http://localhost:8000`.
 
 `snapshot` reads `ncaa/games/scorecards/<season>/**/scorecard.json` by default. `build` reads `site-data/<season>/**/scorecard.json`. Both accept `--source-dir` and `--out-dir` to override these roots. Each team needs a full scorecard; sensitivity views must share its data cutoff. Snapshot preparation replaces only the selected season. Builds replace only recognized generated output directories, so stale published pages disappear without modifying source reports.
 
@@ -37,7 +42,7 @@ To publish:
 2. In the GitHub repository, select **Settings → Pages → Source → GitHub Actions**.
 3. Push to `main` or run **Publish MBB scorecards** from the Actions tab. The workflow tests the code, builds and checks the saved release, uploads `_site/`, and deploys it to Pages. Pull requests build and check the site without deploying.
 
-For later updates, regenerate both local scorecards with the same cutoff, run `site snapshot` and `site build`, then commit and push the updated `site-data/` files. The workflow currently publishes `2026-27`; change its season argument when advancing seasons. It uses GitHub's built-in token with deployment permissions scoped to the deploy job; no personal token is required. See the [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+The workflow currently publishes `2026-27`. Update its season argument when advancing seasons. It uses GitHub's built-in token with deployment permissions scoped to the deploy job. See the [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 ## Division I: 2026–27
 
