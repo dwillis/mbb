@@ -3,6 +3,7 @@ import argparse
 import csv
 import json
 import logging
+import shutil
 import sqlite3
 import sys
 import time
@@ -244,13 +245,20 @@ def cmd_scorecard(args):
         meta = metadata.load_metadata(args.season,manifest,args.metadata_file)
     rows,info = logs.build_game_logs(args.season,'I',args.data_dir,args.teams_file,metadata=meta)
     excluded_ids=sorted({scorecard.resolve_team(value,manifest) for value in args.exclude_opponent})
-    report = scorecard.build_report(rows,manifest,meta,target_id,args.season,as_of.isoformat(),args.min_games,args.min_coverage,
-        exclude_opponent_ids=excluded_ids)
-    report['archive_summary']={k:str(v) if isinstance(v,Path) else v for k,v in info.items()}
+    if args.each_game and (excluded_ids or args.exclude_game):
+        raise ValueError('--each-game cannot be combined with --exclude-opponent or --exclude-game')
+    def build(**exclusions):
+        report=scorecard.build_report(rows,manifest,meta,target_id,args.season,as_of.isoformat(),args.min_games,args.min_coverage,**exclusions)
+        report['archive_summary']={k:str(v) if isinstance(v,Path) else v for k,v in info.items()}
+        return report
+    report=build(exclude_opponent_ids=excluded_ids,exclude_games=args.exclude_game)
     base=GAMES_DIR/'scorecards'/args.season/slugify(manifest[target_id])
     out = Path(args.out_dir) if args.out_dir else base
-    if excluded_ids and not args.out_dir:
-        out=base/('without-'+'-and-'.join(slugify(manifest[i]) for i in excluded_ids))
+    if report['analysis_exclusions'] and not args.out_dir:
+        if excluded_ids and not args.exclude_game:
+            out=base/('without-'+'-and-'.join(slugify(manifest[i]) for i in excluded_ids))
+        else:
+            out=base/scorecard.variant_directory(report)
         if (base/'report.html').exists():report['full_report_url']=(base/'report.html').resolve().as_uri()
     path = scorecard.write_report(report,out)
     if args.format=='json':
@@ -258,6 +266,18 @@ def cmd_scorecard(args):
     else:
         print(render_text(report))
     print(f'Report: {path}',file=sys.stderr)
+    if args.each_game:
+        written=set()
+        for game in report['diagnostics']:
+            variant=build(exclude_games=[game['date']])
+            folder=out/scorecard.variant_directory(variant)
+            variant['full_report_url']=(out/'report.html').resolve().as_uri()
+            scorecard.write_report(variant,folder);written.add(folder.name)
+            s=variant['summary']
+            print(f"{variant['analysis_label']}: {s['wins']}–{s['losses']}, adjusted net {s['adj_net']:+.1f} | {folder}",file=sys.stderr)
+        for stale in scorecard.stale_variants(out,target_id,written):
+            shutil.rmtree(stale)
+            print(f'Removed stale exclusion view: {stale}',file=sys.stderr)
     return 0
 
 
@@ -357,6 +377,8 @@ def build_parser():
     card.add_argument('-team','--team',default='392',help='NCAA institution ID or exact team name (default: Maryland)')
     card.add_argument('--as-of',help='Cutoff date YYYY-MM-DD (default: today or end of requested season)')
     card.add_argument('--exclude-opponent',action='append',default=[],metavar='TEAM',help='Sensitivity view excluding the target team’s games against this opponent from both teams; repeatable ID or exact name')
+    card.add_argument('--exclude-game',action='append',default=[],metavar='DATE',help='Sensitivity view excluding one of the target team’s games, named by date (YYYY-MM-DD) or archive game key; repeatable')
+    card.add_argument('--each-game',action='store_true',help='Also write one exclusion view per included game and remove other saved exclusion views for this team')
     card.add_argument('--data-dir',help='Local Sidearm/WMT game archive')
     card.add_argument('--teams-file',help='Override team metadata')
     card.add_argument('--metadata-file',help='Override schedule metadata sidecar')

@@ -55,7 +55,7 @@ def descriptors(source_dir,season):
         team_slug=slug(r['team'])
         if not team_slug:raise ValueError(f'Team name has no usable URL: {path}')
         exclusions=r.get('analysis_exclusions',[])
-        variant=('without-'+'-and-'.join(sorted({slug(g['opponent']) for g in exclusions}))) if exclusions else ''
+        variant=scorecard.variant_directory(r) if exclusions else ''
         route=f'{season}/{team_slug}'+('/'+variant if variant else '')
         if route in routes:raise ValueError(f'Duplicate scorecard URL: {route}')
         routes.add(route)
@@ -66,7 +66,17 @@ def descriptors(source_dir,season):
         if not base:raise ValueError(f'A full scorecard is required for {r["team"]}')
         if r['as_of']!=base['report']['as_of']:raise ValueError(f'Full and sensitivity cutoffs differ for {r["team"]}')
         item['full_route']=base['route']
+        item['excluded_dates']=sorted(g['date'] for g in r.get('analysis_exclusions',[]))
     return sorted(items,key=lambda item:(item['report']['team'],bool(item['variant']),item['route']))
+
+
+# URLs published before views were named by game date, mapped to their current view.
+LEGACY_ROUTES={'2026-27/maryland/without-alcorn-state':'2026-27/maryland/without-2026-11-16-alcorn-state'}
+
+
+def legacy_routes(items):
+    routes={item['route'] for item in items}
+    return {old:new for old,new in LEGACY_ROUTES.items() if new in routes and old not in routes}
 
 
 def write_json(path,value):
@@ -159,6 +169,9 @@ def build(source_dir,out_dir,season):
             with ZipFile(folder/'downloads.zip','w',ZIP_DEFLATED) as bundle:
                 for file in downloads:bundle.write(file,file.name)
             item['downloads']=[p.name for p in downloads]
+        for route,target in legacy_routes(items).items():
+            path=stage/route/'index.html';path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text(view.redirect(relative_url(route,target+'/index.html')))
         pages={'index.html':view.home(items,season),'coverage/index.html':view.coverage(items,season,built),
                'downloads/index.html':view.downloads(items,season)}
         for name,html in pages.items():

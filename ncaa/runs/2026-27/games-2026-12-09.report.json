@@ -1,0 +1,1216 @@
+[
+  {
+    "team_id": 30135,
+    "team": "California Baptist",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/30135-california-baptist/2026-27/17198.json"
+    ]
+  },
+  {
+    "team_id": 709,
+    "team": "Toledo",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/709-toledo/2026-27/24699.json"
+    ]
+  },
+  {
+    "team_id": 253,
+    "team": "Georgia Southern",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/253-georgia-southern/2026-27/17620.json"
+    ]
+  },
+  {
+    "team_id": 471,
+    "team": "New Jersey Institute of Technology",
+    "found": 13,
+    "saved": 1,
+    "skipped": 12,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/471-new-jersey-institute-of-technology/2026-27/11559.json"
+    ]
+  },
+  {
+    "team_id": 2743,
+    "team": "Incarnate Word",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/2743-incarnate-word/2026-27/8044.json"
+    ]
+  },
+  {
+    "team_id": 77,
+    "team": "Brigham Young",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "wmt",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/77-brigham-young/2026-27/6630270.json"
+    ]
+  },
+  {
+    "team_id": 768,
+    "team": "West Virginia",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/768-west-virginia/2026-27/21680.json"
+    ]
+  },
+  {
+    "team_id": 317,
+    "team": "James Madison",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/317-james-madison/2026-27/21080.json"
+    ]
+  },
+  {
+    "team_id": 553,
+    "team": "Prairie View A&M",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/553-prairie-view-a&m/2026-27/10909.json"
+    ]
+  },
+  {
+    "team_id": 249,
+    "team": "George Washington",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/249-george-washington/2026-27/15626.json"
+    ]
+  },
+  {
+    "team_id": 418,
+    "team": "Michigan",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/418-michigan/2026-27/30881.json"
+    ]
+  },
+  {
+    "team_id": 254,
+    "team": "Georgia State",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/254-georgia-state/2026-27/10749.json"
+    ]
+  },
+  {
+    "team_id": 472,
+    "team": "New Mexico State",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/472-new-mexico-state/2026-27/19644.json"
+    ]
+  },
+  {
+    "team_id": 400,
+    "team": "Massachusetts",
+    "found": 9,
+    "saved": 1,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/400-massachusetts/2026-27/16884.json"
+    ]
+  },
+  {
+    "team_id": 129,
+    "team": "Central Michigan",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/129-central-michigan/2026-27/15685.json"
+    ]
+  },
+  {
+    "team_id": 149,
+    "team": "Coastal Carolina",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/149-coastal-carolina/2026-27/24399.json"
+    ]
+  },
+  {
+    "team_id": 260,
+    "team": "Gonzaga",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/260-gonzaga/2026-27/10434.json"
+    ]
+  },
+  {
+    "team_id": 639,
+    "team": "Siena",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/639-siena/2026-27/18991.json"
+    ]
+  },
+  {
+    "team_id": 370,
+    "team": "Loyola Marymount",
+    "found": 14,
+    "saved": 1,
+    "skipped": 13,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "wmt",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/370-loyola-marymount/2026-27/6631221.json"
+    ]
+  },
+  {
+    "team_id": 387,
+    "team": "Marquette",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/387-marquette/2026-27/14189.json"
+    ]
+  },
+  {
+    "team_id": 651,
+    "team": "South Florida",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/651-south-florida/2026-27/14621.json"
+    ]
+  },
+  {
+    "team_id": 255,
+    "team": "Georgia Tech",
+    "found": 13,
+    "saved": 1,
+    "skipped": 12,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "wmt",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/255-georgia-tech/2026-27/6657303.json"
+    ]
+  },
+  {
+    "team_id": 454,
+    "team": "Murray State",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/454-murray-state/2026-27/11913.json"
+    ]
+  },
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/392-maryland/2026-27/22503.json"
+    ]
+  },
+  {
+    "team_id": 173,
+    "team": "Davidson",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/173-davidson/2026-27/11466.json"
+    ]
+  },
+  {
+    "team_id": 101,
+    "team": "CSUN",
+    "found": 9,
+    "saved": 1,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/101-csun/2026-27/17665.json"
+    ]
+  },
+  {
+    "team_id": 470,
+    "team": "New Haven",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/470-new-haven/2026-27/15302.json"
+    ]
+  },
+  {
+    "team_id": 659,
+    "team": "Southern Ill.",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/659-southern-ill/2026-27/13487.json"
+    ]
+  },
+  {
+    "team_id": 466,
+    "team": "Nevada",
+    "found": 9,
+    "saved": 0,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": []
+  },
+  {
+    "team_id": 51,
+    "team": "Baylor",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/51-baylor/2026-27/29915.json"
+    ]
+  },
+  {
+    "team_id": 201,
+    "team": "Eastern Illinois",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/201-eastern-illinois/2026-27/14306.json"
+    ]
+  },
+  {
+    "team_id": 316,
+    "team": "Jacksonville",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/316-jacksonville/2026-27/7782.json"
+    ]
+  },
+  {
+    "team_id": 576,
+    "team": "Rider",
+    "found": 13,
+    "saved": 1,
+    "skipped": 12,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/576-rider/2026-27/13822.json"
+    ]
+  },
+  {
+    "team_id": 469,
+    "team": "New Hampshire",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/469-new-hampshire/2026-27/9713.json"
+    ]
+  },
+  {
+    "team_id": 732,
+    "team": "Utah",
+    "found": 9,
+    "saved": 1,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/732-utah/2026-27/24868.json"
+    ]
+  },
+  {
+    "team_id": 11504,
+    "team": "Queens (NC)",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/11504-queens-nc/2026-27/13484.json"
+    ]
+  },
+  {
+    "team_id": 487,
+    "team": "North Alabama",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/487-north-alabama/2026-27/5609.json"
+    ]
+  },
+  {
+    "team_id": 660,
+    "team": "SIUE",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/660-siue/2026-27/17468.json"
+    ]
+  },
+  {
+    "team_id": 654,
+    "team": "Southeast Missouri State",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/654-southeast-missouri-state/2026-27/19035.json"
+    ]
+  },
+  {
+    "team_id": 204,
+    "team": "Eastern Michigan",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/204-eastern-michigan/2026-27/19787.json"
+    ]
+  },
+  {
+    "team_id": 331,
+    "team": "Kent State",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/331-kent-state/2026-27/9835.json"
+    ]
+  },
+  {
+    "team_id": 368,
+    "team": "UMass Lowell",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/368-umass-lowell/2026-27/9849.json"
+    ]
+  },
+  {
+    "team_id": 695,
+    "team": "UT Martin",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/695-ut-martin/2026-27/13880.json"
+    ]
+  },
+  {
+    "team_id": 251,
+    "team": "Georgetown",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/251-georgetown/2026-27/22046.json"
+    ]
+  },
+  {
+    "team_id": 702,
+    "team": "Texas-Arlington",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/702-texas-arlington/2026-27/21346.json"
+    ]
+  },
+  {
+    "team_id": 183,
+    "team": "Denver",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/183-denver/2026-27/16276.json"
+    ]
+  },
+  {
+    "team_id": 488,
+    "team": "N.C. A&T",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/488-nc-a&t/2026-27/6502.json"
+    ]
+  },
+  {
+    "team_id": 731,
+    "team": "Utah St.",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/731-utah-st/2026-27/16854.json"
+    ]
+  },
+  {
+    "team_id": 194,
+    "team": "Duquesne",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/194-duquesne/2026-27/23131.json"
+    ]
+  },
+  {
+    "team_id": 545,
+    "team": "Pittsburgh",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/545-pittsburgh/2026-27/15288.json"
+    ]
+  },
+  {
+    "team_id": 96,
+    "team": "Fresno State",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/96-fresno-state/2026-27/19315.json"
+    ]
+  },
+  {
+    "team_id": 1157,
+    "team": "Kennesaw State",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/1157-kennesaw-state/2026-27/15762.json"
+    ]
+  },
+  {
+    "team_id": 590,
+    "team": "Sacred Heart",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/590-sacred-heart/2026-27/17727.json"
+    ]
+  },
+  {
+    "team_id": 758,
+    "team": "Weber State",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/758-weber-state/2026-27/10180.json"
+    ]
+  },
+  {
+    "team_id": 541,
+    "team": "Pepperdine",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/541-pepperdine/2026-27/16857.json"
+    ]
+  },
+  {
+    "team_id": 754,
+    "team": "Washington State",
+    "found": 14,
+    "saved": 1,
+    "skipped": 13,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "wmt",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/754-washington-state/2026-27/6649536.json"
+    ]
+  },
+  {
+    "team_id": 196,
+    "team": "East Carolina",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/196-east-carolina/2026-27/14340.json"
+    ]
+  },
+  {
+    "team_id": 494,
+    "team": "North Dakota",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/494-north-dakota/2026-27/14683.json"
+    ]
+  },
+  {
+    "team_id": 141,
+    "team": "The Citadel",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/141-the-citadel/2026-27/12224.json"
+    ]
+  },
+  {
+    "team_id": 67,
+    "team": "Boston College",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/67-boston-college/2026-27/27004.json"
+    ]
+  },
+  {
+    "team_id": 579,
+    "team": "Robert Morris",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/579-robert-morris/2026-27/15430.json"
+    ]
+  },
+  {
+    "team_id": 610,
+    "team": "Saint Mary's (CA)",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/610-saint-marys-ca/2026-27/12795.json"
+    ]
+  },
+  {
+    "team_id": 308,
+    "team": "Purdue-Fort Wayne",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/308-purdue-fort-wayne/2026-27/16701.json"
+    ]
+  },
+  {
+    "team_id": 676,
+    "team": "Stephen F. Austin",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/676-stephen-f-austin/2026-27/14378.json"
+    ]
+  },
+  {
+    "team_id": 774,
+    "team": "Western Michigan",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/774-western-michigan/2026-27/17014.json"
+    ]
+  },
+  {
+    "team_id": 812,
+    "team": "Xavier",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/812-xavier/2026-27/13432.json"
+    ]
+  },
+  {
+    "team_id": 23,
+    "team": "American",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/23-american/2026-27/6075.json"
+    ]
+  },
+  {
+    "team_id": 500,
+    "team": "Northeastern",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/500-northeastern/2026-27/14199.json"
+    ]
+  },
+  {
+    "team_id": 596,
+    "team": "St. Bonaventure",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/596-st-bonaventure/2026-27/8685.json"
+    ]
+  },
+  {
+    "team_id": 587,
+    "team": "Rutgers",
+    "found": 9,
+    "saved": 1,
+    "skipped": 8,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/587-rutgers/2026-27/16605.json"
+    ]
+  },
+  {
+    "team_id": 115,
+    "team": "Campbell",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/115-campbell/2026-27/208478.json"
+    ]
+  },
+  {
+    "team_id": 416,
+    "team": "Michigan State",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/416-michigan-state/2026-27/20914.json"
+    ]
+  },
+  {
+    "team_id": 2678,
+    "team": "Arkansas-Pine Bluff",
+    "found": 11,
+    "saved": 1,
+    "skipped": 10,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/2678-arkansas-pine-bluff/2026-27/7277.json"
+    ]
+  },
+  {
+    "team_id": 2915,
+    "team": "Wofford",
+    "found": 12,
+    "saved": 1,
+    "skipped": 11,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/2915-wofford/2026-27/12766.json"
+    ]
+  },
+  {
+    "team_id": 2707,
+    "team": "Kansas City",
+    "found": 13,
+    "saved": 1,
+    "skipped": 12,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/2707-kansas-city/2026-27/8933.json"
+    ]
+  },
+  {
+    "team_id": 624,
+    "team": "Sam Houston State",
+    "found": 10,
+    "saved": 1,
+    "skipped": 9,
+    "failed": 0,
+    "unavailable": 0,
+    "unavailable_refs": [],
+    "failed_refs": [],
+    "method": "static",
+    "error": null,
+    "files": [
+      "ncaa/runs/2026-27/games/624-sam-houston-state/2026-27/15730.json"
+    ]
+  }
+]

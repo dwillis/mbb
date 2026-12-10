@@ -9,3 +9,4 @@ game,date,opponent,result,raw_file,team_two_points,team_three_points,team_free_t
 8,2026-11-27,Oregon,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22405.json,30,24,19,73,0,52,24,12,88,0,-22,0,7,0,-15
 9,2026-12-02,American,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/23-american/2026-27/6073.json,52,18,19,89,0,36,33,12,81,0,16,-15,7,0,8
 10,2026-12-06,Ohio State,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22502.json,40,21,5,66,0,30,21,14,65,0,10,0,-9,0,1
+11,2026-12-09,Michigan State,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22503.json,28,15,23,66,0,38,18,20,76,0,-10,-3,3,0,-10

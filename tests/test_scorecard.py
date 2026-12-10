@@ -369,3 +369,42 @@ def test_three_point_player_tables_and_exports_follow_excluded_game_selection(ar
     dom=BeautifulSoup((out/'report.html').read_text(),'html.parser')
     assert len([h for h in dom.select('#players h3') if h.text.startswith('Three-point shooting')])==3
     assert '3P%' in dom.select_one('#players details table').text
+
+
+def test_excluding_one_game_by_date_or_key_matches_opponent_exclusion(archive):
+    by_opponent=build(archive,exclude_opponent_ids=[17])
+    by_date=build(archive,exclude_games=['2026-11-16'])
+    by_key=build(archive,exclude_games=[by_opponent['analysis_exclusions'][0]['game_key']])
+    for report in (by_date,by_key):
+        assert report['summary']==by_opponent['summary']
+        assert report['comparisons']==by_opponent['comparisons']
+        assert report['analysis_exclusions']==by_opponent['analysis_exclusions']
+        assert report['analysis_label']=='Without Alcorn State (2026-11-16)'
+    assert scorecard.variant_directory(by_date)=='without-2026-11-16-alcorn-state'
+    assert by_opponent['analysis_label']=='Without Alcorn State'
+
+
+@pytest.mark.parametrize('game',['2026-11-15','2026-11-30','not-a-game'])
+def test_unmatched_game_exclusion_is_an_error(archive,game):
+    with pytest.raises(ValueError,match='No included'):build(archive,exclude_games=[game])
+
+
+def test_cli_each_game_writes_one_view_per_game_and_replaces_stale_views(archive,tmp_path,monkeypatch,capsys):
+    root,_,_,_=archive
+    monkeypatch.setattr('mbb.cli.GAMES_DIR',tmp_path/'games')
+    base=tmp_path/'games/scorecards/2026-27/392-maryland'
+    stale=base/'without-17-alcorn-state';stale.mkdir(parents=True)
+    (stale/'scorecard.json').write_text(json.dumps({'team_id':392,'analysis_exclusions':[{'game_key':'x'}]}))
+    unrelated=base/'without-notes';unrelated.mkdir();(unrelated/'notes.txt').write_text('keep')
+    args=['scorecard','-s','2026-27','--team','Maryland','--as-of','2026-11-27','--offline','--data-dir',str(root),
+        '--teams-file',str(root/'teams.json'),'--metadata-file',str(root/'metadata.json')]
+    assert main(args+['--each-game'])==0
+    full=json.loads((base/'scorecard.json').read_text())
+    views=sorted(p.parent.name for p in base.glob('without-*/scorecard.json'))
+    assert len(views)==full['summary']['games']==8
+    assert 'without-2026-11-16-alcorn-state' in views and not stale.exists()
+    assert (unrelated/'notes.txt').read_text()=='keep'
+    view=json.loads((base/'without-2026-11-16-alcorn-state/scorecard.json').read_text())
+    assert view['summary']['games']==7 and view['full_report_url']==(base/'report.html').resolve().as_uri()
+    assert 'Removed stale exclusion view' in capsys.readouterr().err
+    assert main(args+['--each-game','--exclude-game','2026-11-16'])==1

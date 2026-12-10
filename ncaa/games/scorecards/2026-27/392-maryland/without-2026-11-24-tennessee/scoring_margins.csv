@@ -1,0 +1,11 @@
+game,date,opponent,result,raw_file,team_two_points,team_three_points,team_free_throw_points,team_score,team_unassigned_points,opponent_two_points,opponent_three_points,opponent_free_throw_points,opponent_score,opponent_unassigned_points,two_margin,three_margin,free_throw_margin,unassigned_margin,margin
+1,2026-11-02,Bucknell,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22398.json,54,21,21,96,0,22,36,9,67,0,32,-15,12,0,29
+2,2026-11-07,Georgetown,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/251-georgetown/2026-27/22039.json,46,9,19,74,0,24,45,17,86,0,22,-36,2,0,-12
+3,2026-11-13,Virginia,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22400.json,40,12,31,83,0,58,12,17,87,0,-18,0,14,0,-4
+4,2026-11-16,Alcorn State,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/17-alcorn-state/2026-27/7894.json,48,45,24,117,0,30,3,24,57,0,18,42,0,0,60
+5,2026-11-20,Wagner,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22402.json,32,15,15,62,0,20,18,7,45,0,12,-3,8,0,17
+6,2026-11-26,San Diego State,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22404.json,18,36,17,71,0,32,18,25,75,0,-14,18,-8,0,-4
+7,2026-11-27,Oregon,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22405.json,30,24,19,73,0,52,24,12,88,0,-22,0,7,0,-15
+8,2026-12-02,American,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/23-american/2026-27/6073.json,52,18,19,89,0,36,33,12,81,0,16,-15,7,0,8
+9,2026-12-06,Ohio State,W,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22502.json,40,21,5,66,0,30,21,14,65,0,10,0,-9,0,1
+10,2026-12-09,Michigan State,L,file:///Users/dpwillis/code/mbb/ncaa/runs/2026-27/games/392-maryland/2026-27/22503.json,28,15,23,66,0,38,18,20,76,0,-10,-3,3,0,-10

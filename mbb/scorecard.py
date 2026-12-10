@@ -6,6 +6,8 @@ import csv
 import json
 import math
 from pathlib import Path
+import re
+import unicodedata
 from statistics import mean, median, pstdev
 
 from mbb import logs, metadata, player_scorecard, lineup_scorecard, shooting_scorecard
@@ -198,7 +200,7 @@ def select_games(rows,manifest,as_of):
     return valid,excluded
 
 
-def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_coverage=.8,exclude_opponent_ids=()):
+def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_coverage=.8,exclude_opponent_ids=(),exclude_games=()):
     if min_games<1 or not 0<min_coverage<=1:
         raise ValueError('Minimum games must be positive and coverage must be in (0,1]')
     if target_id not in manifest or manifest[target_id].get('division')!='I':
@@ -216,6 +218,15 @@ def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_cover
         intentional.extend(dict(game_key=r['_game_key'],date=r['Date'],opponent_id=opponent,
             opponent=r['Opponent'],team_score=r['TeamScore'],opponent_score=r['OpponentScore'],
             source=r['URL']) for r in matches)
+    target_valid=[r for r in valid if r['_team_id']==target_id]
+    for value in exclude_games:
+        # A game is named by its archive key or its date; a team plays at most once a day.
+        matches=[r for r in target_valid if value in (r['_game_key'],r['Date'])]
+        if not matches:
+            raise ValueError(f'No included regular-season DI game for {manifest[target_id]["team"]} matches {value} through {as_of}')
+        intentional.extend(dict(game_key=r['_game_key'],date=r['Date'],opponent_id=r['_opponent_id'],
+            opponent=r['Opponent'],team_score=r['TeamScore'],opponent_score=r['OpponentScore'],
+            source=r['URL']) for r in matches if r['_game_key'] not in {g['game_key'] for g in intentional})
     omitted_keys={g['game_key'] for g in intentional}
     if omitted_keys:
         valid=[r for r in original_valid if r['_game_key'] not in omitted_keys]
@@ -336,7 +347,7 @@ def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_cover
     chart_splits=scatter_splits(grouped,manifest,model,eligible|{target_id})
     shooting=shooting_scorecard.build_analysis(grouped,profiles,manifest,target_id,eligible,expected,min_coverage)
     return {'season':season,'as_of':as_of,'team_id':target_id,'team':manifest[target_id]['team'],
-        'analysis_label':'Without '+', '.join(manifest[i]['team'] for i in sorted(omitted_opponents)) if omitted_opponents else '',
+        'analysis_label':analysis_label(intentional,omitted_opponents,manifest),
         'analysis_exclusions':sorted(intentional,key=lambda g:(g['date'],g['game_key'])),
         'conference':manifest[target_id].get('conference',''),'summary':target,
         'venue_records':{name:profile([r for r in target_rows if r['HomeAway']==code]) for name,code in [('Home',''),('Away','@'),('Neutral','N'),('Unknown','?')]},
@@ -355,6 +366,35 @@ def build_report(rows,manifest,meta,target_id,season,as_of,min_games=5,min_cover
         'all_exclusion_counts':dict(Counter(r['reason'] for r in excluded)),
         'model':model_public,'warnings':warnings,'metadata_warnings':meta.warnings,
         'scatter':chart_splits['all'],'scatter_splits':chart_splits}
+
+
+def analysis_label(intentional,omitted_opponents,manifest):
+    if not intentional:return ''
+    names=[manifest[i]['team'] for i in sorted(omitted_opponents)]
+    names+=[f"{g['opponent']} ({g['date']})" for g in sorted(intentional,key=lambda g:(g['date'],g['game_key']))
+        if g['opponent_id'] not in omitted_opponents]
+    return 'Without '+', '.join(names)
+
+
+def _slug(value):
+    value=unicodedata.normalize('NFKD',value).encode('ascii','ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+','-',value).strip('-')
+
+
+def variant_directory(report):
+    """Name an exclusion view by its games: without-2026-11-16-alcorn-state."""
+    games=sorted(report['analysis_exclusions'],key=lambda g:(g['date'],g['game_key']))
+    return 'without-'+'-and-'.join(f"{g['date']}-{_slug(g['opponent'])}" for g in games)
+
+
+def stale_variants(base,team_id,keep):
+    """Saved exclusion views for this team that a fresh --each-game run did not write."""
+    for folder in sorted(Path(base).glob('without-*')):
+        path=folder/'scorecard.json'
+        if folder.name in keep or not path.is_file():continue
+        try:saved=json.loads(path.read_text())
+        except ValueError:continue
+        if saved.get('team_id')==team_id and saved.get('analysis_exclusions'):yield folder
 
 
 def resolve_team(value,manifest):
