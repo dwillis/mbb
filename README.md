@@ -18,17 +18,41 @@ The site is built from small, publication-ready report snapshots committed in `s
 
 ### Republish Maryland's scorecards
 
-Generate both reports for team `392` with the same `--as-of` date and `--data-dir` pointing to the full Division I Sidearm/WMT archive. A Maryland-only archive leaves the national and conference comparisons without peers. Check the eligible team count in both scorecard summaries before publishing.
+Run these steps from the repository root, in order. Use one date, `AS_OF` (for example `2026-12-16`), throughout.
 
-From the repository root, after regenerating the reports:
+1. **Refresh the national game archive.** Maryland's comparisons are only as current as the other teams' games. Skip this and teams fall below the coverage minimum and drop out of the peer sets.
 
-```bash
-uv run mbb site snapshot --season 2026-27 &&
-uv run mbb site build --season 2026-27 &&
-git add site-data/2026-27/ &&
-git commit -m "Refresh Maryland scorecards on Pages" &&
-git push origin main
-```
+   ```bash
+   uv run mbb games -s 2026-27 --division I --workers 8 \
+     --data-dir /Users/dwillis/code/mbb-game-data --skip-existing
+   ```
+
+   Only new games are downloaded. Read the per-team lines for `failed` counts and errors. Central Connecticut and Harvard are known to fail (PrestoSports feed and a bot challenge); see the notes under Sources and outputs.
+
+2. **Regenerate every Maryland view with the same cutoff.**
+
+   ```bash
+   uv run mbb scorecard -s 2026-27 --team 392 --as-of AS_OF --each-game --offline
+   ```
+
+   `--each-game` rewrites the full scorecard and one `without-<date>-<opponent>` view per game, and removes stale views. Run it once per update rather than regenerating views individually. Check that the output reports a full-archive eligible count (`Eligible comparison teams: 364/365` on 2026-12-09 and 2026-12-16). A figure far lower, such as 258/365, means the archive in step 1 is behind.
+
+3. **Snapshot and build.**
+
+   ```bash
+   uv run mbb site snapshot --season 2026-27 &&
+   uv run mbb site build --season 2026-27
+   ```
+
+   `snapshot` refuses to write anything, and exits non-zero, with `Full and sensitivity cutoffs differ for Maryland` if any view has a different `as_of` than the full scorecard. Because the commands are chained, `build` then never runs and `site-data/` stays unchanged. Rerun step 2 to fix it. Preview with `python -m http.server 8000 --directory _site`.
+
+4. **Commit and push.**
+
+   ```bash
+   git add site-data/2026-27/ &&
+   git commit -m "Refresh Maryland scorecards on Pages" &&
+   git push origin main
+   ```
 
 A push with changes under `site-data/` starts **Publish MBB scorecards** in GitHub Actions. A push that only changes `ncaa/games/scorecards/` skips that workflow. Running it manually deploys the snapshots already committed on `main`. To preview the local build, run `python -m http.server 8000 --directory _site` and open `http://localhost:8000`.
 
