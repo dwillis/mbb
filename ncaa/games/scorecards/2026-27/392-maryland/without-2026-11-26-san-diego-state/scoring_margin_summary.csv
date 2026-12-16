@@ -1,4 +1,4 @@
 split,games,team_two_points,team_three_points,team_free_throw_points,team_unassigned_points,opponent_two_points,opponent_three_points,opponent_free_throw_points,opponent_unassigned_points,two_margin,three_margin,free_throw_margin,unassigned_margin,team_score,opponent_score,margin,margin_per_game
-all,10,404,189,197,0,344,237,143,0,60,-48,54,0,790,724,66,6.6
-wins,5,226,120,84,0,138,111,66,0,88,9,18,0,430,315,115,23.0
+all,11,454,213,218,0,382,240,153,0,72,-27,65,0,885,775,110,10.0
+wins,6,276,144,105,0,176,114,76,0,100,30,29,0,525,366,159,26.5
 losses,5,178,69,113,0,206,126,77,0,-28,-57,36,0,360,409,-49,-9.8

@@ -1,0 +1,14 @@
+[
+  {
+    "team_id": 392,
+    "team": "Maryland",
+    "players": 16,
+    "status": "ok",
+    "error": null,
+    "source": "athletics",
+    "source_url": "https://umterps.com/sports/mens-basketball/roster/2026-27",
+    "athletics_error": null,
+    "espn_supplement_fields": {},
+    "supplement_error": null
+  }
+]
