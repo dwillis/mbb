@@ -2,8 +2,8 @@
   {
     "team_id": 392,
     "team": "Maryland",
-    "found": 10,
-    "saved": 10,
+    "found": 12,
+    "saved": 12,
     "skipped": 0,
     "failed": 0,
     "unavailable": 0,
@@ -12,16 +12,18 @@
     "method": "static",
     "error": null,
     "files": [
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22398.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22399.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22400.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22401.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22402.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22403.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22404.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22405.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22406.json",
-      "/Users/dpwillis/code/mbb-game-data/392-maryland/2026-27/22502.json"
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22398.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22399.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22400.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22401.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22402.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22403.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22404.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22405.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22406.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22502.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22503.json",
+      "/Users/dwillis/code/mbb-game-data/392-maryland/2026-27/22407.json"
     ]
   }
 ]
